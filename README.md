@@ -1,9 +1,3 @@
-Com certeza. Um bom `README.md` é o cartão de visitas de qualquer projeto. Juntei todas as informações que levantamos, organizei de uma forma profissional, adicionei os ícones das tecnologias e criei um guia completo para qualquer pessoa que queira entender e rodar seu projeto.
-
-Pode copiar e colar o conteúdo abaixo em um novo arquivo chamado `README.md` na pasta principal do seu projeto.
-
------
-
 # 🏠 Home Service - Plataforma de Conexão de Serviços
 
 ## 📝 Descrição
