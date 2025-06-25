@@ -1,115 +1,119 @@
-# 🏠 Home Service - Plataforma de Conexão de Serviços
 
-## 📝 Descrição
+````markdown
+# 🏠 **Home Service** - Plataforma de Conexão de Serviços
 
-Home Service é uma plataforma full-stack projetada para conectar clientes a profissionais de serviços locais de forma direta, rápida e justa. A aplicação funciona como uma vitrine digital onde prestadores de serviços podem criar perfis, exibir seus portfólios e definir suas áreas de atendimento, enquanto clientes podem buscar, avaliar e contatar esses profissionais diretamente, sem intermediários ou taxas por serviço.
+## 📝 **Descrição**
 
-O objetivo do projeto é empoderar profissionais autônomos, oferecendo uma ferramenta para aumentar sua visibilidade e base de clientes, e ao mesmo tempo, fornecer aos usuários uma maneira segura e transparente de encontrar serviços de qualidade em sua região.
+**Home Service** é uma plataforma **full-stack** projetada para conectar clientes a profissionais de serviços locais de forma **direta, rápida e justa**. A aplicação funciona como uma **vitrine digital**, onde prestadores de serviços podem criar perfis, exibir seus portfólios e definir suas áreas de atendimento, enquanto clientes podem buscar, avaliar e contatar esses profissionais diretamente, sem intermediários ou taxas por serviço.
 
-## ✨ Funcionalidades Principais
+O objetivo do projeto é **empoderar profissionais autônomos**, oferecendo uma ferramenta para aumentar sua visibilidade e base de clientes, e ao mesmo tempo, fornecer aos usuários uma maneira **segura** e **transparente** de encontrar serviços de qualidade em sua região.
 
-  * **Busca Inteligente:** Encontre profissionais por categoria e proximidade.
-  * **Perfis Detalhados:** Visualize informações, portfólio de fotos e avaliações de outros clientes.
-  * **Contato Direto:** Fale com o profissional diretamente por WhatsApp ou telefone, sem intermediários.
-  * **Painel do Profissional:** Uma área de gerenciamento completa para o prestador de serviços editar suas informações, gerenciar seu portfólio e acompanhar suas estatísticas de visualização e contato.
-  * **Design Responsivo:** Experiência de uso otimizada para desktops e dispositivos móveis.
+## ✨ **Funcionalidades Principais**
 
-## 🚀 Tecnologias Utilizadas
+- **Busca Inteligente**: Encontre profissionais por **categoria** e **proximidade**.
+- **Perfis Detalhados**: Visualize informações, portfólio de fotos e **avaliações** de outros clientes.
+- **Contato Direto**: Fale com o profissional diretamente por **WhatsApp** ou **telefone**, sem intermediários.
+- **Painel do Profissional**: Área de gerenciamento para editar suas informações, gerenciar o portfólio e acompanhar **estatísticas** de visualização e contato.
+- **Design Responsivo**: Experiência otimizada para **desktops** e **dispositivos móveis**.
 
-Este projeto foi construído utilizando um conjunto de tecnologias modernas e robustas, tanto no frontend quanto no backend.
+## 🚀 **Tecnologias Utilizadas**
 
-| Tecnologia | Descrição |
-| :--- | :--- |
-| **Frontend** | |
-| \<img src="[https://img.icons8.com/color/48/000000/html-5--v1.png](https://www.google.com/search?q=https://img.icons8.com/color/48/000000/html-5--v1.png)" alt="HTML5" width="25"/\> **HTML5** | Linguagem de marcação para a estrutura semântica das páginas. |
-| \<img src="[https://img.icons8.com/color/48/000000/css3.png](https://www.google.com/search?q=https://img.icons8.com/color/48/000000/css3.png)" alt="CSS3" width="25"/\> **CSS3** | Utilizado para toda a estilização, layout e responsividade da aplicação. |
-| \<img src="[https://img.icons8.com/color/48/000000/javascript--v1.png](https://www.google.com/search?q=https://img.icons8.com/color/48/000000/javascript--v1.png)" alt="JavaScript" width="25"/\> **JavaScript (ES6+)** | Linguagem de programação para toda a interatividade, manipulação do DOM e lógica do lado do cliente. |
-| **Backend** | |
-| \<img src="[https://img.icons8.com/color/48/000000/nodejs.png](https://www.google.com/search?q=https://img.icons8.com/color/48/000000/nodejs.png)" alt="Node.js" width="25"/\> **Node.js** | Ambiente de execução para o código JavaScript no servidor. |
-| \<img src="[https://img.icons8.com/nolan/64/express-js.png](https://www.google.com/search?q=https://img.icons8.com/nolan/64/express-js.png)" alt="Express.js" width="25"/\> **Express.js** | Framework web para Node.js, utilizado para construir a API RESTful e gerenciar as rotas. |
-| \<img src="[https://img.icons8.com/color/48/sequelize.png](https://www.google.com/search?q=https://img.icons8.com/color/48/sequelize.png)" alt="Sequelize" width="25"/\> **Sequelize** | ORM (Object-Relational Mapper) para Node.js, facilitando a interação com o banco de dados SQL. |
-| **Banco de Dados** | |
-| \<img src="[https://img.icons8.com/color/48/000000/postgreesql.png](https://www.google.com/search?q=https://img.icons8.com/color/48/000000/postgreesql.png)" alt="PostgreSQL/MySQL" width="25"/\> **SQL (PostgreSQL / MySQL)** | Sistema de gerenciamento de banco de dados relacional para armazenar os dados da aplicação. |
-| **Desenvolvimento e Testes** | |
-| \<img src="[https://img.icons8.com/color/48/nodemon.png](https://www.google.com/search?q=https://img.icons8.com/color/48/nodemon.png)" alt="Nodemon" width="25"/\> **Nodemon** | Ferramenta que monitora alterações nos arquivos e reinicia o servidor automaticamente durante o desenvolvimento. |
-| \<img src="[https://img.icons8.com/plasticine/100/postman.png](https://www.google.com/search?q=https://img.icons8.com/plasticine/100/postman.png)" alt="Postman" width="25"/\> **Postman** | Plataforma utilizada para testar e documentar as rotas da API durante o desenvolvimento. |
+Este projeto foi construído utilizando um conjunto de **tecnologias modernas** e robustas para proporcionar uma experiência incrível tanto no frontend quanto no backend.
 
-## ⚙️ Instalação e Uso
+### **Frontend**
+
+| Tecnologia       | Descrição                                                                 |
+| ---------------- | ------------------------------------------------------------------------- |
+| ![HTML5](https://img.icons8.com/color/48/000000/html-5--v1.png) **HTML5**      | Linguagem de marcação para a estrutura semântica das páginas.             |
+| ![CSS3](https://img.icons8.com/color/48/000000/css3.png) **CSS3**          | Estilização, layout e responsividade da aplicação.                        |
+| ![JavaScript](https://img.icons8.com/color/48/000000/javascript--v1.png) **JavaScript (ES6+)**  | Linguagem de programação para interatividade e manipulação do DOM.      |
+
+### **Backend**
+
+| Tecnologia       | Descrição                                                                 |
+| ---------------- | ------------------------------------------------------------------------- |
+| ![Node.js](https://img.icons8.com/color/48/000000/nodejs.png) **Node.js**  | Ambiente de execução para código JavaScript no servidor.                |
+| ![Express.js](https://img.icons8.com/nolan/64/express-js.png) **Express.js** | Framework web para Node.js, construindo a API RESTful e rotas.          |
+| ![Sequelize](https://img.icons8.com/color/48/sequelize.png) **Sequelize**  | ORM para facilitar a interação com o banco de dados SQL.                 |
+
+### **Banco de Dados**
+
+| Tecnologia       | Descrição                                                                 |
+| ---------------- | ------------------------------------------------------------------------- |
+| ![PostgreSQL](https://img.icons8.com/color/48/000000/postgreesql.png) **PostgreSQL/MySQL** | Banco de dados relacional para armazenar os dados da aplicação.         |
+
+### **Desenvolvimento e Testes**
+
+| Tecnologia       | Descrição                                                                 |
+| ---------------- | ------------------------------------------------------------------------- |
+| ![Nodemon](https://img.icons8.com/color/48/nodemon.png) **Nodemon**         | Ferramenta que reinicia automaticamente o servidor durante o desenvolvimento. |
+| ![Postman](https://img.icons8.com/plasticine/100/postman.png) **Postman**   | Plataforma para testar e documentar as rotas da API.                    |
+
+## ⚙️ **Instalação e Uso**
 
 Para rodar este projeto localmente, siga os passos abaixo.
 
-### Pré-requisitos
+### **Pré-requisitos**
 
-  * [Node.js](https://nodejs.org/en/) (versão 14 ou superior)
-  * Um gerenciador de pacotes como [NPM](https://www.npmjs.com/) ou [Yarn](https://yarnpkg.com/)
-  * Um banco de dados SQL (PostgreSQL ou MySQL) instalado e rodando.
+- [Node.js](https://nodejs.org/en/) (versão 14 ou superior)
+- Gerenciador de pacotes como [NPM](https://www.npmjs.com/) ou [Yarn](https://yarnpkg.com/)
+- Banco de dados SQL (PostgreSQL ou MySQL) instalado e em execução.
 
-### Passo a Passo
+### **Passo a Passo**
 
-1.  **Clone o repositório:**
+1. **Clone o repositório**:
 
-    ```bash
-    git clone https://github.com/seu-usuario/home-service.git
-    cd home-service
-    ```
+   ```bash
+   git clone https://github.com/seu-usuario/home-service.git
+   cd home-service
+````
 
-2.  **Instale as dependências do backend:**
+2. **Instale as dependências do backend**:
 
-    ```bash
-    # Navegue até a pasta do backend (se aplicável)
-    # cd src/backend 
-    npm install
-    ```
+   ```bash
+   npm install
+   ```
 
-3.  **Configure as variáveis de ambiente:**
+3. **Configure as variáveis de ambiente**:
 
-      * Renomeie o arquivo `.env.example` para `.env`.
-      * Abra o arquivo `.env` e preencha as variáveis com as informações do seu banco de dados, chaves secretas (JWT), etc.
+   Renomeie o arquivo `.env.example` para `.env` e preencha com as informações do seu banco de dados, chaves secretas (JWT), etc.
 
-    <!-- end list -->
+   ```env
+   DATABASE_URL=seu_banco_de_dados_url
+   APP_SECRET=sua_chave_secreta_jwt
+   APP_URL=http://localhost:3001
+   ```
 
-    ```env
-    DATABASE_URL=seu_banco_de_dados_url
-    APP_SECRET=sua_chave_secreta_jwt
-    APP_URL=http://localhost:3001
-    ```
+4. **Execute as migrações do banco de dados**:
 
-4.  **Execute as migrações do banco de dados:**
+   ```bash
+   npx sequelize db:migrate
+   ```
 
-      * Este comando irá criar todas as tabelas necessárias no seu banco de dados.
+5. **Inicie o servidor de desenvolvimento**:
 
-    <!-- end list -->
+   ```bash
+   npm run dev
+   ```
 
-    ```bash
-    npx sequelize db:migrate
-    ```
+   O backend estará rodando em `http://localhost:3001`.
 
-5.  **Inicie o servidor de desenvolvimento:**
+6. **Abra o Frontend**:
 
-      * O Nodemon irá manter o servidor rodando e o reiniciará a cada alteração nos arquivos.
+   Não há necessidade de build para o frontend. Abra o arquivo `index.html` diretamente no navegador. A comunicação com o backend já estará configurada.
 
-    <!-- end list -->
+## 🤝 **Contribuições**
 
-    ```bash
-    npm run dev
-    ```
+Este projeto foi desenvolvido com dedicação e atenção aos detalhes. Contribuições são bem-vindas! Para contribuir:
 
-      * O backend estará rodando em `http://localhost:3001` (ou a porta que você configurou).
+1. Faça um Fork do projeto.
+2. Crie uma nova Branch (`git checkout -b feature/sua-feature-incrivel`).
+3. Faça o Commit de suas alterações (`git commit -m 'Adiciona sua-feature-incrivel'`).
+4. Faça o Push para a Branch (`git push origin feature/sua-feature-incrivel`).
+5. Abra um Pull Request.
 
-6.  **Abra o Frontend:**
+---
 
-      * Não há um passo de build para o frontend, basta abrir o arquivo `index.html` diretamente no seu navegador. A comunicação com o backend já estará configurada para apontar para o servidor local.
+**Desenvolvido com ❤️ por Lucas Andrade!**
 
-## 🤝 Contribuições
-
-Este projeto foi desenvolvido com dedicação e atenção aos detalhes. Contribuições são sempre bem-vindas\! Para contribuir:
-
-1.  Faça um Fork do projeto.
-2.  Crie uma nova Branch (`git checkout -b feature/sua-feature-incrivel`).
-3.  Faça o Commit de suas alterações (`git commit -m 'Adiciona sua-feature-incrivel'`).
-4.  Faça o Push para a Branch (`git push origin feature/sua-feature-incrivel`).
-5.  Abra um Pull Request.
-
------
-
-Desenvolvido com ❤️ por Lucas Andrade!
+```
