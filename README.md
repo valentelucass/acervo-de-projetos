@@ -6,6 +6,7 @@ demo: https://github.com/valentelucass/Locadora
 highlight: true
 image: foto.png
 -->
+
 <p align="center">
   <img src="foto.png" alt="locadora Logo" width="3000">
 </p>
