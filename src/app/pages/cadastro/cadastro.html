@@ -1,0 +1,68 @@
+<div class="cadastro-page">
+  <main class="cadastro-container">
+    <div class="cadastro-box">
+      <h1>Faça seu cadastro</h1>
+      
+      <form class="cadastro-form" [formGroup]="registerForm" (ngSubmit)="handleSubmit()">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">Primeiro nome</label>
+            <input type="text" id="firstName" formControlName="firstName" />
+            
+            <div *ngIf="f['firstName'].invalid && (f['firstName'].dirty || f['firstName'].touched)" class="validation-error">
+              <small *ngIf="f['firstName'].errors?.['required']">Primeiro nome é obrigatório.</small>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="lastName">Último nome</label>
+            <input type="text" id="lastName" formControlName="lastName" />
+            <div *ngIf="f['lastName'].invalid && (f['lastName'].dirty || f['lastName'].touched)" class="validation-error">
+              <small *ngIf="f['lastName'].errors?.['required']">Último nome é obrigatório.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="companyName">Nome da Empresa (opcional)</label>
+          <input type="text" id="companyName" formControlName="companyName" />
+        </div>
+
+        <div class="form-group full-width">
+          <label for="email">Endereço e-mail</label>
+          <input type="email" id="email" formControlName="email" />
+          <div *ngIf="f['email'].invalid && (f['email'].dirty || f['email'].touched)" class="validation-error">
+            <small *ngIf="f['email'].errors?.['required']">E-mail é obrigatório.</small>
+            <small *ngIf="f['email'].errors?.['email']">Formato de e-mail inválido.</small>
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="password">Digite a sua senha</label>
+          <input type="password" id="password" formControlName="password" />
+          <div *ngIf="f['password'].invalid && (f['password'].dirty || f['password'].touched)" class="validation-error">
+            <small *ngIf="f['password'].errors?.['required']">Senha é obrigatória.</small>
+            <small *ngIf="f['password'].errors?.['minlength']">A senha deve ter no mínimo 6 caracteres.</small>
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="confirmPassword">Digite novamente a senha</label>
+          <input type="password" id="confirmPassword" formControlName="confirmPassword" />
+          <div *ngIf="f['confirmPassword'].invalid && (f['confirmPassword'].dirty || f['confirmPassword'].touched)" class="validation-error">
+            <small *ngIf="f['confirmPassword'].errors?.['required']">Confirmação de senha é obrigatória.</small>
+          </div>
+          
+          <div *ngIf="registerForm.errors?.['passwordMismatch'] && (f['confirmPassword'].dirty || f['confirmPassword'].touched)" class="validation-error">
+            <small>As senhas não coincidem.</small>
+          </div>
+        </div>
+        
+        <button type="submit" class="submit-btn" [disabled]="registerForm.invalid">
+          Finalizar
+        </button>
+      </form>
+    </div>
+  </main>
+</div>

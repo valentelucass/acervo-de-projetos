@@ -1,0 +1,46 @@
+<main class="page-wrapper">
+    
+    <section class="hero-section hero-main">
+        <div class="section-container">
+            <div class="hero-content">
+                <h1>Watch 10 <br /> Ultra - 2025</h1>
+                <a routerLink="/smartwatch" class="hero-cta-text" style="text-decoration: none;">Compre agora</a>
+            </div>
+            <div class="hero-image1">
+                <img src="assets/images-home/image1.png" alt="Watch 10 Ultra 2025" />
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="section-container">
+            <h2>Principais escolhas dos clientes</h2>
+            <p>Encontre o smartwatch ideal para seu estilo com nossa seleção dos modelos mais vendidos.</p>
+            
+                <div class="products-grid">
+                <div *ngFor="let product of products" class="product-card">
+                    <a routerLink="/smartwatch" class="product-card-link">
+                        <div class="product-image-container">
+                            <img [src]="product.imgSrc" [alt]="product.name" />
+                        </div>
+                        <h3>{{ product.name }}</h3>
+                        <p class="price">{{ product.price }}</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero-section hero-secondary">
+        <div class="section-container">
+            <div class="hero-image">
+                <img src="assets/images-home/image2.png" alt="Novidade Watch 10 Ultra" />
+            </div>
+            <div class="hero-content">
+                <p class="subtitle">Novidade</p>
+                <h2>Watch 10 Ultra</h2>
+                <a routerLink="/smartwatch" class="cta-button" style="text-decoration: none; display: inline-block;">Compre agora</a>
+            </div>
+        </div>
+    </section>
+</main>

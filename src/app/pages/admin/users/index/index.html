@@ -1,0 +1,21 @@
+<div class="admin-card">
+  <h1>Usuários</h1>
+  <ul class="admin-list" *ngIf="items.length > 0">
+    <li class="admin-list-item" *ngFor="let u of items">
+      <div class="admin-item-main">
+        <div class="admin-avatar">{{ initial(u) }}</div>
+        <div>
+          <div class="admin-title">{{ fullName(u) }}</div>
+          <div class="admin-meta">{{ u.email }}</div>
+        </div>
+      </div>
+      <div class="admin-item-actions">
+        <span [class]="roleClass(u)">{{ roleLabel(u) }}</span>
+        <a class="admin-btn" [routerLink]="['/admin/users/edit', u.id]">Editar</a>
+      </div>
+    </li>
+  </ul>
+  <div class="empty-state" *ngIf="!loading && items.length === 0">Nenhum usuário encontrado.</div>
+  <div class="empty-state" *ngIf="loading">Carregando...</div>
+  <div class="access-denied" *ngIf="error">{{ error }}</div>
+</div>

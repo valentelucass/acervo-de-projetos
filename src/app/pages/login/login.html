@@ -1,0 +1,56 @@
+<div class="login-page">
+  <main class="login-container">
+    
+    <div *ngIf="currentUser$ | async as user; else loginFormTemplate" class="login-box">
+      <h1>Você já está conectado</h1>
+      <p class="welcome-message">
+        Bem-vindo(a) de volta, <strong>{{ user.firstName || user.email }}</strong>!
+      </p>
+
+      <a *ngIf="isAdmin$ | async" routerLink="/admin/products" class="submit-btn admin-panel-btn">
+        Acessar Painel do Administrador
+      </a>
+      
+      <button (click)="handleLogout()" class="submit-btn logout-btn">
+        Sair
+      </button>
+
+      <div class="form-links">
+        <a routerLink="/">Ir para a Loja</a>
+        <span>|</span>
+        <a routerLink="/carrinho">Meus Pedidos</a> <span>|</span>
+        <a routerLink="/rastreio">Rastreio</a>
+      </div>
+    </div>
+
+    <ng-template #loginFormTemplate>
+      <div class="login-box">
+        <h1>Acesse sua conta</h1>
+        
+        <form class="login-form" [formGroup]="loginForm" (ngSubmit)="handleSubmit()">
+          <div class="form-group">
+            <label for="email">Endereço e-mail</label>
+            <input type="email" id="email" formControlName="email" autocomplete="email" required />
+            </div>
+          
+          <div class="form-group">
+            <label for="password">Digite a sua senha</label>
+            <input type="password" id="password" formControlName="password" autocomplete="current-password" required />
+          </div>
+          
+          <button type="submit" class="submit-btn" [disabled]="loginForm.invalid">
+            Fazer login
+          </button>
+        </form>
+        
+        <div class="form-links">
+          <a routerLink="/admin/products">Painel administrador</a>
+          <span>|</span>
+          <a routerLink="/cadastro">Fazer cadastro</a>
+          <span>|</span>
+          <a routerLink="/">Esqueci a senha</a> </div>
+      </div>
+    </ng-template>
+
+  </main>
+</div>

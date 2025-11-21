@@ -1,0 +1,133 @@
+<div [class.add-product-page]="!isAdminRoute">
+  
+  <main [class.add-product-container]="!isAdminRoute">
+    <h1>Adicionar produto</h1>
+
+    <form class="add-product-form" (ngSubmit)="handleSubmit()">
+      
+      <div class="form-group">
+        <label for="title">Título</label>
+        <input type="text" id="title" 
+               [(ngModel)]="title" name="title"
+               (ngModelChange)="updateSlug()" 
+               required />
+      </div>
+
+      <div class="form-group">
+        <label for="stockStatus">Status estoque</label>
+        <input type="text" id="stockStatus" 
+               [(ngModel)]="stockStatus" name="stockStatus"
+               readonly
+               placeholder="Será preenchido automaticamente" />
+      </div>
+
+      <div class="form-group">
+        <label for="price">Preço</label>
+        <input type="number" id="price" step="0.01" 
+               [(ngModel)]="price" name="price" 
+               required />
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantidade</label>
+        <input type="number" id="quantity" 
+               [(ngModel)]="quantity" name="quantity"
+               (ngModelChange)="updateStockStatus()"
+               required />
+      </div>
+
+      <div class="form-group">
+        <label for="category">Categoria</label>
+        <input type="text" id="category" 
+               [(ngModel)]="category" name="category" 
+               required />
+      </div>
+
+      <div class="form-group form-images">
+        <label>Imagens</label>
+        <div class="image-uploader" (click)="imageInput.click()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+          <span>Clique aqui para adicionar imagens</span>
+          <input
+            type="file"
+            id="imageInput"
+            #imageInput 
+            multiple
+            accept="image/*"
+            (change)="handleImageUpload($event)"
+            style="display: none;"
+          />
+        </div>
+        
+        <div *ngIf="images.length > 0" class="image-preview-container">
+          <div *ngFor="let image of images; let i = index" class="image-preview">
+            <img [src]="image" [alt]="'Preview ' + (i + 1)" />
+            <button
+              type="button"
+              class="remove-image"
+              (click)="removeImage(i)"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="slug">Slug</label>
+        <input type="text" id="slug" 
+               [(ngModel)]="slug" name="slug"
+               readonly
+               placeholder="Será gerado automaticamente baseado no título" />
+      </div>
+
+      <div class="form-group form-colors">
+        <label>Cores</label>
+        <div class="color-input-container">
+          <input
+            type="color"
+            [(ngModel)]="selectedColor" name="selectedColor"
+            class="color-picker"
+          />
+          <button
+            type="button"
+            (click)="addColor()"
+            class="add-color-btn"
+          >
+            Adicionar Cor
+          </button>
+        </div>
+        <div class="color-swatches">
+          <div *ngFor="let color of colors; let i = index" class="color-swatch-container">
+            <div
+              class="color-swatch"
+              [style.backgroundColor]="color"
+            ></div>
+            <button
+              type="button"
+              class="remove-color"
+              (click)="removeColor(color)"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="sku">SKU</label>
+        <input type="text" id="sku" [(ngModel)]="sku" name="sku" />
+      </div>
+
+      <div class="form-group description-group">
+        <label for="description">Descrição</label>
+        <textarea id="description" rows="6" [(ngModel)]="description" name="description"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="submit-btn">Salvar produto</button>
+      </div>
+    </form>
+  </main>
+  
+</div>

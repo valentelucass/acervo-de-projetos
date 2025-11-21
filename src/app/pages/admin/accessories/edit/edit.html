@@ -1,0 +1,33 @@
+<div class="admin-edit">
+  <h2>Editar Acessório</h2>
+  <form (ngSubmit)="save()">
+    <label>Título
+      <input [(ngModel)]="title" name="title" />
+    </label>
+    <label>Preço
+      <input type="number" [(ngModel)]="price" name="price" />
+    </label>
+    <label>Quantidade
+      <input type="number" [(ngModel)]="quantity" name="quantity" />
+    </label>
+    <label>Status
+      <input [(ngModel)]="stockStatus" name="stockStatus" />
+    </label>
+    <label>Categoria
+      <input [(ngModel)]="category" name="category" />
+    </label>
+    <label>Descrição
+      <textarea [(ngModel)]="description" name="description"></textarea>
+    </label>
+    <label>SKU
+      <input [(ngModel)]="sku" name="sku" />
+    </label>
+    <label>Slug
+      <input [(ngModel)]="slug" name="slug" />
+    </label>
+    <div class="actions">
+      <button type="submit">Salvar</button>
+      <button type="button" (click)="cancel()">Cancelar</button>
+    </div>
+  </form>
+</div>

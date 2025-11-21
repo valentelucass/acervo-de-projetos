@@ -1,0 +1,20 @@
+<div class="admin-card">
+  <h1>Pedidos</h1>
+  <div class="access-denied" *ngIf="error">{{ error }}</div>
+  <ul class="admin-list" *ngIf="items.length > 0">
+    <li class="admin-list-item" *ngFor="let o of items">
+      <div class="admin-item-main">
+        <div>
+          <div class="admin-title">Pedido #{{ o.id }}</div>
+          <div class="admin-meta">Cliente • {{ o.customer || '—' }}</div>
+        </div>
+      </div>
+      <div class="admin-item-actions">
+        <span class="admin-price">{{ priceBRL(o.total) }}</span>
+        <span [class]="statusClass(o.status)">{{ o.status || '—' }}</span>
+      </div>
+    </li>
+  </ul>
+  <div class="empty-state" *ngIf="!loading && items.length === 0">Nenhum pedido cadastrado.</div>
+  <div class="empty-state" *ngIf="loading">Carregando...</div>
+</div>

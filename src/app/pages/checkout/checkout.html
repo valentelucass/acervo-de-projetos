@@ -1,0 +1,174 @@
+<div class="checkout-page">
+  <main class="checkout-container">
+    <h1>Finalizar Pagamento</h1>
+    <div class="checkout-layout">
+      
+      <form class="billing-details-form" [formGroup]="checkoutForm" (ngSubmit)="placeOrder()">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">Primeiro nome</label>
+            <input type="text" id="firstName" formControlName="firstName" 
+                   [class.input-error]="f['firstName'].invalid && f['firstName'].touched" />
+            <div *ngIf="f['firstName'].invalid && f['firstName'].touched" class="error-msg">
+              <small *ngIf="f['firstName'].errors?.['required']">Campo obrigatório</small>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="lastName">Último nome</label>
+            <input type="text" id="lastName" formControlName="lastName" 
+                   [class.input-error]="f['lastName'].invalid && f['lastName'].touched" />
+            <div *ngIf="f['lastName'].invalid && f['lastName'].touched" class="error-msg">
+              <small *ngIf="f['lastName'].errors?.['required']">Campo obrigatório</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="companyName">Nome da Empresa (opcional)</label>
+          <input type="text" id="companyName" formControlName="companyName" />
+        </div>
+
+        <div class="form-group">
+          <label for="country">País / Região</label>
+          <select id="country" formControlName="country" 
+                  [class.input-error]="f['country'].invalid && f['country'].touched">
+            <option value="brasil">Brasil</option>
+          </select>
+          <div *ngIf="f['country'].invalid && f['country'].touched" class="error-msg">
+            <small *ngIf="f['country'].errors?.['required']">Selecione o país</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Endereço</label>
+          <input type="text" id="address" formControlName="address" 
+                 [class.input-error]="f['address'].invalid && f['address'].touched" />
+          <div *ngIf="f['address'].invalid && f['address'].touched" class="error-msg">
+            <small *ngIf="f['address'].errors?.['required']">Campo obrigatório</small>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="city">Cidade</label>
+          <input type="text" id="city" formControlName="city" 
+                 [class.input-error]="f['city'].invalid && f['city'].touched" />
+          <div *ngIf="f['city'].invalid && f['city'].touched" class="error-msg">
+            <small *ngIf="f['city'].errors?.['required']">Campo obrigatório</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="district">Bairro</label>
+          <select id="district" formControlName="district" 
+                  [class.input-error]="f['district'].invalid && f['district'].touched">
+            <option value="osasco">Osasco</option>
+          </select>
+          <div *ngIf="f['district'].invalid && f['district'].touched" class="error-msg">
+            <small *ngIf="f['district'].errors?.['required']">Selecione o bairro</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cep">CEP</label>
+          <input type="text" id="cep" formControlName="cep" placeholder="00000-000"
+                 [class.input-error]="f['cep'].invalid && f['cep'].touched" />
+          <div *ngIf="f['cep'].invalid && f['cep'].touched" class="error-msg">
+            <small *ngIf="f['cep'].errors?.['required']">Campo obrigatório</small>
+            <small *ngIf="f['cep'].errors?.['pattern']">CEP deve ter 8 dígitos</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">Contato</label>
+          <input type="text" id="contact" formControlName="contact" placeholder="(11) 90000-0000"
+                 [class.input-error]="f['contact'].invalid && f['contact'].touched" />
+          <div *ngIf="f['contact'].invalid && f['contact'].touched" class="error-msg">
+            <small *ngIf="f['contact'].errors?.['required']">Campo obrigatório</small>
+            <small *ngIf="f['contact'].errors?.['pattern']">Contato inválido (mín. 10 dígitos)</small>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Endereço e-mail</label>
+          <input type="email" id="email" formControlName="email" 
+                 [class.input-error]="f['email'].invalid && f['email'].touched" />
+          <div *ngIf="f['email'].invalid && f['email'].touched" class="error-msg">
+            <small *ngIf="f['email'].errors?.['required']">Campo obrigatório</small>
+            <small *ngIf="f['email'].errors?.['email']">E-mail inválido</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="additionalInfo">Informações adicionais</label>
+          <textarea id="additionalInfo" rows="4" formControlName="additionalInfo"></textarea>
+        </div>
+        
+        </form>
+
+      <div class="order-summary">
+        <div class="summary-box">
+          <div class="summary-header">
+            <span>Produto</span>
+            <span>Subtotal</span>
+          </div>
+
+          <ng-container *ngIf="items && items.length > 0; else noItems">
+            <div *ngFor="let it of items; trackBy: trackItem" class="summary-item">
+              <span>{{ it.title }} × {{ it.quantity || 1 }}</span>
+              <span>{{ formatBRL((it.price || 0) * (it.quantity || 1)) }}</span>
+            </div>
+          </ng-container>
+
+          <ng-template #noItems>
+            <div class="summary-item">
+              <span>Nenhum item no checkout</span>
+              <span>{{ formatBRL(0) }}</span>
+            </div>
+          </ng-template>
+
+          <div class="summary-subtotal">
+            <span>Subtotal</span>
+            <span>{{ formatBRL(subtotal) }}</span>
+          </div>
+          <div class="summary-total">
+            <span>Total</span>
+            <span>{{ formatBRL(subtotal) }}</span>
+          </div>
+        </div>
+        
+        <div class="payment-methods">
+           <div class="payment-option">
+              <input type="radio" id="bankTransfer" name="paymentMethod" checked />
+              <label for="bankTransfer">Pagamento via Transferência Bancária</label>
+              <div class="payment-description">
+                  Faça seu pagamento...
+              </div>
+            </div>
+            <div class="payment-option">
+                <input type="radio" id="creditCard" name="paymentMethod" />
+                <label for="creditCard">Cartão de Crédito/Débito</label>
+            </div>
+            <div class="payment-option">
+                <input type="radio" id="onDelivery" name="paymentMethod" />
+                <label for="onDelivery">Pagamento na entrega</label>
+            </div>
+        </div>
+        <p class="privacy-note">
+          Seus dados pessoais... <a routerLink="/">Política de Privacidade</a>.
+        </p>
+        
+        <button type="button" (click)="placeOrder()" class="place-order-btn">Efetuar Compra</button>
+      </div>
+    </div>
+  </main>
+
+  <div *ngIf="orderPlaced" class="modal-overlay" (click)="closeModal()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <h3>Compra finalizada!</h3>
+      <p>Obrigado pela compra. Você receberá atualizações por e-mail.</p>
+      <button class="modal-btn" (click)="closeModal()">Fechar</button>
+    </div>
+  </div>
+</div>

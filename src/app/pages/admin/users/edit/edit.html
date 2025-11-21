@@ -1,0 +1,30 @@
+<div class="admin-edit">
+  <h2>Editar Usuário</h2>
+  <form (ngSubmit)="save()">
+    <label>Nome
+      <input [(ngModel)]="firstName" name="firstName" />
+    </label>
+    <label>Sobrenome
+      <input [(ngModel)]="lastName" name="lastName" />
+    </label>
+    <label>Empresa
+      <input [(ngModel)]="companyName" name="companyName" />
+    </label>
+    <label>E-mail
+      <input [(ngModel)]="email" name="email" />
+    </label>
+    <label>Senha
+      <input type="password" [(ngModel)]="password" name="password" />
+    </label>
+    <label>Perfil
+      <select [(ngModel)]="role" name="role">
+        <option value="user">Usuário</option>
+        <option value="admin">Admin</option>
+      </select>
+    </label>
+    <div class="actions">
+      <button type="submit">Salvar</button>
+      <button type="button" (click)="cancel()">Cancelar</button>
+    </div>
+  </form>
+</div>
