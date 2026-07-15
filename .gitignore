@@ -1,0 +1,35 @@
+# Dados de entrada e resultados locais: podem conter comprovantes e informações sensíveis.
+/data/
+/output/
+
+# Pesquisa local desativada no fluxo de produção.
+/models/
+/src/experiments/
+
+# Ambiente Python e artefatos gerados.
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs e arquivos temporários de validação visual.
+*.log
+diagnostico_*.png
+validacao_*.png
+
+# Configuração local de IDE e sistema operacional.
+/.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Somente o ícone nº 5 é usado pela aplicação.
+/public/rpa-icons/*
+!/public/rpa-icons/rpa_icon_5.png
