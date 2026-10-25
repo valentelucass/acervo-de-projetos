@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequência das cenas</title>
+<style>
+body{font:16px system-ui;background:#101820;color:#edf3f6;max-width:1200px;margin:auto;padding:24px}
+h1{margin-bottom:6px}p{line-height:1.5;color:#bacbd5}a{color:#8dded6}button,select,input{font:inherit}
+button,select{padding:10px;background:#223340;color:white;border:1px solid #617886;border-radius:6px}
+button{cursor:pointer}button:disabled{opacity:.4;cursor:default}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}
+#main,video{width:100%;max-height:48vh;object-fit:contain;background:#050a0e}#slider{width:100%}
+#strip{display:flex;gap:10px;overflow:auto;margin:18px 0;padding-bottom:12px}#strip button{min-width:180px;width:180px;padding:4px}
+#strip img{width:100%;height:100px;object-fit:contain}#strip button[aria-pressed=true]{border:3px solid #8dded6}
+#empty{padding:30px}small{color:#bacbd5}summary{cursor:pointer;margin:20px 0}
+</style>
+<h1>Sequência das cenas</h1>
+<p id="status"></p>
+<p>Compare as imagens para acompanhar mudanças de enquadramento e dos elementos da cena.
+A reprodução abaixo mostra amostras: movimentos rápidos entre elas podem não aparecer. Para conferir a animação contínua, abra o vídeo original.</p>
+<div class="controls"><label for="scene">Tomada</label><select id="scene"></select>
+<button id="previousScene">← Tomada</button><button id="nextScene">Tomada →</button></div>
+<img id="main" alt="Amostra da tomada selecionada"><p id="empty" hidden>Nenhuma amostra disponível nesta tomada.</p>
+<div class="controls"><button id="previous">← Quadro</button><button id="play">Reproduzir amostras</button><button id="next">Quadro →</button>
+<label for="speed">Velocidade</label><select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<output id="time" aria-live="polite"></output></div>
+<input id="slider" type="range" min="0" value="0" aria-label="Posição na sequência">
+<div id="strip"></div>
+<details><summary>Conferir no vídeo original</summary>
+<p><a id="source">Abrir arquivo original</a>. Se o caminho mudou ou o formato não for reproduzido, selecione uma cópia compatível no computador.</p>
+<input id="file" type="file" accept="video/*,.mkv,.avi" aria-label="Selecionar vídeo original">
+<div class="controls"><button id="playScene">Reproduzir trecho da tomada</button></div>
+<video id="video" controls preload="none"></video><p id="videoMessage"></p>
+<small>O seletor usa apenas um arquivo local. Use o mesmo vídeo, sem alterar início ou velocidade. A precisão da busca depende do navegador.</small>
+</details>
+<p><a href="catalogo.md">Catálogo</a> · <a href="sequencia.csv">Tempos das amostras</a> · <a href="manifest.json">Manifesto</a></p>
+<script type="application/json" id="data">__SCENE_DATA__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id);
+let sceneIndex=0, index=0, timer=null, playing=false, blob=null, stopAt=null;
+const current=()=>data.scenes[sceneIndex];
+const samples=()=>current()?.samples||[];
+el('status').textContent=`Extração: ${data.status}. Intervalo solicitado: ${data.interval} s, mais início e último quadro de cada tomada. Tempos exibidos correspondem aos quadros reais.`;
+data.scenes.forEach((s,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${s.id} · ${s.start.toFixed(3)}–${s.end.toFixed(3)} s`;el('scene').append(o)});
+function stop(){clearTimeout(timer);playing=false;el('play').textContent='Reproduzir amostras'}
+function render(){
+ const list=samples(),sample=list[index];el('main').hidden=!sample;el('empty').hidden=!!sample;
+ for(const id of ['previous','next','play','slider'])el(id).disabled=!sample;
+ el('previous').disabled=!sample||index===0;el('next').disabled=!sample||index===list.length-1;
+ el('slider').max=Math.max(0,list.length-1);el('slider').value=index;
+ el('previousScene').disabled=sceneIndex===0;el('nextScene').disabled=sceneIndex>=data.scenes.length-1;
+ el('playScene').disabled=!current();
+ if(sample){el('main').src=sample.image_path;el('main').alt=`${current().id}, ${sample.timecode}`;el('time').textContent=`${sample.timecode} · +${sample.scene_seconds.toFixed(3)} s na tomada · quadro ${sample.frame}`}
+ else{el('main').removeAttribute('src');el('time').textContent=''}
+ [...el('strip').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+}
+function selectScene(i){stop();el('video').pause();stopAt=null;sceneIndex=i;index=0;el('scene').value=i;el('strip').replaceChildren();
+ samples().forEach((s,i)=>{const b=document.createElement('button'),img=document.createElement('img'),label=document.createElement('span');
+ img.src=s.image_path;img.loading='lazy';img.alt=`Quadro ${s.frame}`;label.textContent=s.timecode;b.append(img,label);b.onclick=()=>{stop();index=i;render()};el('strip').append(b)});render();}
+function schedule(){const list=samples();if(index>=list.length-1){stop();return}
+ timer=setTimeout(()=>{index++;render();schedule()},1000*(list[index+1].seconds-list[index].seconds)/Number(el('speed').value));}
+el('scene').onchange=()=>selectScene(Number(el('scene').value));
+el('previousScene').onclick=()=>selectScene(sceneIndex-1);el('nextScene').onclick=()=>selectScene(sceneIndex+1);
+el('previous').onclick=()=>{stop();index--;render()};el('next').onclick=()=>{stop();index++;render()};
+el('slider').oninput=()=>{stop();index=Number(el('slider').value);render()};
+el('play').onclick=()=>{if(playing){stop();return}if(index===samples().length-1)index=0;playing=true;el('play').textContent='Pausar';render();schedule()};
+el('speed').onchange=()=>{if(playing){clearTimeout(timer);schedule()}};
+if(data.source){const url=data.source.split('/').map(encodeURIComponent).join('/');el('source').href=url;el('video').src=url}
+else el('source').textContent='Origem indisponível; selecione o vídeo local';
+el('file').onchange=()=>{if(!el('file').files[0])return;el('video').pause();stopAt=null;if(blob)URL.revokeObjectURL(blob);blob=URL.createObjectURL(el('file').files[0]);el('video').src=blob;el('videoMessage').textContent=''};
+el('playScene').onclick=async()=>{try{stop();stopAt=current().end;el('video').currentTime=current().start;await el('video').play()}catch(e){el('videoMessage').textContent='Não foi possível reproduzir. Selecione o vídeo original em formato compatível com o navegador.'}};
+el('video').ontimeupdate=()=>{if(stopAt!==null&&el('video').currentTime>=stopAt){el('video').pause();stopAt=null}};
+el('video').onerror=()=>{el('videoMessage').textContent='Vídeo ausente ou formato incompatível com este navegador. As amostras continuam disponíveis.'};
+selectScene(0);
+</script>
+</html>

@@ -1,0 +1,334 @@
+{
+  "communities": {
+    "0": [
+      "bisect",
+      "completedprocess",
+      "cv2",
+      "fractions",
+      "importlib",
+      "importlib_metadata",
+      "io",
+      "json",
+      "math",
+      "numpy",
+      "os",
+      "pathlib",
+      "pil",
+      "re",
+      "src_referencias_yungay_verificar",
+      "src_referencias_yungay_verificar_rationale_1",
+      "src_tools_scene_bank_common",
+      "src_tools_scene_bank_common_command",
+      "src_tools_scene_bank_common_rationale_1",
+      "src_tools_scene_bank_common_subprocess_options",
+      "src_tools_scene_bank_common_timecode",
+      "src_tools_scene_bank_detection",
+      "src_tools_scene_bank_detection_rationale_1",
+      "src_tools_scene_bank_tests_test_scene_bank",
+      "src_tools_scene_bank_tests_test_scene_bank_rationale_1",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_interval_below_frame_period_deduplicates_and_terminates",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_noninteractive_no_input_and_invalid_arguments",
+      "src_tools_scene_bank_timeline",
+      "src_tools_scene_bank_timeline_plan_samples",
+      "src_tools_scene_bank_timeline_rationale_1",
+      "src_tools_scene_bank_timeline_rationale_14",
+      "subprocess",
+      "tempfile",
+      "time",
+      "unittest",
+      "unittest_mock"
+    ],
+    "1": [
+      "array",
+      "exception",
+      "html",
+      "src_tools_scene_bank_common_rationale_25",
+      "src_tools_scene_bank_common_scenebankerror",
+      "src_tools_scene_bank_detection_decoded_frames",
+      "src_tools_scene_bank_detection_detect_scenes",
+      "src_tools_scene_bank_detection_fraction",
+      "src_tools_scene_bank_detection_frame_seconds",
+      "src_tools_scene_bank_detection_probe_video",
+      "src_tools_scene_bank_detection_py_logger",
+      "src_tools_scene_bank_detection_py_path",
+      "src_tools_scene_bank_detection_rationale_131",
+      "src_tools_scene_bank_detection_rationale_139",
+      "src_tools_scene_bank_export",
+      "src_tools_scene_bank_export_candidate_indices",
+      "src_tools_scene_bank_export_contact_sheets",
+      "src_tools_scene_bank_export_export_frames",
+      "src_tools_scene_bank_export_frame_quality",
+      "src_tools_scene_bank_export_py_logger",
+      "src_tools_scene_bank_export_py_path",
+      "src_tools_scene_bank_export_rank",
+      "src_tools_scene_bank_export_rationale_1",
+      "src_tools_scene_bank_export_save_jpg",
+      "src_tools_scene_bank_export_verify_outputs",
+      "src_tools_scene_bank_export_write_indexes",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_export_failure_partial_status",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_export_failure_partial_status_fail_second",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_interrupted_export_decode_is_partial",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_interrupted_export_decode_is_partial_interrupted",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_sample_write_failure_cannot_report_complete",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_sample_write_failure_cannot_report_complete_fail_sample",
+      "src_tools_scene_bank_timeline_py_path",
+      "src_tools_scene_bank_timeline_verify_samples",
+      "src_tools_scene_bank_timeline_write_timeline"
+    ],
+    "2": [
+      "src_tools_scene_bank_common_executable",
+      "src_tools_scene_bank_tests_test_scene_bank_py_path",
+      "src_tools_scene_bank_tests_test_scene_bank_rationale_39",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_assert_bank",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_ffmpeg_video",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_invoke",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_setup",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_setupclass",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_teardownclass",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_a_b_a_keeps_repeated_shot",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_contact_sheet_pagination_and_relative_paths",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_continuous_motion_is_not_fragmented",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_continuous_six_seconds_one_jpg",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_corrupt_file_and_truncated_source",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_dark_center_uses_only_internal_candidate",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_dark_shot_is_exported_and_flagged",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_doctor_never_downloads",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_download_failure_records_reason_without_secret",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_fractional_fps_mkv_quantized_pts",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_fractional_fps_mp4_real_decoding",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_interruption_preserves_manifest_and_releases_decoder",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_live_video_is_rejected_before_download",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_missing_ffprobe_records_failed_status",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_nonzero_source_pts_are_recorded",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_one_frame_video",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_output_directory_is_a_file",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_rerun_isolated_max_width_and_no_sheets",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_sampling_interval_and_disabled_timeline",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_short_shots_and_last_edge",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_three_shots_two_seconds_each",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_twenty_seconds_still_one_shot",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_vfr_rejected_without_false_success",
+      "src_tools_scene_bank_tests_test_scene_bank_synthetic"
+    ],
+    "3": [
+      "logging",
+      "logrecord",
+      "src_tools_scene_bank_cli_run",
+      "src_tools_scene_bank_cli_run_checkpoint",
+      "src_tools_scene_bank_common_atomic_json",
+      "src_tools_scene_bank_common_clean_message",
+      "src_tools_scene_bank_common_make_logger",
+      "src_tools_scene_bank_common_progress",
+      "src_tools_scene_bank_common_progress_init",
+      "src_tools_scene_bank_common_progress_update",
+      "src_tools_scene_bank_common_py_logger",
+      "src_tools_scene_bank_common_py_path",
+      "src_tools_scene_bank_common_safeformatter",
+      "src_tools_scene_bank_common_safeformatter_format",
+      "src_tools_scene_bank_source",
+      "src_tools_scene_bank_source_downloadlogger",
+      "src_tools_scene_bank_source_downloadlogger_debug",
+      "src_tools_scene_bank_source_downloadlogger_error",
+      "src_tools_scene_bank_source_downloadlogger_info",
+      "src_tools_scene_bank_source_downloadlogger_init",
+      "src_tools_scene_bank_source_downloadlogger_warning",
+      "src_tools_scene_bank_source_fingerprint",
+      "src_tools_scene_bank_source_obtain_source",
+      "src_tools_scene_bank_source_obtain_source_finite_only",
+      "src_tools_scene_bank_source_obtain_source_hook",
+      "src_tools_scene_bank_source_py_logger",
+      "src_tools_scene_bank_source_py_path",
+      "src_tools_scene_bank_source_rationale_1",
+      "unicodedata",
+      "urllib_parse",
+      "uuid"
+    ],
+    "4": [
+      "shutil",
+      "src_tools_scene_bank_library",
+      "src_tools_scene_bank_library_cache_folder",
+      "src_tools_scene_bank_library_cached_title",
+      "src_tools_scene_bank_library_manifest_data",
+      "src_tools_scene_bank_library_output_folder",
+      "src_tools_scene_bank_library_prune_libraries",
+      "src_tools_scene_bank_library_py_path",
+      "src_tools_scene_bank_library_rationale_1",
+      "src_tools_scene_bank_library_rationale_21",
+      "src_tools_scene_bank_library_rationale_41",
+      "src_tools_scene_bank_library_rationale_59",
+      "src_tools_scene_bank_library_rationale_79",
+      "src_tools_scene_bank_library_rename_library",
+      "src_tools_scene_bank_library_titled_folder",
+      "src_tools_scene_bank_source_parse_source",
+      "src_tools_scene_bank_source_slug",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_named_libraries_and_limit_of_five",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_url_normalization_and_safe_names"
+    ],
+    "5": [
+      "argparse",
+      "argumentparser",
+      "datetime",
+      "src_tools_extrair_cenas",
+      "src_tools_extrair_cenas_rationale_1",
+      "src_tools_scene_bank_cli",
+      "src_tools_scene_bank_cli_doctor",
+      "src_tools_scene_bank_cli_main",
+      "src_tools_scene_bank_cli_parser",
+      "src_tools_scene_bank_cli_parser_error",
+      "src_tools_scene_bank_cli_parser_format_help",
+      "src_tools_scene_bank_cli_positive",
+      "src_tools_scene_bank_cli_positive_int",
+      "src_tools_scene_bank_cli_rationale_1",
+      "src_tools_scene_bank_common_environment",
+      "src_tools_scene_bank_init",
+      "src_tools_scene_bank_init_rationale_1",
+      "sys"
+    ],
+    "6": [
+      "collections",
+      "csv",
+      "hashlib",
+      "src_referencias_yungay_compilar",
+      "src_referencias_yungay_compilar_distribution",
+      "src_referencias_yungay_compilar_link",
+      "src_referencias_yungay_compilar_links",
+      "src_referencias_yungay_compilar_num",
+      "src_referencias_yungay_compilar_rationale_1",
+      "src_referencias_yungay_compilar_sid",
+      "src_referencias_yungay_compilar_tc",
+      "statistics"
+    ],
+    "7": [
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist_enter",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist_exit",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist_extract_info",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist_init",
+      "src_tools_scene_bank_tests_test_scene_bank_scenebanktests_test_cache_reused_without_network_and_no_playlist_process_ie_result"
+    ]
+  },
+  "cohesion": {
+    "0": 0.09841269841269841,
+    "1": 0.10252100840336134,
+    "2": 0.12834224598930483,
+    "3": 0.1053763440860215,
+    "4": 0.1871345029239766,
+    "5": 0.1503267973856209,
+    "6": 0.19696969696969696,
+    "7": 0.3333333333333333
+  },
+  "gods": [
+    {
+      "id": "src_tools_scene_bank_tests_test_scene_bank_scenebanktests",
+      "label": "SceneBankTests",
+      "degree": 39
+    },
+    {
+      "id": "src_tools_scene_bank_common_scenebankerror",
+      "label": "SceneBankError",
+      "degree": 24
+    },
+    {
+      "id": "src_tools_scene_bank_cli_run",
+      "label": "run()",
+      "degree": 20
+    },
+    {
+      "id": "src_tools_scene_bank_export_export_frames",
+      "label": "export_frames()",
+      "degree": 14
+    },
+    {
+      "id": "src_tools_scene_bank_source_obtain_source",
+      "label": "obtain_source()",
+      "degree": 13
+    },
+    {
+      "id": "src_tools_scene_bank_common_clean_message",
+      "label": "clean_message()",
+      "degree": 12
+    },
+    {
+      "id": "src_tools_scene_bank_common_progress",
+      "label": "Progress",
+      "degree": 11
+    },
+    {
+      "id": "src_tools_scene_bank_detection_probe_video",
+      "label": "probe_video()",
+      "degree": 11
+    },
+    {
+      "id": "src_tools_scene_bank_detection_detect_scenes",
+      "label": "detect_scenes()",
+      "degree": 11
+    },
+    {
+      "id": "src_tools_scene_bank_detection_decoded_frames",
+      "label": "decoded_frames()",
+      "degree": 9
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "SceneBankError",
+      "source_files": [
+        "src/tools/scene_bank/cli.py",
+        "src/tools/scene_bank/common.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "SceneBankTests",
+      "target": "SceneBankError",
+      "source_files": [
+        "src/tools/scene_bank/tests/test_scene_bank.py",
+        "src/tools/scene_bank/common.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "run()",
+      "target": "environment()",
+      "source_files": [
+        "src/tools/scene_bank/cli.py",
+        "src/tools/scene_bank/common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "run()",
+      "target": "SceneBankError",
+      "source_files": [
+        "src/tools/scene_bank/cli.py",
+        "src/tools/scene_bank/common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "run()",
+      "target": "detect_scenes()",
+      "source_files": [
+        "src/tools/scene_bank/cli.py",
+        "src/tools/scene_bank/detection.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

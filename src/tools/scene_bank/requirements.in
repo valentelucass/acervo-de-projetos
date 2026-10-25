@@ -1,0 +1,9 @@
+# API conferida na série 0.7; não migrar para 0.8 sem revisar a integração.
+scenedetect==0.7.1
+opencv-python==4.12.0.88
+numpy==2.2.6
+Pillow==12.3.0
+yt-dlp[default]==2026.8.19
+# Executável real, isolado no ambiente; necessário ao suporte completo ao YouTube.
+deno==2.9.6
+packaging==25.0

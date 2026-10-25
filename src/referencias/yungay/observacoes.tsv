@@ -1,0 +1,944 @@
+id|tipo|escala|ponto|paleta|observacao
+1|territorio|PG|alto|mista|Cidade compacta ocupa a base do vale; igreja clara central e maciço nevado fecham a composição em profundidade.
+2|objeto|PD|frontal|quente|Relógio analógico sobre parede de reboco gasto; faixa de luz lateral e sombra delimitam o mostrador.
+3|gelo|PG|alto|fria|Cordilheira coberta de neve e língua glacial entre cristas; diagonais conduzem ao fundo.
+4|gelo|PA|alto|fria|Blocos de gelo fraturados formam uma borda irregular; rocha escura aparece à direita.
+5|arquitetura|PG|nivel|quente|Rua de pedra converge entre casas brancas de telha; cão deitado no primeiro plano e montanhas ao fundo.
+6|processo|PG|alto|fria|Frente volumosa de material cinza e nuvem branca encosta na malha urbana vista obliquamente.
+7|territorio|PG|alto|mista|Panorama da cidade ao pé de vale profundo; vegetação amarela no primeiro plano e pico nevado central.
+8|arquitetura|PG|baixo|quente|Fachada branca e ocre ocupa a esquerda; rua de pedra, pequenas figuras e montanha seguem para a direita.
+9|cotidiano|PG|alto|quente|Arquibancada cheia em diagonal circunda campo verde; relevo e luz baixa fecham o estádio.
+10|arquitetura|PG|alto|quente|Grande praça pavimentada cercada por arcadas e edifícios claros; pico isolado aparece no horizonte.
+11|processo|PG|alto|fria|Blocos enormes e fragmentos de gelo ou rocha se sobrepõem a construções pequenas sob uma parede elevada.
+12|territorio|PG|alto|mista|Cidade encaixada entre encostas em sombra; pico branco iluminado domina o terço superior.
+13|objeto|PD|nivel|quente|Pequena placa de letras gastas sobre suporte de barro; fundo do vale muito desfocado.
+14|territorio|PG|nivel|mista|Capim alto no primeiro plano esquerdo, cultivos e povoado ao centro, montanha nevada ao fundo.
+15|territorio|PG|alto|mista|Telhados urbanos ocupam a metade inferior; cume iluminado rosado emerge entre encostas escuras.
+16|gelo|PG|alto|fria|Massa glacial rugosa recobre a encosta; duas cavidades escuras pontuam a superfície clara.
+17|territorio|PG|nivel|mista|Pequena faixa de casas na base do quadro contrasta com a enorme vertente branca acima.
+18|territorio|PG|alto|mista|Povoado e campos seguem o eixo estreito do vale até a montanha central.
+19|territorio|PG|alto|mista|Igreja, quarteirões e estádio aparecem juntos diante de montanha nevada; contraste entre elementos humanos e relevo.
+20|territorio|PG|alto|neutra|Relevo extenso de vales e encostas escuras; pequena mancha agrícola iluminada à direita.
+21|cartela|PG|frontal|grafica|Fundo quase preto com ponto luminoso e flare horizontal; fase visual da vinheta, sem título legível.
+22|cartela|PG|frontal|grafica|Logotipo branco central, filete amarelo e palavra de apresentação sobre fundo escuro.
+23|cartela|PG|frontal|grafica|Mesmo desenho da vinheta recoberto por véu cinza claro; possível transição dentro do mesmo elemento gráfico.
+24|cartela|PG|frontal|quente|Título de capítulo central em branco sobre vale desfocado e escurecido; pequena indicação superior em amarelo.
+25|territorio|PG|alto|quente|Paisagem agrícola ampla com povoado entre árvores e encostas; neve distante e luz lateral.
+26|agua_cultivo|PG|alto|quente|Terraços de pedra banhados por luz dourada; névoa luminosa e ave em silhueta sobre o vale.
+27|agua_cultivo|PG|alto|quente|Rio central brilhante atravessa terraços verdes; horizonte luminoso entre encostas simétricas.
+28|territorio|PG|nivel|neutra|Capim seco em primeiro plano e montanhas rochosas sem neve sob céu nublado.
+29|gelo|PG|alto|fria|Mar de picos e encostas nevadas acima de uma camada de nuvens; recorte amplo e oblíquo.
+30|gelo|PG|alto|fria|Cordilheira nevada quase igual à imagem anterior; conservar o registro e conferir se o limite representa corte real.
+31|gelo|PG|nivel|mista|Cume nevado rosado acima de vale em sombra; contraste quente no topo e frio na base.
+32|gelo|PG|alto|fria|Cristas nevadas em diagonal dominam o quadro; gelo branco, rocha escura e céu azul.
+33|gelo|PG|alto|fria|Língua glacial sinuosa ocupa o centro do vale; estrias do gelo desenham linhas convergentes.
+34|territorio|PG|alto|mista|Campos parcelados, cidade e igreja diante de cadeia nevada; sucessão de faixas de profundidade.
+35|arquitetura|PG|nivel|quente|Caminho de terra entre cerca vegetal e casas brancas com base de pedra; postes e montanhas ao fundo.
+36|agua_cultivo|PA|nivel|quente|Milho e cereais em primeiro plano; terraços com muros de pedra repetem linhas horizontais na encosta.
+37|agua_cultivo|PG|alto|neutra|Rio claro ocupa o eixo central entre campos em terraços e encostas verdes.
+38|agua_cultivo|PG|alto|quente|Terraços e curso d'água vistos contra o sol baixo; atmosfera dourada e contraste forte.
+39|agua_cultivo|PD|alto|fria|Água branca espumosa sobre pedras escuras; textura líquida preenche quase todo o quadro.
+40|agua_cultivo|PA|baixo|neutra|Canal estreito de irrigação percorre diagonal entre fileiras de plantas verdes e muros baixos.
+41|territorio|PG|alto|mista|Vale e terraços em sombra azulada sob montanha com topo iluminado em rosa.
+42|arquitetura|PA|nivel|quente|Escadaria e muros de pedra no primeiro plano acompanham a encosta; vale nevado e sol lateral ao fundo.
+43|objeto|PD|baixo|quente|Pedra lascada de superfície facetada sobre solo terroso; fundo vegetal desfocado e luz rasante.
+44|arquitetura|PG|alto|neutra|Conjunto de ruínas de pedra entre montanhas e nuvens; caixa de texto informativo na parte inferior.
+45|arquitetura|PA|nivel|quente|Portal de pedra com relevo ornamentado e pessoa lateral como escala; texto informativo sobreposto na base.
+46|arquitetura|PG|alto|quente|Praça retangular e igreja clara no eixo central; telhados conduzem o olhar para o edifício.
+47|agua_cultivo|PG|alto|fria|Rio serpenteia por terraços; nuvens baixas atravessam visualmente a faixa média do vale.
+48|arquitetura|PG|nivel|quente|Tronco de palmeira dominante no primeiro plano; pátio com arcadas e pequenas figuras atrás.
+49|arquitetura|PG|frontal|quente|Praça com palmeiras e igreja frontal; sombras longas desenham diagonais sobre o chão.
+50|cotidiano|PA|baixo|quente|Pessoas de chapéu e roupas coloridas caminham por rua de pedra entre fachadas brancas; ponto de vista muito baixo.
+51|arquitetura|PD|baixo|quente|Reboco branco irregular, telhas e coluna de madeira vistos de perto; pedra desfocada ocupa a borda inferior.
+52|territorio|PG|alto|fria|Vista do povoado e parcelas agrícolas no fundo do vale; montanhas nevadas no horizonte.
+53|arquitetura|PG|baixo|quente|Palmeiras recortadas contra céu azul e sol baixo; pátio de arcadas delimita a base.
+54|arquitetura|PA|baixo|quente|Fachada de igreja com duas torres e sino central, reboco branco e portal de pedra trabalhada.
+55|cotidiano|PG|alto|quente|Arquibancada, campo e montanhas; pessoas com mantas coloridas repetem formas no primeiro plano.
+56|cotidiano|PA|nivel|quente|Grupo na arquibancada com braços erguidos; linhas da cobertura e do público conduzem ao campo.
+57|arquitetura|PG|nivel|quente|Praça pavimentada com palmeiras, cão e pequenas figuras; contraluz destaca montanhas ao fundo.
+58|cotidiano|PA|frontal|quente|Fachada de comércio com pães, letreiro em português e duas pessoas; textura terrosa e luz lateral.
+59|cotidiano|PG|nivel|neutra|Pessoa junto a uma vassoura em pátio aberto; varanda e edifício de dois andares ao fundo.
+60|cotidiano|PM|nivel|neutra|Três pessoas de roupa branca voltadas umas às outras junto a parede e janelas de madeira; documentos ou pranchetas nas mãos.
+61|territorio|PG|alto|mista|Vale agrícola amplo e povoado em sombra; nuvens e picos recebem luz dourada distante.
+62|pessoa|PM|nivel|quente|Vendedor de chapéu atrás de banca com sacos e produtos vegetais; edifício de pedra ao fundo.
+63|cotidiano|PG|nivel|quente|Feira cheia, pessoas com cestos e roupas coloridas entre montes de produtos; praça e montanhas fecham o espaço.
+64|cotidiano|PG|nivel|quente|Feira e enquadramento muito próximos do registro anterior; manter como unidade detectada sem supor mudança de ação.
+65|cotidiano|PG|alto|neutra|Grupo com cargas e animais em trilha estreita sobre encosta; cidade e terraços aparecem muito abaixo.
+66|objeto|PD|baixo|quente|Mãos seguram saco de tecido junto a batatas, cebolas e grãos sobre mesa rústica.
+67|interior|PD|nivel|quente|Balcão de madeira com mãos nas bordas, lampião, tecidos e pequenos frascos ao fundo.
+68|arquitetura|PA|frontal|quente|Porta de farmácia em fachada ocre, prateleiras de frascos no interior e placa acima.
+69|territorio|PG|alto|fria|Vale azul ao anoitecer; pequeno núcleo urbano iluminado em laranja sob montanha nevada.
+70|cotidiano|PG|baixo|quente|Rua de feira com pessoas, cargas e animal; contraluz atravessa atmosfera poeirenta.
+71|territorio|PG|alto|mista|Casas esparsas e hortas numa encosta; figuras em caminho central e pequenas colunas de fumaça.
+72|territorio|PG|nivel|mista|Montanha triangular em silhueta diante de céu alaranjado; janela iluminada na borda esquerda.
+73|objeto|PD|obliquo|quente|Algarismos gravados em superfície terrosa recebem luz rasante; leitura numérica não confirmada na miniatura.
+74|agua_cultivo|PG|alto|quente|Rio reflete o pôr do sol entre terraços de pedra e encostas; brilho concentrado no eixo central.
+75|cotidiano|PA|nivel|quente|Pessoa com grande cesto e comerciante diante de tecidos listrados e vasos; rua em contraluz ao fundo.
+76|cotidiano|PG|nivel|neutra|Crianças reunidas em torno de bola numa rua de terra; igreja e fachadas enquadram a brincadeira.
+77|gelo|PG|nivel|mista|Cume nevado iluminado de rosa entre nuvens e encostas escuras.
+78|pessoa|PM|frontal|quente|Pessoa de tranças e blusa bordada centralizada na rua; outras pessoas desfocadas atrás.
+79|documento|PD|obliquo|quente|Folha manuscrita e tinteiro sobre madeira; foco raso deixa parte do texto ilegível.
+80|pessoa|PM|lateral|quente|Homem escreve à mesa junto a janela e luminária; papel, madeira e luz lateral definem o ambiente.
+81|agua_cultivo|PG|alto|quente|Terraços repetidos nas duas encostas e rio central conduzem ao horizonte iluminado.
+82|territorio|PG|alto|fria|Povoado em baixa luz ao longo de rio; montanha e céu ocupam o fundo.
+83|pessoa|PM|obliquo|quente|Músico de chapéu e manta toca pequeno instrumento de cordas; mãos e instrumento ganham destaque.
+84|cotidiano|PG|nivel|quente|Pessoas com roupas coloridas em pátio de pedra sob bandeirolas; músicos sentados à esquerda.
+85|documento|PD|alto|quente|Partitura manuscrita sobre mesa com caneta; bloco de texto informativo sobreposto na parte inferior.
+86|objeto|PD|nivel|quente|Pequeno pássaro amarelo pousa em parapeito; montanhas desfocadas atrás e legenda informativa abaixo.
+87|territorio|PG|alto|mista|Povoado e campos atravessados por rio diante de picos nevados; luz suave no horizonte.
+88|arquitetura|PG|baixo|quente|Pombos no primeiro plano de praça de pedra; fachadas e sol baixo ao fundo.
+89|objeto|PD|obliquo|quente|Placa de azulejo com nome de lugar em parede texturada; profundidade de campo muito curta.
+90|arquitetura|PG|baixo|quente|Rua de pedra vazia entre muros e copa de árvore pendente; luz solar ao fundo da perspectiva.
+91|arquitetura|PG|nivel|quente|Caminho de pedra entre árvores e paredes antigas; folhas emolduram a parte superior.
+92|arquitetura|PG|nivel|quente|Rua estreita entre muros terrosos, árvore isolada no eixo e céu de pôr do sol.
+93|arquitetura|PA|frontal|quente|Entrada em arco de capela pequena, flores ao redor e cruz no alto; reboco rústico iluminado lateralmente.
+94|objeto|PA|frontal|quente|Pequeno altar com imagem, flores e tecidos sob bandeirolas, colocado contra muro de barro.
+95|objeto|PD|baixo|quente|Bola encostada no poste de um gol rústico; pátio vazio desfocado e contraluz.
+96|arquitetura|PG|frontal|quente|Igreja e palmeiras no centro de praça ampla; montanha branca preenche o horizonte.
+97|arquitetura|PA|baixo|quente|Fachada de igreja em pedra domina a esquerda; pico nevado e palmeiras aparecem por trás.
+98|objeto|PD|baixo|quente|Pedras do pavimento recebem reflexo dourado; fachada ao fundo fora de foco.
+99|gelo|PG|baixo|fria|Montanha nevada central enquadrada pelas copas de palmeiras nas bordas.
+100|arquitetura|PG|frontal|quente|Praça e igreja sob iluminação dourada de fim de dia; palmeiras e pico distante.
+101|cartela|PG|frontal|fria|Texto branco sobre nome de montanha aplicado diretamente numa vista de glaciar e neve.
+102|territorio|PG|alto|mista|Campos e povoado no vale com maciço de dois cumes ao fundo; encosta direita iluminada.
+103|gelo|PA|baixo|fria|Cume piramidal nevado contra céu com nuvens; vertentes contrastadas ocupam quase todo o quadro.
+104|objeto|PD|obliquo|quente|Inscrição de altitude esculpida em pedra áspera; montanhas desfocadas atrás, sem validação da medida exibida.
+105|gelo|PG|baixo|fria|Montanha de cristas agudas e neve contra céu azul intenso; pequeno véu de nuvem junto ao topo.
+106|territorio|PG|alto|quente|Povoado e cultivos dourados sob feixes de luz; cordilheira clara e nuvens ao fundo.
+107|territorio|PG|nivel|quente|Árvores verticais recortam uma vista distante de maciço montanhoso; atmosfera suave em camadas.
+108|gelo|PA|nivel|mista|Topo largo coberto de neve com luz rosada; sulcos e faces em sombra azulada.
+109|gelo|PG|alto|fria|Cume pontiagudo emerge de mar de nuvens; horizonte baixo e céu cinzento.
+110|gelo|PG|alto|neutra|Montanha isolada acima de nuvens baixas; luz difusa e forte isolamento do assunto central.
+111|gelo|PG|nivel|fria|Dois picos agudos recortam céu nublado sobre faixa glacial; quadro frontal e simétrico.
+112|territorio|PG|nivel|mista|Ramos alongados em primeiro plano esquerdo enquadram povoado e montanha nevada.
+113|pessoa|PA|frontal|quente|Duas pessoas com saias bordadas diante de igreja; roupas saturadas contrastam com paredes claras.
+114|pessoa|PM|baixo|quente|Pessoa com manta e braços junto ao corpo diante de torre de igreja e pico nevado.
+115|territorio|PG|alto|fria|Rio central e campos em vale escuro; cumes distantes iluminados de rosa sob céu azul.
+116|territorio|PG|alto|fria|Casas e campos sob névoa baixa; cordilheira distante muito suavizada pela atmosfera.
+117|objeto|PA|baixo|fria|Figura pétrea de aparência escultórica em primeiro plano diante de superfície glacial; identidade não estabelecida.
+118|gelo|PG|nivel|fria|Dois picos separados por depressão glacial; encostas inferiores quase pretas e céu claro.
+119|pessoa|PA|nivel|quente|Pessoa ajoelhada junto a pequeno empilhamento de pedras e vegetação, com montanhas ao fundo.
+120|pessoa|PA|nivel|quente|Pessoa de roupa colorida em trilha, mãos próximas ao rosto; glaciar e cume dominam o fundo.
+121|pessoa|PA|nivel|neutra|Pessoa em caminho de pedra junto a muro baixo, braço estendido e olhar elevado; encosta enevoada atrás.
+122|objeto|PD|baixo|quente|Espigas de milho, folhas e flores sobre pedra; fundo de encosta desfocado.
+123|gelo|PG|alto|mista|Cume piramidal nevado ao entardecer, iluminado de rosa sobre vertentes azuis.
+124|gelo|PG|nivel|mista|Montanha aguda com nuvem no topo acima de glaciar; terraços em primeiro plano.
+125|territorio|PG|alto|fria|Casas com janelas acesas no vale escuro; cume rosado contra céu azul de crepúsculo.
+126|territorio|PG|nivel|quente|Montanha com nuvem luminosa no topo, vale aberto alaranjado e rio discreto no eixo.
+127|gelo|PG|nivel|mista|Cordilheira extensa com um cume central dourado e vertentes baixas em sombra.
+128|gelo|PG|nivel|mista|Dois picos nevados pontudos acima de vale escuro; encosta esquerda recebe luz dourada.
+129|gelo|PG|nivel|mista|Cume rosado acima de glaciar; encosta esquerda dourada e base do vale em sombra azul.
+130|gelo|PG|nivel|neutra|Maciço largo e pico agudo lado a lado, com neve e rocha sob luz difusa.
+131|gelo|PA|alto|fria|Crista clara no primeiro plano conduz a pico escuro e muito agudo contra céu azul.
+132|gelo|PG|nivel|fria|Glaciar ocupa corredor entre paredes rochosas; céu azul e nuvens acima.
+133|gelo|PA|nivel|fria|Patamares e fraturas de gelo entre duas encostas rochosas escuras.
+134|gelo|PA|nivel|fria|Parede de gelo azulada com fendas verticais e blocos na base; recorte mais fechado que o anterior.
+135|gelo|PG|baixo|fria|Borda glacial elevada, saliências de gelo e nuvens brancas contra céu saturado.
+136|gelo|PG|nivel|mista|Dois cumes brancos acima de vale escuro; nuvem horizontal e encosta dourada à direita.
+137|gelo|PA|baixo|fria|Cume piramidal centrado, coberto de neve com linhas verticais e flancos rochosos.
+138|gelo|PG|baixo|mista|Pilares rochosos avermelhados no primeiro plano contrastam com montanha glacial clara atrás.
+139|objeto|PD|obliquo|fria|Fenda profunda divide duas superfícies de rocha cinza; textura mineral ocupa todo o quadro.
+140|territorio|PG|nivel|mista|Encosta terrosa e vale aberto sob cordilheira branca; composição em faixas de relevo.
+141|objeto|PD|obliquo|quente|Fraturas verticais e faces de pedra iluminadas lateralmente; fundo à direita desfocado.
+142|territorio|PG|nivel|mista|Vale de campos ocres atravessado por rio, entre encostas escuras e maciço branco ao fundo.
+143|objeto|PA|obliquo|neutra|Estratos e cristas de rocha vistos de perto; bloco de informação sobreposto na base.
+144|objeto|PD|baixo|neutra|Abertura irregular divide uma superfície escura e outra clara; legenda explicativa inferior.
+145|objeto|PD|baixo|fria|Régua apoiada entre pequenas pedras sobre superfície fissurada; números e textura funcionam como indício de medição.
+146|gelo|PG|alto|quente|Cadeia de picos nevados com luz dourada nas arestas e desfiladeiros escuros.
+147|territorio|PG|nivel|fria|Vale escuro sob faixa clara de horizonte; ave pequena em silhueta à direita.
+148|objeto|PA|frontal|mista|Parede rochosa com longas faixas verticais em tons cinza, preto e avermelhado.
+149|objeto|PD|obliquo|fria|Fissura estreita em superfície mineral granulada, mostrada com pouco contexto espacial.
+150|gelo|PG|nivel|fria|Cordilheira escura com cume nevado e trilha clara em encosta no primeiro plano direito.
+151|gelo|PA|nivel|mista|Dois picos rochosos com cobertura de neve recebem luz quente nas faces superiores.
+152|territorio|PG|nivel|mista|Fundo de vale escuro e úmido diante de cadeia de picos iluminados; curso d'água central.
+153|objeto|PA|baixo|neutra|Grande parede de rocha cinza com estrias verticais e pequenas fraturas, céu estreito acima.
+154|gelo|PA|baixo|fria|Camada de gelo repousa sobre parede rochosa; filetes claros verticais descem pela face.
+155|objeto|PD|obliquo|fria|Superfície transparente de gelo com impurezas escuras e brilho pontual; fundo azulado.
+156|gelo|PG|baixo|fria|Encosta de neve e blocos sob nuvens densas; faixa branca estreita liga patamares da rocha.
+157|gelo|PA|nivel|fria|Torres e blocos de gelo fraturado preenchem o enquadramento, com fendas profundas na base.
+158|territorio|PG|alto|quente|Telhados na borda inferior e massa de árvores douradas sob encostas rochosas.
+159|territorio|PG|nivel|mista|Faixa de árvores em primeiro plano diante de vale e montanha branca central.
+160|territorio|PG|nivel|quente|Casas e torre de igreja iluminadas no primeiro plano; pico nevado enorme ao fundo.
+161|territorio|PG|alto|mista|Malha regular de casas e rio à direita, inseridos num vale agrícola cercado por montanhas.
+162|documento|PD|obliquo|quente|Mapa, caderno aberto e caneta sobre mesa sob luminária; escrita miúda não verificada.
+163|territorio|PG|alto|fria|Silhuetas de montanhas e pequenos pontos de luz urbana sob céu rosado e nublado.
+164|gelo|PG|alto|fria|Glaciar muito fraturado com faixa de rocha escura horizontal entre duas massas brancas.
+165|gelo|PA|baixo|fria|Rocha escura estriada sob borda de gelo, com filetes claros nas fissuras.
+166|gelo|PG|baixo|fria|Montanha de base larga, neve e rocha exposta, parcialmente recoberta por nuvens.
+167|gelo|PG|alto|fria|Vertente glacial ampla, azul e branca, ladeada por rocha escura e céu azul intenso.
+168|gelo|PA|nivel|fria|Bloco elevado de gelo azul com fissuras geométricas; outros fragmentos recuam em profundidade.
+169|gelo|PG|nivel|fria|Grande maciço branco frontal acima de vale escuro, sob céu cinza uniforme.
+170|agua_cultivo|PG|alto|neutra|Leito largo de sedimentos cinzentos com rio sinuoso entre encostas áridas.
+171|memoria|PG|nivel|neutra|Cruz solitária numa superfície plana de sedimentos rachados; vale vazio ao fundo.
+172|agua_cultivo|PG|alto|fria|Canais entrelaçados de água ou sedimento claro percorrem a base do vale até o maciço nevado.
+173|territorio|PG|nivel|mista|Terraços e campos dourados sob céu escuro, com povoado pequeno e neve ao fundo.
+174|gelo|PG|nivel|fria|Pico nevado recortado contra nuvens azuladas; encostas inferiores sombrias.
+175|cotidiano|PG|nivel|sepia|Grupo em praça com roupas formais e jornal aberto; imagem monocromática amarronzada de aparência histórica.
+176|pessoa|PM|baixo|fria|Duas pessoas com casacos e cadernos diante de glaciar; uma aponta para cima.
+177|gelo|PG|alto|fria|Língua glacial larga entre encostas com neve e rocha; nuvens baixas escondem os cumes.
+178|documento|PD|obliquo|quente|Caderno preenchido à mão sobre mesa; lampião, luvas e mão na borda direita.
+179|cotidiano|PA|nivel|fria|Duas pessoas junto a instrumento sobre tripé de madeira; uma observa e outra aponta diante do glaciar.
+180|cotidiano|PG|alto|fria|Duas pessoas equipadas com mochilas e corda numa encosta de neve inclinada.
+181|objeto|PD|baixo|fria|Mãos com luvas seguram ferramenta metálica encostada em superfície de gelo.
+182|objeto|PD|nivel|fria|Mão com luva junto a medidor pequeno e fenda glacial; instrumento específico pouco legível.
+183|objeto|PD|nivel|neutra|Fragmento de pedra sobre palma enluvada; cordilheira desfocada ao fundo.
+184|territorio|PG|nivel|mista|Vale de terraços visto em direção a grande montanha branca, sob nuvens leves.
+185|gelo|PG|alto|fria|Rocha escura cercada por neve e glaciar, com nuvem cobrindo o topo.
+186|gelo|PG|alto|fria|Corredor glacial azul entre duas paredes rochosas; fendas formam textura contínua até o fundo.
+187|objeto|PD|obliquo|fria|Fenda azul muito estreita corta uma superfície de gelo brilhante; detalhe de material sem escala independente.
+188|territorio|PG|nivel|neutra|Campos e fileira de árvores na base de cume nevado; céu branco e baixo contraste.
+189|gelo|PA|baixo|fria|Borda de gelo espessa acima de parede rochosa vertical com fraturas e filetes claros.
+190|territorio|PG|alto|quente|Cidade pequena e parcelas agrícolas ao pé de montanhas grandes; encosta lateral iluminada.
+191|territorio|PG|alto|mista|Vale agrícola comprido visto obliquamente entre encostas íngremes e cadeia de neve.
+192|pessoa|PP|lateral|neutra|Rosto de homem com rugas junto a parede de pedra; fundo montanhoso muito desfocado.
+193|documento|PD|alto|quente|Mapa desenhado à mão sobre mesa, luva e lampião nas bordas; relevo representado por traços.
+194|documento|PD|alto|neutra|Recorte de desenho topográfico com curvas e área hachurada; sem comprovação cartográfica.
+195|documento|PD|obliquo|quente|Mão escreve com pena ou caneta sobre papel claro; iluminação concentrada e fundo escuro.
+196|gelo|PG|baixo|fria|Parede rochosa coberta por borda glacial, com pequenas construções na base para contraste de escala.
+197|territorio|PG|nivel|fria|Árvores baixas e campos diante de pico coberto de neve; nuvens contrastadas ao fundo.
+198|pessoa|PM|frontal|quente|Homem de óculos sentado à mesa com pasta ou documento; janela ilumina a lateral direita.
+199|documento|PD|baixo|quente|Bordas de pastas de papel sobre madeira polida; foco raso e luz lateral.
+200|gelo|PG|nivel|fria|Pico nevado centrado entre duas encostas escuras, sob céu branco.
+201|agua_cultivo|PG|nivel|quente|Terraços agrícolas com árvores à esquerda; luz baixa atravessa o vale e ilumina o solo.
+202|objeto|PD|nivel|quente|Mão com carimbo acima de folha sobre mesa; luminária e manga escura sugerem ambiente administrativo.
+203|pessoa|PM|nivel|neutra|Homem uniformizado e homem com roupa de trabalho se encaram de perto, com pasta entre eles.
+204|documento|PD|nivel|quente|Mão segura folha branca diante de quadro de avisos sobre parede de pedra.
+205|territorio|PG|alto|mista|Estrada retilínea divide campos retangulares no fundo do vale, com neve distante.
+206|transporte|PG|nivel|neutra|Pessoas com malas atravessam salão amplo com sinalização suspensa; função de terminal aparente, local não identificado.
+207|documento|PD|obliquo|fria|Mão acima de pilha de folhas sobre mesa escura; partículas suspensas visíveis no feixe de luz.
+208|territorio|PG|nivel|fria|Planície de vegetação baixa e horizonte luminoso sob céu de nuvens pesadas.
+209|territorio|PG|alto|fria|Povoado com pequenas luzes no vale azul ao anoitecer; cordilheira branca no horizonte.
+210|objeto|PD|nivel|neutra|Dedo junto a prateleira cinza com poeira e pilha de papéis gastos à direita.
+211|territorio|PG|alto|quente|Palmeiras muito altas e árvore de tronco largo diante de igreja, cultivos e cidade na encosta.
+212|cotidiano|PG|nivel|quente|Duas pessoas com saias bordadas e ciclista em rua de pedra; fachada de igreja ao fundo.
+213|arquitetura|PG|alto|mista|Alameda de palmeiras e praça conduzem a igreja branca entre quarteirões e montanhas.
+214|cotidiano|PG|baixo|quente|Grupo de crianças ou jovens diante da igreja, sob palmeiras e sombras longas.
+215|territorio|PG|alto|quente|Cidade e campos em terraços sob montanhas triangulares; sol dourado entra pela direita.
+216|cotidiano|PA|nivel|quente|Duas comerciantes arrumam produtos em banca coberta; tecidos coloridos e legumes ocupam o primeiro plano.
+217|cotidiano|PA|nivel|quente|Pessoa de chapéu entre plantas altas, carroça e recipientes de barro; encosta ao fundo em contraluz.
+218|territorio|PG|alto|neutra|Cidade em malha alongada entre campos verdes e cadeia nevada; luz diurna difusa.
+219|arquitetura|PA|nivel|quente|Parede branca e janela de madeira dominam a esquerda; pessoa com manta recua pela rua.
+220|objeto|PD|obliquo|quente|Tábua ou prateleira de madeira gasta contra parede de barro; luz rasante enfatiza fibras e fissuras.
+221|territorio|PG|alto|neutra|Cidade e campos na base de montanha glacial muito larga; quadro frontal do vale.
+222|territorio|PG|alto|fria|Casas pequenas imediatamente abaixo de enorme língua glacial; forte compressão visual de escala e distância.
+223|territorio|PG|alto|quente|Povoado iluminado no vale sob cume dourado e nuvens baixas.
+224|arquitetura|PG|nivel|quente|Praça de pedra com árvores altas, igreja central e duas pessoas no primeiro plano direito.
+225|gelo|PG|nivel|mista|Montanha nevada iluminada no cume, vertentes baixas em sombra e céu claro.
+226|agua_cultivo|PG|nivel|mista|Campos verdes e dourados preenchem a base do vale; picos recebem luz rosada.
+227|territorio|PG|nivel|quente|Folhas e galhos em primeiro plano enquadram encostas arborizadas, com atmosfera em camadas.
+228|territorio|PG|alto|fria|Vale agrícola em sombra profunda diante de cadeia branca sob céu azul.
+229|cotidiano|PA|nivel|quente|Pessoas e burro carregado numa rua de casas brancas; sombras longas e contraluz.
+230|territorio|PG|alto|mista|Povoado em sombra, pequena coluna de fumaça e maciço iluminado ao fundo.
+231|objeto|PD|baixo|quente|Panela de barro sobre chama junto a pão partido; brilho quente e fundo doméstico desfocado.
+232|arquitetura|PA|frontal|quente|Igreja de pedra frontal iluminada em laranja entre fachadas claras e praça vazia.
+233|territorio|PG|alto|fria|Nuvens baixas cobrem parcialmente cidade e vale; cordilheira branca permanece visível acima.
+234|interior|PD|nivel|quente|Mesa de rádio com microfone, gravador de rolos, papéis e mãos; luz amarela de luminária.
+235|pessoa|PM|obliquo|quente|Homem sentado diante de microfone e documentos, visto através de janela ou divisória interna.
+236|documento|PD|obliquo|quente|Mãos seguram folha manuscrita diante de microfone; mesa e páginas desfocadas atrás.
+237|cotidiano|PG|nivel|quente|Pequena tenda de circo e cartaz colorido em pátio gramado; duas crianças no primeiro plano.
+238|cotidiano|PG|nivel|neutra|Crianças jogam em campo cercado, visto da lateral junto a pista de terra.
+239|territorio|PG|alto|mista|Eixo urbano com igreja e campo esportivo no vale; montanhas brancas ao fundo.
+240|cotidiano|PA|nivel|quente|Pessoas com cestos atravessam feira; frutas e fachadas formam corredor em luz dourada.
+241|arquitetura|PG|alto|neutra|Praça cheia de pequenas figuras entre telhados e igreja de pedra, vista de cima.
+242|cotidiano|PA|frontal|quente|Duas pessoas organizam cadeiras em pátio sob bandeirolas; abertura da parede funciona como moldura.
+243|transporte|PA|nivel|neutra|Duas pessoas junto à traseira de caminhão e rolos coloridos no chão; construções baixas ao fundo.
+244|territorio|PG|alto|mista|Cidade comprida no fundo do vale sob céu muito azul e cordilheira branca.
+245|cotidiano|PG|nivel|neutra|Tenda vermelha e amarela vista através de tela metálica; pessoas junto à entrada.
+246|objeto|PD|obliquo|quente|Cartaz de circo gasto em suporte rústico; caminhão desfocado na rua ao fundo.
+247|cotidiano|PA|nivel|quente|Artista com chapéu em primeiro plano e pessoas junto a cordas diante de tenda; contraluz do vale.
+248|pessoa|PA|frontal|quente|Pessoa posicionada entre dois cavalos, segurando cordas; simetria sobre fundo de montanhas.
+249|territorio|PG|alto|quente|Cidade e campos ocres vistos de cima; cadeia de picos recebe iluminação dourada.
+250|cotidiano|PA|nivel|quente|Lousa com números em primeiro plano esquerdo, duas pessoas e tenda de circo atrás.
+251|territorio|PG|alto|mista|Estrada central atravessa povoado e área com tenda colorida; cume distante ao entardecer.
+252|cotidiano|PA|nivel|quente|Fila de crianças e adultos diante da tenda; cartaz de circo na borda direita.
+253|pessoa|PM|nivel|quente|Homem gesticula atrás de mesa com impressos; público e igreja ao fundo.
+254|objeto|PD|nivel|quente|Duas mãos trocam pequeno papel ou bilhete; pessoas e praça desfocadas atrás.
+255|interior|PA|obliquo|quente|Mesa simples com papel e lápis junto a janela; cortina clara deixa entrar luz solar.
+256|documento|PD|baixo|quente|Manuscrito e tinteiro sobre mesa, partículas iluminadas suspensas junto à janela.
+257|territorio|PG|alto|mista|Cidade e campos no vale; extensa cordilheira branca sob céu azul saturado.
+258|arquitetura|PG|nivel|quente|Estrada de terra entre muros de pedra e árvores; veículo e pessoas ao longe.
+259|cotidiano|PA|frontal|quente|Adultos de chapéu e crianças agrupados diante de igreja; homem ao centro ergue a mão.
+260|territorio|PG|alto|mista|Eixo urbano visto de cima; tendas de circo à direita e montanhas nevadas atrás.
+261|transporte|PA|nivel|quente|Ônibus amarelo junto a pessoas com saias e mantas coloridas, na estrada de terra.
+262|transporte|PG|alto|quente|Traseira de ônibus na estrada; pluma de poeira entre campos e povoação.
+263|territorio|PG|alto|neutra|Campos e povoações no vale; sombra extensa ocupa a encosta direita.
+264|arquitetura|PA|nivel|quente|Entrada de tenda vermelha e amarela com inscrição GRAN CIRCO; duas pessoas à frente.
+265|territorio|PG|alto|mista|Povoação na encosta e no vale; grande cume nevado ao fundo, com névoa clara.
+266|arquitetura|PG|alto|neutra|Entrada de estádio com arquibancadas e pessoas; edifício branco e montanhas ao fundo.
+267|objeto|PA|baixo|quente|Bola em primeiro plano no campo vazio; trave distante e luz de fim de tarde.
+268|cotidiano|PG|nivel|neutra|Jogadores no campo de terra; poeira visível e arquibancada ocupada ao fundo.
+269|cotidiano|PA|baixo|quente|Jogador de camisa vermelha inclinado junto à bola; arquibancada e pico nevado atrás.
+270|territorio|PG|alto|mista|Cidade com eixo retilíneo no vale seco; maciço nevado domina o horizonte.
+271|cotidiano|PA|nivel|mista|Arquibancada cheia de mulheres e crianças com saias, mantas e chapéus; composição diagonal.
+272|cotidiano|PG|nivel|quente|Multidão entre barracas e coberturas de lona; encosta seca atrás.
+273|cotidiano|PA|nivel|quente|Vendedor de chapéu atrás de mesa com alimentos, recipientes e pequenos itens coloridos verticais.
+274|pessoa|PM|nivel|neutra|Homem grisalho com câmera pendurada no peito, cercado por pessoas de chapéu.
+275|objeto|PD|nivel|quente|Câmera antiga sobre apoio de pedra; pequeno cartão RETRATOS e estádio desfocado atrás.
+276|pessoa|PM|nivel|quente|Homem segura câmera diante do corpo; campo verde e encosta em terraços ao fundo.
+277|pessoa|PM|obliquo|quente|Homem inclinado sobre livro manuscrito, dedo na página; estantes de madeira atrás.
+278|agua_cultivo|PG|alto|neutra|Rio atravessa terraços do vale; cume nevado e nuvens no fundo.
+279|documento|PD|frontal|mista|Faixa de película com perfurações e pequenas imagens de grupos; superfície com marcas.
+280|pessoa|PM|nivel|quente|Homem trabalha junto a bandejas e cópias fotográficas em ambiente de iluminação vermelha.
+281|pessoa|PM|frontal|quente|Três jovens de tranças sorriem; uma aproxima a mão do rosto, junto à arquibancada.
+282|gelo|PG|baixo|fria|Parede glacial estriada sob cume branco; céu azul intenso sem referência humana.
+283|territorio|PG|alto|mista|Cidade em vale verde; pico branco e encosta iluminada em dourado à direita.
+284|cotidiano|PG|nivel|quente|Grupo percorre caminho curvo entre cultivos; fileira de árvores e montanha atrás.
+285|agua_cultivo|PG|alto|mista|Rio iluminado conduz entre terraços até montanha piramidal; sol atrás do cume.
+286|interior|PA|obliquo|neutra|Bancada com instrumentos de registro, rolos, medidores, papéis e pastas junto à janela.
+287|objeto|PD|obliquo|quente|Agulha de instrumento sobre papel quadriculado em tambor; peças metálicas ocupam o quadro.
+288|territorio|PG|nivel|neutra|Terreno baixo com vegetação esparsa diante do horizonte marítimo sob céu encoberto.
+289|objeto|PD|obliquo|quente|Ponta de registro sobre rolo de papel; componentes mecânicos desfocados atrás.
+290|objeto|PD|obliquo|quente|Agulha e linha irregular em papel quadriculado curvo; metal em foco próximo.
+291|territorio|PG|alto|quente|Vale em terraços sob luz dourada, com forte claridade e névoa no eixo central.
+292|documento|PD|nivel|quente|Mãos seguram tira longa de papel gráfico; instrumentos e copo sobre mesa.
+293|objeto|PD|obliquo|quente|Agulha vertical sobre traçado com mudança abrupta; papel e mecanismo em detalhe.
+294|territorio|PG|alto|mista|Cidade e campos em terraços sob céu azul; montanha branca e nuvens ao fundo.
+295|cotidiano|PA|nivel|quente|Duas mulheres junto a banco de pedra na praça; igreja e palmeiras atrás.
+296|gelo|PG|nivel|mista|Dois cumes pontudos recebem luz dourada; vale e curso d'água ficam na sombra.
+297|gelo|PG|baixo|fria|Grande parede de gelo sob cume nevado e céu azul saturado.
+298|territorio|PG|alto|mista|Cidade e estádio vistos de cima; inscrição 3:23 no canto superior esquerdo.
+299|processo|PG|alto|quente|Igreja de duas torres entre construções e plumas de poeira; aves visíveis à direita.
+300|processo|PD|baixo|quente|Grãos e pequenos fragmentos suspensos logo acima do chão, iluminados lateralmente.
+301|agua|PG|alto|fria|Superfície marítima azul e horizonte; sobreposição informativa inclui a sigla USGS.
+302|territorio|PG|alto|neutra|Costa rochosa árida recortada pelo oceano; texto informativo sobreposto.
+303|agua|PG|baixo|fria|Vista submersa azul voltada à superfície luminosa; feixes claros atravessam a água.
+304|processo|PG|alto|quente|Cidade vista de cima com extensa nuvem vertical de poeira entre montanhas.
+305|objeto|PD|obliquo|quente|Agulha sobre linha muito irregular em papel de registro, sob luz amarelada.
+306|gelo|PG|alto|fria|Cordilheira nevada recortada por vales e cristas sob céu acinzentado.
+307|processo|PA|baixo|neutra|Fissura aberta no terreno em primeiro plano conduz visualmente à montanha glacial.
+308|gelo|PA|alto|fria|Fenda azul profunda divide superfície de gelo; bordas brancas iluminadas.
+309|destrocos|PG|alto|neutra|Edifícios de concreto com lajes inclinadas e desabadas; torres e litoral ao fundo.
+310|destrocos|PG|nivel|neutra|Fachada de igreja danificada; pedras e grande sino caído ocupam a praça.
+311|destrocos|PA|nivel|neutra|Barcos de madeira quebrados e estruturas de cais desfeitas junto à água calma.
+312|destrocos|PA|baixo|neutra|Dois barcos na margem entre cordas, tábuas e caixas quebradas, sob luz cinzenta.
+313|territorio|PG|alto|neutra|Cânion árido profundo com curso d'água estreito e sinuoso no centro.
+314|destrocos|PG|alto|neutra|Cidade densa com telhados, paredes abertas e extensas áreas de entulho.
+315|destrocos|PG|alto|neutra|Povoação em ruínas no vale sob poeira; informação textual sobreposta na parte inferior.
+316|destrocos|PG|nivel|neutra|Fachada hospitalar destruída com cruz vermelha; pavimentos abertos e detritos na frente.
+317|destrocos|PA|nivel|fria|Sala hospitalar colapsada com luminária cirúrgica e mesa sob blocos de concreto.
+318|gelo|PG|alto|fria|Montanhas nevadas e glaciar alongado curvando pelo vale sob céu encoberto.
+319|processo|PD|baixo|quente|Parede rachada, fragmentos sobre piso de madeira e lâmpada exposta pendurada à direita.
+320|arquitetura|PG|nivel|quente|Passagem estreita entre paredes alaranjadas e telhados; torre de igreja ao fundo.
+321|processo|PA|nivel|quente|Pessoas junto a parede fissurada; fragmentos no chão e poeira entre casas.
+322|processo|PA|nivel|quente|Parede de terra parcialmente desfeita, blocos suspensos e grande nuvem de poeira iluminada.
+323|objeto|PD|obliquo|quente|Relógio ornamentado de algarismos romanos em suporte de pedra; praça desfocada atrás.
+324|objeto|PD|frontal|neutra|Mostrador escuro de relógio com vidro fragmentado, algarismos dourados e ponteiros ornamentados.
+325|territorio|PG|alto|quente|Vale povoado em sombra, com cume branco iluminado e forte luz lateral.
+326|processo|PA|nivel|quente|Grupo em postura de corrida na rua de pedras; roupas coloridas e poeira atrás.
+327|arquitetura|PG|nivel|quente|Rua estreita de pedra entre fachadas de terra e madeira, iluminada no fundo.
+328|objeto|PD|lateral|quente|Fissura revela interior fibroso de parede de terra; rua desfocada à direita.
+329|gelo|PG|baixo|fria|Cume branco e longo glaciar dominam o quadro sob céu azul claro.
+330|processo|PG|nivel|quente|Pessoas diante de casa com parede rompida; blocos e poeira junto à fachada.
+331|territorio|PG|alto|fria|Língua glacial entre encostas, com casas pequenas junto à borda inferior.
+332|cotidiano|PG|nivel|neutra|Pessoas de pé na arquibancada coberta, campo e montanha vistos em diagonal.
+333|cotidiano|PA|nivel|quente|Pessoas sentadas e de pé em degraus de estádio; mantas listradas e campo lateral.
+334|pessoa|PM|nivel|quente|Homens de chapéu sentados na arquibancada; um estende o braço à direita.
+335|cotidiano|PG|alto|quente|Grupos sentados em círculos no gramado; tenda de circo dentro do estádio.
+336|territorio|PG|alto|quente|Cidade ensolarada ao pé de vale estreito e grande montanha nevada.
+337|processo|PA|frontal|quente|Artistas dentro da tenda diante de poeira e fragmentos; roupas brilhantes contrastam com a lona.
+338|processo|PG|nivel|quente|Silhuetas em postura de corrida junto à saída iluminada da tenda; poeira no interior.
+339|cotidiano|PA|nivel|neutra|Três cavalos presos por cordas, pernas dianteiras erguidas ou flexionadas, no gramado.
+340|territorio|PG|alto|quente|Vale em terraços escurecido sob cumes iluminados em dourado e céu carregado.
+341|gelo|PA|frontal|fria|Parede glacial fraturada em tons cinzentos; caixa informativa sobreposta na parte inferior.
+342|gelo|PA|alto|fria|Fissuras ramificadas na superfície branca e rochosa; mesma caixa informativa sobreposta.
+343|territorio|PG|alto|quente|Campos ocres no vale sob encostas escuras e cadeia de picos nevados.
+344|gelo|PA|frontal|fria|Grande fratura horizontal separa blocos de gelo; névoa branca junto à abertura inferior.
+345|territorio|PG|alto|quente|Povoação e terraços em sombra parcial; montanha branca central recebe luz forte.
+346|gelo|PG|alto|fria|Glaciar azul dividido em canais e blocos entre paredes escuras de rocha.
+347|territorio|PG|alto|neutra|Vale cultivado e ocupado entre encostas; cume branco triangular ao centro.
+348|gelo|PA|frontal|fria|Face rochosa quase vertical com placas de gelo separadas por fraturas escuras.
+349|gelo|PD|frontal|fria|Gelo translúcido azul em detalhe; bolhas e faixa branca horizontal dentro do material.
+350|gelo|PA|alto|fria|Grandes placas glaciares separadas por fendas; abertura escura perto da borda superior.
+351|territorio|PG|alto|neutra|Vale densamente dividido em terraços; montanha escura nevada cercada por nuvens baixas.
+352|processo|PA|alto|fria|Bloco de gelo rompido com numerosos fragmentos acumulados diante da face.
+353|territorio|PG|alto|fria|Crista nevada em primeiro plano e vale povoado muito abaixo, em composição diagonal.
+354|processo|PG|alto|fria|Faixa branca de gelo e névoa ocupa o fundo do vale entre encostas rochosas.
+355|gelo|PA|alto|fria|Blocos glaciares inclinados sobre face rochosa, separados por grandes fissuras verticais.
+356|territorio|PG|nivel|quente|Tufos de capim dourado em primeiro plano; montanha branca entre encostas escuras.
+357|processo|PG|alto|fria|Nuvem branca e cinza junto à ruptura de paredão glacial, acima de detritos.
+358|processo|PG|alto|neutra|Grande coluna de poeira cinza no vale; leito pedregoso e encostas laterais.
+359|processo|PG|nivel|mista|Casas e campos diante de massa fragmentada e coluna de poeira junto à montanha.
+360|agua_cultivo|PG|alto|quente|Rio sinuoso entre árvores e campos dourados, com montanhas ao fundo.
+361|objeto|PD|baixo|quente|Pequena pedra isolada sobre superfície áspera iluminada; vale desfocado ao fundo.
+362|agua_cultivo|PG|nivel|quente|Canal de água reto entre parcelas agrícolas; luz baixa no horizonte.
+363|gelo|PA|frontal|fria|Placa branca de gelo com fenda central ocupa parede rochosa escura e vertical.
+364|objeto|PA|baixo|quente|Touceira de gramínea clara em primeiro plano; vale montanhoso atrás.
+365|gelo|PG|nivel|fria|Superfície nevada inclinada com sulcos; crista distante parcialmente envolta em névoa.
+366|processo|PA|frontal|fria|Blocos de gelo entre plumas densas que se abrem radialmente no chão rochoso.
+367|processo|PD|frontal|fria|Numerosos fragmentos transparentes suspensos em torno de massa central, contra fundo desfocado.
+368|processo|PG|alto|neutra|Depósito glacial fragmentado com grandes plumas brancas e cinzentas no vale.
+369|gelo|PD|alto|fria|Rede de fissuras claras cruza superfície azul escura de gelo liso.
+370|processo|PG|baixo|quente|Frente densa de poeira cinza entre encostas; cascalho ocre em primeiro plano.
+371|processo|PD|nivel|fria|Blocos de gelo e pedra em contato; pequeno brilho alaranjado entre superfícies.
+372|objeto|PD|alto|neutra|Grãos de cascalho escuro junto a sedimento úmido e película de água.
+373|processo|PG|alto|fria|Massa branca e nuvem baixa ocupam o fundo de vale glacial amplo.
+374|territorio|PG|nivel|neutra|Planície de cascalho entre montanhas, com névoa e forte claridade ao fundo.
+375|processo|PA|baixo|neutra|Massa espessa de lama com blocos de pedra, sulcos e poeira junto à encosta.
+376|territorio|PG|alto|neutra|Terreno cinzento sulcado, cortado por estreito curso d'água claro e sinuoso.
+377|documento|PD|obliquo|fria|Mãos de luvas sobre mapa aberto, com rolo de papel na mesa escura.
+378|documento|PD|obliquo|quente|Dedo aponta linhas de mapa iluminado em amarelo; desenho sem precisão verificada.
+379|objeto|PD|baixo|neutra|Pedra isolada cercada por lama e pequeno contorno de água.
+380|objeto|PD|alto|neutra|Líquido turvo em trilha sinuosa sobre sedimento granular escuro.
+381|agua_cultivo|PG|alto|neutra|Rio estreito no fundo de desfiladeiro entre encostas com sombra e sol.
+382|pessoa|PM|lateral|neutra|Pessoa de jaqueta e luvas escreve em caderno de campo diante do vale.
+383|territorio|PG|nivel|quente|Paredões estriados e capim sob luz dourada; haste fina vertical em primeiro plano.
+384|documento|PD|obliquo|neutra|Caderno segurado com luvas; inscrição manuscrita 280–330 sem unidade confirmada na miniatura.
+385|territorio|PG|alto|neutra|Vale rochoso estreito com curso d'água no fundo e neve distante.
+386|transporte|PG|alto|fria|Trem branco alongado em via junto à encosta de vale árido.
+387|objeto|PD|baixo|quente|Pedra arredondada verde acinzentada com faixa clara, entre seixos iluminados.
+388|cotidiano|PA|lateral|quente|Cavalo castanho com patas afastadas e crina levantada; poeira na estrada iluminada.
+389|transporte|PG|nivel|quente|Veículo em estrada estreita no cânion; longa nuvem de poeira ao lado e atrás.
+390|processo|PG|alto|fria|Vale coberto por grandes blocos; plumas brancas entre detritos e encostas.
+391|territorio|PG|alto|quente|Ave escura de asas abertas sobre desfiladeiro profundo com rio sinuoso.
+392|territorio|PG|alto|fria|Vale rochoso cinzento com canal central e névoa junto às paredes.
+393|processo|PG|alto|fria|Faixa de gelo fragmentado termina em nuvem branca ao pé de montanhas nevadas.
+394|processo|PG|nivel|fria|Coluna cinzenta muito alta diante de cume nevado; poeira baixa na base.
+395|processo|PG|alto|fria|Blocos e poeira branca preenchem corredor entre encostas escuras.
+396|objeto|PD|baixo|neutra|Borda fraturada de pedra clara junto a hastes secas de capim.
+397|territorio|PG|alto|neutra|Casas baixas no fundo do vale; caixa de informação histórica sobreposta.
+398|destrocos|PG|alto|neutra|Malha de casas e ruas cercada por terreno cinzento; caixa informativa na parte inferior.
+399|territorio|PG|alto|neutra|Área plana cinzenta no fundo do vale, com sulcos e vegetação nas encostas.
+400|territorio|PG|alto|fria|Vale coberto de blocos e troncos verticais escuros diante de montanha nevada.
+401|gelo|PG|alto|fria|Vale muito longo visto entre cristas nevadas; céu azul com nuvens finas.
+402|processo|PG|alto|neutra|Blocos azuis de gelo e pluma radial de poeira em contato com encosta rochosa.
+403|objeto|PD|lateral|quente|Parede de terra em luz rasante; pequenas flores e vegetação junto à base.
+404|objeto|PD|frontal|quente|Porta de madeira descascada com dobradiça metálica enferrujada; abertura escura lateral.
+405|arquitetura|PG|alto|quente|Praça com palmeiras altas, igreja e fachadas brancas diante de encostas verdes.
+406|processo|PG|frontal|fria|Massa glacial muito fissurada cercada por plumas pontiagudas de poeira.
+407|objeto|PD|baixo|quente|Pequena flor sobre soleira de pedra iluminada; porta de madeira desfocada atrás.
+408|processo|PA|frontal|fria|Blocos escuros e gelo suspensos entre grandes nuvens cinzentas, diante de montanhas.
+409|processo|PG|alto|fria|Crista rochosa com neve e extensa pluma cinza junto ao topo.
+410|territorio|PG|nivel|mista|Ave de asas abertas diante de montanhas brancas; terraços dourados à esquerda.
+411|processo|PG|frontal|fria|Massa glacial fragmentada ocupa face central entre montanhas escuras.
+412|agua_cultivo|PG|baixo|quente|Água rasa entre pedras no fundo do vale; contraluz dourado junto aos cumes.
+413|processo|PG|alto|quente|Igreja e palmeiras diante de extensa poeira dourada que encobre parte da cidade.
+414|destrocos|PG|nivel|fria|Palmeiras isoladas em terreno branco acinzentado com detritos; montanhas ao fundo.
+415|cotidiano|PA|nivel|neutra|Quatro pessoas com roupas de campo observam corte de terreno; uma agachada junto a pedras.
+416|pessoa|PM|lateral|neutra|Homem ajoelhado junto à parede de sedimento, com ferramenta e haste de medição.
+417|pessoa|PM|lateral|neutra|Homem de boné escreve em prancheta diante de camadas expostas de terreno.
+418|cotidiano|PA|nivel|neutra|Três observadores no terreno rochoso; um agachado e dois de pé diante de estratos.
+419|territorio|PG|alto|neutra|Encostas recortadas com camadas brancas, cinzentas e ocres; montanhas ao fundo.
+420|documento|PD|obliquo|neutra|Caderno aberto com anotações, desenho cartográfico e lápis junto à dobra.
+421|objeto|PD|lateral|quente|Lombadas de livros antigos em estante, com luz de janela ao fundo.
+422|documento|PD|obliquo|neutra|Mapa envelhecido com setas vermelhas; régua metálica paralela à borda direita.
+423|destrocos|PG|nivel|neutra|Grupo de palmeiras em extensa superfície clara de detritos, sob céu encoberto.
+424|gelo|PD|baixo|neutra|Fragmento translúcido de gelo sobre cascalho marrom; bolhas e faces irregulares visíveis.
+425|processo|PG|nivel|fria|Frente extensa de poeira branca e cinza ocupa o vale diante de montanhas.
+426|objeto|PD|nivel|neutra|Tronco partido com fibras e lascas expostas; terreno pedregoso desfocado atrás.
+427|destrocos|PG|alto|fria|Pequeno grupo de palmeiras no centro de grande planície clara diante de montanha nevada.
+428|cotidiano|PG|frontal|quente|Três artistas fantasiados diante de plateia em arquibancada aberta no vale.
+429|pessoa|PM|nivel|quente|Homem de braços erguidos no gramado; mulheres sentadas em fila atrás.
+430|territorio|PG|alto|quente|Parcelas agrícolas no vale e pequena coluna de poeira distante, sob luz dourada.
+431|cotidiano|PA|nivel|quente|Homem de poncho e mulher frente a frente na rua; outras pessoas atrás.
+432|gelo|PG|frontal|fria|Face escura de montanha com gelo azul e neve sob céu saturado.
+433|pessoa|PA|nivel|quente|Mulher de manta na entrada iluminada de casa; potes de barro e tecidos no interior.
+434|documento|PD|obliquo|quente|Fotografia de casal e papéis envelhecidos sobre madeira; escrita parcialmente visível.
+435|territorio|PG|alto|mista|Vale em sombra azul e encosta ocre iluminada; picos brancos no horizonte.
+436|pessoa|PM|baixo|quente|Jovem de tranças olha para cima na rua, segurando tecido junto ao corpo.
+437|pessoa|PP|lateral|quente|Rosto de mulher olhando para cima, luz dourada e parede de terra ao fundo.
+438|agua_cultivo|PG|alto|quente|Rio claro sinuoso entre campos do vale; conjunto de cumes brancos atrás.
+439|processo|PG|frontal|fria|Nuvem cinza densa em volumes arredondados domina vale acima de casas pequenas.
+440|objeto|PD|baixo|quente|Grande fissura diagonal na base de parede de terra; pequenos fragmentos no chão.
+441|pessoa|PP|lateral|quente|Rosto feminino com olhos baixos ou fechados; luz lateral quente destaca a pele.
+442|gelo|PG|nivel|fria|Glaciar azul no pé de montanha branca; pedras e terreno seco em primeiro plano.
+443|territorio|PG|baixo|quente|Capim dourado em primeiro plano e pequena pluma de poeira distante entre morros.
+444|pessoa|PP|frontal|quente|Rosto feminino de olhos abertos, expressão tensa e luz lateral dourada.
+445|gelo|PD|frontal|fria|Superfície de gelo azul com bolhas, fraturas e brilho pontual em detalhe.
+446|territorio|PG|alto|fria|Vale urbano e agrícola escurecido entre duas encostas convergentes.
+447|pessoa|PP|lateral|neutra|Mulher com boca aberta e cabelos diante do rosto contra céu claro.
+448|arquitetura|PG|nivel|quente|Rua de pedras com bancas e toldos coloridos; claridade dourada no fundo.
+449|agua|PG|baixo|fria|Água branca turbulenta entre paredes rochosas estreitas, convergindo para o fundo.
+450|gelo|PG|alto|fria|Cordilheira branca extensa sobre encostas verdes escuras e céu nublado.
+451|processo|PG|alto|neutra|Blocos e poeira cobrem caminho glacial até casas e campos na base.
+452|processo|PG|alto|neutra|Vista semelhante à anterior, com massa de blocos e poeira junto aos campos.
+453|territorio|PG|alto|fria|Superfície clara fissurada no vale, com névoa baixa e encostas escavadas.
+454|objeto|PD|frontal|neutra|Relógio de números arábicos com vidro rachado e poeira junto à borda.
+455|destrocos|PG|nivel|fria|Terreno cinzento sulcado sob nuvens escuras; poucas palmeiras no horizonte.
+456|objeto|PD|baixo|fria|Grânulos claros e gelo fragmentado entre sedimento escuro em foco próximo.
+457|objeto|PA|baixo|fria|Grandes blocos angulosos sobressaem em terreno branco acinzentado e rachado.
+458|territorio|PG|nivel|fria|Planície clara no vale com névoa junto à encosta e neve distante.
+459|processo|PG|frontal|fria|Frente larga de poeira cinza diante de montanhas nevadas e fundo de vale liso.
+460|processo|PG|alto|fria|Pluma cinza horizontal com projeções verticais ocupa corredor entre montanhas.
+461|processo|PD|baixo|neutra|Telhas, caibros e fragmentos suspensos junto a cobertura de madeira desfeita.
+462|processo|PA|lateral|neutra|Vidros e esquadrias fragmentados diante de fachada com sucessão de janelas.
+463|agua|PG|baixo|neutra|Água barrenta e espumosa ocupa canal estreito entre margens rochosas.
+464|agua|PA|nivel|fria|Rio largo agitado; tecido escuro e pedras na margem próxima.
+465|agua|PG|alto|fria|Rio encaixado em cânion rochoso; grandes pedras arredondadas na encosta esquerda.
+466|documento|PD|frontal|fria|Imagem radiográfica de tórax iluminada, recortada junto à borda de parede quente.
+467|gelo|PG|nivel|mista|Cume branco recebe luz rosada, cercado por montanhas azuladas escuras.
+468|territorio|PG|alto|neutra|Povoação de casas baixas e telhados ocres entre parcelas verdes e morros secos.
+469|territorio|PG|alto|fria|Vale em sombra com terreno central escuro e pluma distante sob cumes iluminados.
+470|processo|PG|alto|neutra|Frente cinza com blocos junto a povoação branca; glaciar ocupa a encosta atrás.
+471|agua|PG|baixo|fria|Curso d'água espumoso entre pedras e margens com musgo ou vegetação baixa.
+472|arquitetura|PA|frontal|neutra|Fachada de igreja desgastada com duas aberturas de sino e detalhes de pedra.
+473|interior|PA|frontal|quente|Altar dourado com imagens religiosas e numerosas velas acesas na base.
+474|objeto|PD|obliquo|quente|Ornamento floral dourado em relevo, com desgaste e poeira em foco próximo.
+475|arquitetura|PG|frontal|quente|Praça simétrica com jardim, palmeiras e igreja central sob luz dourada.
+476|territorio|PG|nivel|quente|Sol entre nuvens sobre vale de capim; pluma vertical iluminada no centro.
+477|arquitetura|PA|frontal|quente|Fachada branca com portal de pedra, fonte e postes na praça calçada.
+478|arquitetura|PG|nivel|quente|Edifícios baixos com cruzes vermelhas cercam pátio e mastro central.
+479|territorio|PG|alto|fria|Cordilheira escura sob amplo céu azul com faixa alaranjada no horizonte.
+480|arquitetura|PA|lateral|quente|Parede branca comprida com janelas de madeira e beiral de telhas em perspectiva.
+481|arquitetura|PG|nivel|quente|Pátio de terra entre casas brancas; árvore central e luz lateral baixa.
+482|gelo|PG|nivel|mista|Cume triangular e glaciar com iluminação rosada no centro e sombras azuis.
+483|destrocos|PG|alto|neutra|Lama cinza com sulcos e fragmentos de madeira ou estruturas parcialmente soterradas.
+484|agua|PG|alto|fria|Canais claros ramificados atravessam extensa superfície cinza de detritos glaciares.
+485|destrocos|PA|frontal|neutra|Corte de sedimento mostra fragmentos de paredes, madeira e pedras em camadas.
+486|objeto|PD|baixo|quente|Base de tronco com casca multicolorida, folhas e pedras ao redor.
+487|objeto|PD|baixo|neutra|Régua apoiada no cascalho em perspectiva; graduação sem leitura métrica validada.
+488|territorio|PA|nivel|neutra|Troncos claros verticais e folhagem escura diante de paisagem montanhosa.
+489|objeto|PD|baixo|neutra|Mão coberta de poeira apoiada em sedimento granular cinzento.
+490|territorio|PG|alto|fria|Vale quase encoberto por névoa branca, com cristas nevadas apenas parcialmente visíveis.
+491|objeto|PD|baixo|neutra|Camada superficial clara quebrada em placas sobre sedimento e pedras.
+492|objeto|PD|nivel|quente|Tigela fumegante com colher e pão sobre mesa de madeira iluminada.
+493|destrocos|PG|alto|fria|Malha de paredes baixas em ruínas e palmeiras diante de cordilheira iluminada.
+494|cotidiano|PA|lateral|quente|Religioso de vestes claras ergue mãos diante de altar com velas e pessoas sentadas.
+495|memoria|PD|frontal|quente|Crucifixo de madeira e pequeno papel manuscrito preso abaixo, em parede de terra.
+496|pessoa|PP|lateral|quente|Homem de barba curta e colarinho clerical em perfil; crucifixo desfocado atrás.
+497|pessoa|PM|lateral|quente|Religioso de cabeça inclinada junto a grade ornamentada em interior iluminado.
+498|arquitetura|PG|baixo|quente|Tronco de palmeira no centro da praça calçada; casas brancas e céu dourado atrás.
+499|pessoa|PM|nivel|quente|Mulher inclinada sobre cama com manta listrada; lamparinas no quarto de terra.
+500|objeto|PD|baixo|quente|Mãos envelhecidas pousadas sobre tecido espesso colorido, em luz dourada.
+501|interior|PA|nivel|quente|Banco com manta, vela, jarro de barro e sandálias junto à parede rústica.
+502|agua_cultivo|PG|alto|quente|Rio ramificado no vale em sombra; encosta dourada e névoa distante.
+503|processo|PA|nivel|neutra|Lama espessa contorna pedras em terreno cinza, com poeira ou névoa atrás.
+504|processo|PG|alto|neutra|Frente barrenta arredondada ocupa canal largo no fundo do vale.
+505|objeto|PD|baixo|neutra|Haste seca isolada nasce entre placas de solo rachado sob fundo enevoado.
+506|processo|PG|alto|neutra|Faixa de lama e poeira junto a casas, campos verdes e árvores.
+507|territorio|PG|nivel|neutra|Extensa superfície de lama rachada no vale árido, com pequeno canal central.
+508|agua|PG|alto|fria|Numerosos canais brancos ramificados em terreno pedregoso entre encostas escuras.
+509|agua|PG|alto|fria|Água branca turbulenta preenche cânion estreito entre paredões verticais.
+510|agua|PG|alto|fria|Rio espumoso entre paredes de rocha; trecho de estrada inclinado na margem direita.
+511|agua|PG|alto|fria|Rio contorna grande curva entre paredes escuras de cânion profundo.
+512|territorio|PG|alto|fria|Vale coberto por detritos e canais diante de encostas glaciais sob nuvens baixas.
+513|destrocos|PG|alto|fria|Vista quase vertical de quadras urbanas preenchidas por ruínas cinzentas e ruas retilíneas.
+514|processo|PG|alto|neutra|Casas e terraços agrícolas sob poeira; árvores esparsas entre parcelas.
+515|processo|PD|baixo|fria|Fragmentos e aglomerados escuros suspensos em nuvem clara, com contraluz intenso.
+516|destrocos|PG|baixo|fria|Pedras e detritos em primeiro plano; vale quase oculto por névoa branca.
+517|territorio|PG|nivel|quente|Disco solar alaranjado acima de sucessivas silhuetas de montanhas.
+518|processo|PG|baixo|fria|Coluna vertical de poeira cinza vista entre paredes de rocha, com fragmentos escuros.
+519|objeto|PD|nivel|fria|Instrumento de registro com tambor e papel projetado para fora sobre bancada.
+520|objeto|PD|obliquo|neutra|Ponta metálica sobre papel quadriculado com faixa de traçado roxo.
+521|territorio|PG|nivel|fria|Vale de pedras em sombra azul sob cristas brancas e céu limpo.
+522|arquitetura|PA|obliquo|quente|Portal de pedra e torre de igreja com reboco branco desgastado em luz lateral.
+523|cotidiano|PA|nivel|quente|Pessoas com animais de carga na rua de pedras entre casas brancas e palmeira.
+524|destrocos|PG|nivel|fria|Palmeiras isoladas no vale coberto de detritos sob neblina baixa.
+525|objeto|PD|alto|neutra|Lama seca clara com fissuras finas, grânulos e pequenas marcas de superfície.
+526|destrocos|PG|baixo|fria|Cascalho em foco próximo e palmeiras desfocadas no horizonte claro.
+527|cartela|PG|frontal|grafica|Vale de detritos com frase central branca: YUNGAY TINHA DESAPARECIDO DO MAPA.
+528|destrocos|PG|alto|neutra|Grupo de palmeiras em leito cinzento de vale, com canais e montanhas nevadas.
+529|destrocos|PG|baixo|fria|Quatro palmeiras destacadas contra céu claro acima do terreno pedregoso.
+530|objeto|PD|baixo|fria|Base de tronco com anéis e fibras junto a sedimento rachado e cascalho.
+531|destrocos|PG|alto|neutra|Grupo compacto de palmeiras em planície lisa de lama cinza sob céu uniforme.
+532|objeto|PA|baixo|neutra|Copas de palmeiras contra céu branco; troncos cortados pela borda inferior.
+533|destrocos|PG|nivel|fria|Palmeiras em primeiro plano e troncos esparsos no fundo do campo de detritos.
+534|destrocos|PA|alto|neutra|Palmeiras parcialmente cercadas por superfície cinza úmida, vistas obliquamente de cima.
+535|memoria|PG|nivel|neutra|Pequena elevação coberta de capim e cruzes no meio do vale pedregoso.
+536|memoria|PG|baixo|fria|Colina escura com numerosas cruzes contra céu enevoado; cascalho em primeiro plano.
+537|memoria|PA|baixo|neutra|Cruzes de pedra entre lápides, plantas e flores; fundo claro desfocado.
+538|memoria|PA|frontal|neutra|Estátua branca de braços abertos isolada em planície de lama diante de morros.
+539|memoria|PD|lateral|fria|Braço de cruz de pedra com pintura clara fissurada e lascada em detalhe.
+540|memoria|PA|frontal|fria|Cruz de pedra inteira com superfície rachada diante de terreno de detritos.
+541|territorio|PG|nivel|neutra|Vale vazio coberto de pedras, com névoa ao fundo e cumes brancos.
+542|territorio|PG|nivel|neutra|Vista muito semelhante à anterior; névoa clara no fundo do vale pedregoso.
+543|cartela|PG|frontal|grafica|Fundo de vale escurecido e desfocado; título OS SOBREVIVENTES em branco, detalhe amarelo acima.
+544|cotidiano|PG|baixo|fria|Pequeno grupo humano distante no centro do vale; pedras próximas dominam o quadro.
+545|objeto|PD|baixo|fria|Pedra escura com veios claros entre cascalho, em foco próximo.
+546|documento|PD|alto|quente|Mão sobre folha envelhecida com lista de nomes ou entradas em colunas.
+547|cotidiano|PG|nivel|neutra|Grupo minúsculo no fundo de extensa planície de pedras entre montanhas nevadas.
+548|cotidiano|PG|nivel|neutra|Mesmo arranjo amplo de vale pedregoso e pequeno grupo, agora mais reconhecível ao centro.
+549|gelo|PG|nivel|fria|Cume branco recortado contra céu claro; nuvens baixas encobrem a base.
+550|cotidiano|PG|nivel|neutra|Pessoas espaçadas em linha no vale de pedras, com cordilheira branca atrás.
+551|objeto|PD|baixo|neutra|Três pedras angulosas claras agrupadas sobre cascalho marrom acinzentado.
+552|memoria|PG|alto|neutra|Pequena elevação com cruzes brancas e pessoas, cercada por planície de detritos.
+553|territorio|PG|nivel|fria|Faixas claras de névoa sobre terreno pedregoso do vale, com neve ao fundo.
+554|processo|PA|baixo|neutra|Lápide grande inclinada entre pedras e poeira; vale nevado atrás.
+555|cotidiano|PA|nivel|quente|Crianças com mochilas junto a dois adultos e portal de pedra entre cruzes.
+556|cotidiano|PA|nivel|quente|Dois artistas de roupas coloridas entre cruzes e flores sob luz dourada.
+557|objeto|PD|baixo|quente|Tecido vermelho desfiado sobre superfície de pedra; cruzes desfocadas atrás.
+558|cotidiano|PG|nivel|quente|Grupo de crianças uniformizadas e mulheres junto a cruz no cemitério iluminado.
+559|cotidiano|PA|nivel|quente|Artista de chapéu verde inclinado diante de crianças sentadas na praça de terra.
+560|agua_cultivo|PG|alto|quente|Rio brilhante sinuoso no vale escuro, com encostas douradas e nuvem baixa lateral.
+561|pessoa|PA|baixo|quente|Artista com roupa vermelha e amarela aponta para a direita entre poeira e construções.
+562|territorio|PG|alto|quente|Crista estreita coberta de capim dourado, com vale azulado muito abaixo à direita.
+563|cotidiano|PG|lateral|quente|Fila de pessoas inclinadas na encosta íngreme de capim, em contraluz.
+564|memoria|PG|alto|quente|Colina com numerosas sepulturas sob luz dourada, cercada por campo de entulho.
+565|pessoa|PA|nivel|neutra|Pessoa vista de costas coberta por tiras ou tecidos sujos, entre cruzes e vale devastado.
+566|pessoa|PM|baixo|quente|Homem inclinado apoia mãos no terreno íngreme; poeira junto ao corpo.
+567|arquitetura|PA|frontal|neutra|Pequena casa com reboco branco gasto, porta e janela de madeira, base de pedras.
+568|arquitetura|PG|nivel|fria|Passagem estreita azulada com roupas no varal e janela amarela ao fundo.
+569|interior|PA|nivel|neutra|Mesa de madeira, recipiente de barro, tecido e cadeira sob luz lateral de janela.
+570|documento|PD|obliquo|quente|Página de caderno com escrita cursiva densa sobre mesa rústica iluminada.
+571|gelo|PG|nivel|fria|Pico triangular branco entre encostas escuras; terreno de detritos em sombra na base.
+572|territorio|PG|baixo|quente|Encosta de capim dourado com pequenas silhuetas humanas junto à crista.
+573|memoria|PG|alto|mista|Cruzes e lápides em elevação diante de extenso vale cinzento e montanhas brancas.
+574|pessoa|PA|nivel|neutra|Duas mulheres de mantas escuras vistas de costas junto a cruzes, contra fundo claro.
+575|territorio|PG|nivel|neutra|Planície de lama e pedras sob névoa e nuvens baixas no vale.
+576|processo|PG|alto|fria|Pluma cinza volumosa sobre encosta abaixo de cadeia de montanhas nevadas.
+577|processo|PG|alto|neutra|Massa cinza e poeira junto a árvores e casas de povoação no vale.
+578|destrocos|PG|baixo|fria|Poste inclinado acima de monte de pedras; pico branco ao centro do fundo.
+579|objeto|PD|baixo|neutra|Pequenos grãos e gotas suspensos acima do cascalho em foco raso.
+580|memoria|PG|alto|fria|Lápides esparsas na encosta pedregosa; névoa no vale amplo à direita.
+581|pessoa|PM|frontal|fria|Três mulheres envoltas em mantas escuras, olhos baixos, contra céu cinzento.
+582|agua|PG|alto|neutra|Canais claros ramificados cortam superfície de detritos; colina baixa no centro do vale.
+583|pessoa|PA|nivel|neutra|Homem de costas entre lápides observa planície cinzenta extensa.
+584|pessoa|PA|frontal|quente|Homem na porta de casa iluminada, segurando pequeno objeto ou papéis diante do corpo.
+585|arquitetura|PG|alto|quente|Rua urbana com pedestres e carros amarelos entre edifícios, em luz de fim de tarde.
+586|territorio|PG|alto|fria|Vale preenchido por detritos e canais, com nuvens junto às cristas nevadas.
+587|pessoa|PM|lateral|neutra|Homem de casaco escuro em perfil no cemitério; cruzes brancas e montanhas atrás.
+588|memoria|PG|alto|neutra|Lápides na encosta em primeiro plano diante de ampla superfície lisa de lama.
+589|territorio|PG|alto|neutra|Planície cinzenta com canais muito rasos entre montanhas sob céu uniforme.
+590|territorio|PG|nivel|fria|Leito de detritos no vale, com longa faixa de névoa na encosta direita.
+591|pessoa|PM|nivel|quente|Homem grisalho escreve à mesa sob luminária amarela; livros e arquivos atrás.
+592|documento|PD|alto|quente|Folhas de gráficos e pequena fotografia de vale sobre mesa, presas por clipe.
+593|objeto|PD|lateral|quente|Livros antigos e volume aberto na estante; partículas iluminadas em forte luz dourada.
+594|territorio|PG|nivel|fria|Planície de lama com padrões superficiais diante de vale nevado e nublado.
+595|objeto|PD|baixo|quente|Bico de sapato muito gasto e cadarço solto sobre terreno granular iluminado.
+596|destrocos|PG|nivel|fria|Palmeira à esquerda diante de vasto terreno de detritos e névoa distante.
+597|pessoa|PD|baixo|neutra|Mãos sujas apoiadas em tronco molhado, cercadas por lama e pedras.
+598|objeto|PD|baixo|neutra|Tronco escuro rachado na água turva; extremidade circular em foco.
+599|objeto|PA|alto|neutra|Peça de madeira isolada junto à borda de água barrenta e sedimento.
+600|territorio|PG|baixo|fria|Campo de pedras em sombra azul, com névoa no fundo do vale.
+601|pessoa|PM|lateral|neutra|Homem de manta segura tecido ou peça suja no terreno coberto de destroços.
+602|pessoa|PM|lateral|neutra|Homem inclinado perto do chão, mãos apoiadas no cascalho e rosto baixo.
+603|pessoa|PA|nivel|neutra|Homem transporta volume envolvido em tecido diante de casa branca rústica.
+604|cotidiano|PG|nivel|sepia|Homens observam impressos afixados na esquina; rua movimentada em aparência fotográfica antiga.
+605|agua|PG|alto|fria|Canais de água atravessam vale cinzento amplo; forte claridade entre montanhas ao fundo.
+606|pessoa|PM|lateral|neutra|Mulher de roupa escura e cabelo preso em perfil, diante do vale de pedras.
+607|pessoa|PM|nivel|quente|Mulher examina livro e fotografias na mesa; jarro de barro ao lado.
+608|cotidiano|PA|nivel|quente|Cinco adultos reunidos em torno de mesa com papéis dentro de sala rústica.
+609|cotidiano|PA|nivel|quente|Mulher com folhas diante de quadro escolar; crianças sentadas em primeiro plano.
+610|territorio|PG|alto|mista|Povoação e campos verdes no vale entre encostas douradas e cordilheira branca.
+611|destrocos|PG|nivel|fria|Arquibancadas de estádio danificadas, barras retorcidas e entulho diante do campo.
+612|agua_cultivo|PG|alto|quente|Rio branco serpenteia entre parcelas ocres sob sol baixo no fundo do vale.
+613|destrocos|PG|baixo|fria|Tenda de circo rasgada e parcialmente caída; duas selas no entulho em primeiro plano.
+614|territorio|PG|alto|mista|Campos verdes e casas em vale central, com encostas douradas e picos brancos.
+615|interior|PA|nivel|quente|Mesa, jarro e manta em sala de parede descascada; luz entra pela porta aberta.
+616|memoria|PG|alto|quente|Palmeiras e cruzes na borda elevada diante de vale coberto de sedimento.
+617|pessoa|PA|nivel|neutra|Homem descalço de roupa escura em postura de corrida na rua estreita.
+618|processo|PA|baixo|fria|Figura humana suspensa acima do chão entre fragmentos e poeira contra céu cinzento.
+619|agua|PG|alto|neutra|Água barrenta divide superfície lisa de lama em canais rasos sinuosos.
+620|pessoa|PA|nivel|neutra|Homem de roupa escura apoiado em mãos e joelhos dentro de água rasa turbulenta.
+621|pessoa|PD|nivel|neutra|Pé descalço e tornozelo cobertos de pó junto a barra de calça rasgada sobre entulho claro.
+622|territorio|PG|alto|mista|Cidade e parcelas agrícolas em vale de sombras, sob pico branco iluminado.
+623|documento|PD|alto|neutra|Retrato fotográfico monocromático de casal sobre tecido escuro e cascalho.
+624|agua_cultivo|PG|alto|quente|Cidade e rio brilhante em vale dourado sob sol entre nuvens.
+625|transporte|PA|nivel|quente|Táxi amarelo com porta aberta em cruzamento urbano ao entardecer.
+626|transporte|PA|lateral|neutra|Táxi amarelo em avenida com motocicletas e prédios de concreto, sob céu claro.
+627|documento|PD|alto|quente|Mãos seguram impresso com imagem de montanha e título parcialmente legível.
+628|pessoa|PM|nivel|quente|Homem de paletó à mesa com caderno e pequeno gravador vertical; rosto parcialmente recortado.
+629|objeto|PD|nivel|quente|Despertador antigo e copo d'água sobre tecido dobrado na mesa de cabeceira.
+630|interior|PA|nivel|quente|Janela com cortina translúcida amarela; postes e cabos visíveis do lado de fora.
+631|territorio|PG|alto|fria|Vale cinzento sulcado com montanhas parcialmente encobertas por nuvens baixas.
+632|territorio|PG|alto|neutra|Planície de lama vista de elevação com pequenas cruzes na borda inferior.
+633|territorio|PG|alto|fria|Leito largo de detritos entre encostas escuras, com canais claros e nuvens ao fundo.
+634|destrocos|PG|alto|neutra|Estrada partida longitudinalmente acompanha vale estreito; placas de asfalto inclinadas.
+635|destrocos|PG|alto|neutra|Dois trechos de estrada separados por grande erosão com blocos no centro.
+636|destrocos|PG|nivel|neutra|Ponte de concreto colapsada em grandes segmentos inclinados sobre água barrenta.
+637|objeto|PD|baixo|quente|Cabo rompido com filamentos metálicos expostos sobre cascalho.
+638|destrocos|PG|nivel|neutra|Rodovia deserta rachada em primeiro plano entre planície seca e montanhas distantes.
+639|destrocos|PA|baixo|neutra|Borda de asfalto quebrada junto a marcador amarelo; poeira baixa na pista.
+640|destrocos|PG|nivel|fria|Postes de madeira tombados e cabos caídos em corredor de vale rochoso.
+641|territorio|PG|nivel|fria|Vale escuro ao crepúsculo; pequeno ponto lunar claro entre nuvens azuladas.
+642|pessoa|PM|frontal|neutra|Homem junto à janela de sala com mapa na parede e equipamento de comunicação.
+643|objeto|PD|baixo|neutra|Bússola metálica aberta sobre mapa de curvas de nível, no interior de cabine.
+644|transporte|PG|alto|fria|Helicóptero diante de extensa geleira cercada por montanhas nevadas.
+645|territorio|PG|alto|fria|Cânion escuro com névoa branca acumulada no fundo e paredes íngremes.
+646|territorio|PG|alto|neutra|Sucessão de vales e cristas quase encobertos por névoa marrom acinzentada.
+647|territorio|PG|alto|fria|Campo de detritos cinzentos com faixa horizontal de nuvens sob cordilheira branca.
+648|transporte|PA|nivel|fria|Vale visto através de para-brisa rachado; parte do painel de aeronave no canto inferior.
+649|agua|PG|alto|fria|Canais claros no centro de vale de detritos entre encostas escuras.
+650|documento|PD|obliquo|quente|Mão escreve com caneta sobre página de texto cursivo em luz dourada.
+651|pessoa|PM|nivel|neutra|Piloto de capacete e microfone dentro de cabine com painel analógico amplo.
+652|objeto|PD|alto|neutra|Pequeno objeto retangular azul parcialmente coberto por lama rachada, junto a fragmentos.
+653|transporte|PG|nivel|fria|Helicóptero muito pequeno no fundo de vale coberto por cascalho claro.
+654|pessoa|PM|nivel|quente|Homem uniformizado escreve à mesa sob luminária; quepe apoiado ao lado.
+655|transporte|PG|alto|neutra|Helicóptero em área circular marcada entre construções baixas no vale enevoado.
+656|pessoa|PP|frontal|neutra|Homem uniformizado diante de parede rústica e janela, com luz lateral fria.
+657|pessoa|PA|alto|neutra|Homem uniformizado deitado em cama estreita numa sala simples de paredes claras.
+658|documento|PD|obliquo|quente|Envelope envelhecido com escrita cursiva e selo ou impressão na superfície.
+659|territorio|PG|nivel|fria|Vale de lama em sombra azul profunda sob céu claro no horizonte.
+660|cotidiano|PA|nivel|neutra|Grupo com adultos e crianças entre pequenas lápides; algumas pessoas sentadas no chão.
+661|memoria|PG|alto|neutra|Elevação com cruzes à direita de amplo vale coberto de detritos e névoa.
+662|pessoa|PA|nivel|neutra|Três pessoas sujas junto ao solo; uma ajoelhada leva as mãos ao rosto.
+663|pessoa|PA|nivel|neutra|Grupo semelhante à cena anterior, agora com outra figura de azul junto aos demais.
+664|territorio|PG|nivel|neutra|Planície lisa cinzenta com pequenas colunas de poeira e encostas ao fundo.
+665|territorio|PG|baixo|fria|Campo pedregoso sob céu carregado; faixa rosada junto à crista esquerda.
+666|arquitetura|PA|nivel|mista|Barraca isolada no terreno azulado à noite; lamparina ilumina o interior em laranja.
+667|cotidiano|PG|nivel|neutra|Grupo reunido junto à base de estátua branca de braços abertos, entre sepulturas.
+668|pessoa|PA|nivel|fria|Pessoas deitadas ou sentadas entre túmulos e lápides sob luz azulada.
+669|agua|PG|alto|fria|Canais claros serpenteiam no vale escuro ao crepúsculo.
+670|pessoa|PM|frontal|neutra|Três adultos sentados junto a muro baixo; mantas, tigela e papéis à frente.
+671|territorio|PG|nivel|fria|Silhuetas de montanhas sob céu crepuscular com pequenos pontos luminosos.
+672|pessoa|PM|frontal|quente|Casal idoso sentado entre paredes danificadas; outra pessoa de pé ao fundo.
+673|objeto|PD|lateral|fria|Fenda estreita em superfície cinza porosa, com textura granular em foco próximo.
+674|pessoa|PA|nivel|neutra|Mulher de pé gesticula com uma mão diante de grupo sentado no terreno.
+675|pessoa|PM|lateral|neutra|Mulher de trança sentada na encosta pedregosa, mãos reunidas diante do corpo.
+676|cotidiano|PM|nivel|neutra|Pessoa de chapéu e poncho colorido gesticula para grupo sentado ao redor.
+677|pessoa|PA|nivel|neutra|Mulher ajoelhada abre ou acomoda tecido claro no chão de terra.
+678|objeto|PD|frontal|neutra|Duas mãos seguram pequeno biscoito; outros biscoitos aparecem sobre tecido abaixo.
+679|objeto|PD|baixo|quente|Bolsa de couro aberta com biscoitos sobre pano; mão apoiada ao lado.
+680|territorio|PG|nivel|fria|Vale estreito coberto por pedras, com neve e névoa no fundo.
+681|transporte|PG|nivel|neutra|Helicóptero baixo sobre planície de lama, diante de montanhas nevadas.
+682|resgate|PA|lateral|neutra|Uniformizado auxilia pessoa junto à porta aberta de helicóptero verde no solo.
+683|territorio|PG|alto|neutra|Superfície de lama profundamente rachada e sulcada converge pelo vale.
+684|pessoa|PA|frontal|neutra|Três adultos com roupas sujas de pé no terreno; helicóptero ao fundo à esquerda.
+685|pessoa|PA|frontal|neutra|Mesmo trio de pé diante do helicóptero, com enquadramento praticamente equivalente.
+686|pessoa|PM|nivel|neutra|Homem e mulher apoiados em mãos e joelhos sobre lama rachada.
+687|pessoa|PM|nivel|neutra|Enquadramento mais próximo do par anterior; mãos no chão e rostos visíveis.
+688|territorio|PG|nivel|fria|Vale amplo de cascalho sob céu claro com névoa distante.
+689|agua|PG|nivel|fria|Canais rasos ramificados e pedras no vale; nuvens baixas envolvem encostas.
+690|territorio|PG|alto|neutra|Leito cinza com sulcos e detritos, entre encostas parcialmente verdes.
+691|destrocos|PG|alto|neutra|Vale coberto por entulho e linhas de ruas ou estruturas; casas na borda direita.
+692|territorio|PG|nivel|fria|Campo denso de pedras entre paredes escuras, sob céu encoberto.
+693|objeto|PD|baixo|fria|Placas de sedimento seco quebradas entre pequenos grãos e pedras.
+694|territorio|PG|nivel|neutra|Pico escuro em silhueta ao crepúsculo, acima de planície quase sem luz.
+695|territorio|PG|nivel|neutra|Vale de pedras com encostas recortadas; caixa informativa sobreposta na parte inferior.
+696|territorio|PG|nivel|fria|Pequenos montes de detritos na planície cinza; nuvens horizontais junto à montanha.
+697|destrocos|PG|alto|fria|Palmeira isolada à direita sobre vale de canais e detritos sob céu carregado.
+698|objeto|PD|baixo|neutra|Haste seca com pequena flor ou semente junto a pedra clara e cascalho.
+699|resgate|PG|alto|neutra|Aviões de transporte no pátio com pilhas de suprimentos, pessoas e veículos de carga.
+700|transporte|PG|nivel|fria|Avião de transporte sobre oceano escuro sob céu carregado.
+701|gelo|PG|nivel|mista|Pico nevado recebe luz rosada; ave escura de asas abertas à direita.
+702|resgate|PA|frontal|neutra|Três profissionais de roupas verdes carregam bolsas entre barracas de campanha.
+703|resgate|PA|lateral|quente|Pessoa conduz caixa pela rampa traseira aberta de aeronave de transporte.
+704|cotidiano|PG|lateral|fria|Duas pessoas equipadas atravessam encosta de neve diante de pico rochoso escuro.
+705|cotidiano|PA|frontal|fria|Duas pessoas com mochilas e bastões na encosta nevada, sob paredão rochoso.
+706|cotidiano|PA|nivel|fria|Duas pessoas de roupas azuis e laranja no cascalho; uma aponta para a montanha.
+707|territorio|PG|nivel|neutra|Planície de lama e pedras entre morros; pequena silhueta vertical no horizonte.
+708|objeto|PD|baixo|neutra|Fragmento de placa com inscrição parcialmente encoberta por cascalho.
+709|agua|PG|alto|fria|Canais escuros convergem no vale sob céu carregado e faixa luminosa distante.
+710|memoria|PG|alto|fria|Monumento vertical isolado sobre base escalonada em extenso campo de pedras.
+711|gelo|PG|nivel|fria|Cume nevado distante entre encostas em silhueta e céu crepuscular.
+712|territorio|PG|alto|neutra|Vale amplo coberto por sedimento e cascalho diante de cordilheira branca.
+713|territorio|PG|nivel|fria|Superfície clara quase lisa entre encostas cinzentas, com névoa baixa.
+714|memoria|PA|frontal|neutra|Placa rústica CAMPOSANTO em poste único sobre terreno cinzento vazio.
+715|agua|PG|alto|fria|Canais ramificados em planície escura de lama; névoa junto às montanhas.
+716|objeto|PD|obliquo|neutra|Luva azul junto a fragmento de material em camadas de pedra e sedimento.
+717|destrocos|PA|baixo|neutra|Grandes blocos angulosos de concreto ou pedra sobre cascalho diante de encostas.
+718|territorio|PG|alto|fria|Campo claro de pedras no vale, com nuvens entre cristas nevadas.
+719|pessoa|PM|lateral|mista|Mulher de luvas azuis examina livro ou documento sob luminária em sala escura.
+720|pessoa|PM|lateral|mista|Vista praticamente igual da mulher de luvas azuis e documento sob luminária.
+721|pessoa|PA|nivel|neutra|Três pessoas de casaco vistas de costas diante de pedras e montanhas; flores no chão.
+722|destrocos|PG|alto|neutra|Vista elevada de linhas retilíneas e quadras de ruínas em terreno cinzento.
+723|memoria|PA|frontal|neutra|Poste com placa de letras irregulares e não identificadas, isolado no vale.
+724|territorio|PG|alto|fria|Leito cinza profundamente recortado por canais e paredes de sedimento.
+725|objeto|PD|baixo|neutra|Superfície úmida granular com placas e fissuras finas em foco próximo.
+726|territorio|PG|alto|neutra|Vale com ampla superfície cinza e canais rasos, entre encostas marrons.
+727|cartela|PG|frontal|grafica|Título CAMPOSANTO em branco sobre fundo de vale escuro desfocado; detalhe amarelo acima.
+728|gelo|PG|nivel|mista|Picos iluminados em dourado acima de vale cinzento escurecido.
+729|territorio|PG|nivel|fria|Cascalho claro no vale vazio; nuvens baixas encobrem a montanha central.
+730|memoria|PA|obliquo|neutra|Placa branca muito desgastada em poste enferrujado; inscrições parcialmente legíveis.
+731|territorio|PG|nivel|neutra|Planície pedregosa vazia entre encostas, com faixa de névoa no fundo.
+732|territorio|PG|alto|quente|Povoação de casas baixas em quadras regulares; pequeno grupo na praça central.
+733|cotidiano|PA|nivel|quente|Pessoas trabalham junto a parede e andaimes de madeira em rua de terra.
+734|territorio|PG|alto|quente|Cidade e praça simétrica recebem luz alaranjada sob cordilheira iluminada.
+735|pessoa|PA|nivel|quente|Três pessoas de chapéu e ponchos listrados vistas de costas diante do vale.
+736|transporte|PG|alto|fria|Ônibus branco em rodovia asfaltada através de terreno pedregoso; placa na margem.
+737|territorio|PG|alto|neutra|Grupo observa cidade densa e porto desde encosta seca; mar à direita.
+738|transporte|PG|alto|neutra|Terminal de aeroporto com passageiros, passarela envidraçada e avião junto ao edifício.
+739|cotidiano|PM|nivel|quente|Três adultos reunidos à mesa com papéis; fotografias e inscrições na parede atrás.
+740|territorio|PG|alto|fria|Cidade de edifícios altos iluminados e ponte sobre água ao anoitecer.
+741|gelo|PG|nivel|fria|Dois cumes brancos pontudos sob céu azul profundo e encostas em sombra.
+742|cotidiano|PG|frontal|quente|Grupo com flores no terreno de detritos; palmeiras e cordilheira dourada atrás.
+743|memoria|PA|baixo|mista|Cruz baixa com velas acesas entre detritos; palmeiras em silhueta ao crepúsculo.
+744|cotidiano|PA|nivel|neutra|Fila de pessoas segurando flores caminha por trilha de terra com cidade atrás.
+745|objeto|PD|lateral|quente|Mãos seguram pequenas flores amarelas junto à base de monumento de pedra.
+746|territorio|PG|alto|fria|Vale escuro com névoa central e cumes brancos rosados ao fundo.
+747|pessoa|PG|nivel|neutra|Três pessoas vistas de costas no terreno cinzento, duas envoltas em mantas vermelhas.
+748|territorio|PG|nivel|neutra|Superfície plana quase vazia com poucas pedras diante de encostas secas.
+749|territorio|PG|nivel|neutra|Planície cinzenta sob pico escuro pontudo e montanhas parcialmente nevadas.
+750|cotidiano|PA|nivel|neutra|Homem ajoelhado junto a muda de árvore; outras mudas alinhadas ao fundo.
+751|cotidiano|PM|lateral|neutra|Mãos acomodam terra ao redor da muda; corpo do homem recortado à direita.
+752|objeto|PD|baixo|quente|Mãos colocam pequena fotografia ou cartão sobre terra, junto a objeto de contas coloridas.
+753|objeto|PD|baixo|quente|Mãos cobertas de terra pousadas sobre pequena fotografia, com cascalho iluminado.
+754|territorio|PG|nivel|neutra|Planície verde no vale sob montanhas nevadas e névoa lateral.
+755|pessoa|PA|nivel|neutra|Pessoa de chapéu vista de costas em campo verde com pedras esparsas.
+756|objeto|PA|baixo|neutra|Pessoa conduz aparelho portátil laranja e cinza com rodas sobre gramado.
+757|territorio|PG|alto|neutra|Campo amplo com linhas claras longas e paralelas, visto de cima.
+758|objeto|PD|baixo|fria|Folhas de grama em foco raso, com pontos claros de umidade.
+759|territorio|PG|nivel|neutra|Planície gramada vazia entre encostas que convergem para o fundo.
+760|territorio|PG|nivel|neutra|Campo verde amplo com povoação distante junto à base das montanhas nevadas.
+761|gelo|PG|nivel|mista|Maciço branco recebe luz rosada acima de encostas escuras.
+762|documento|PD|alto|neutra|Mãos de luvas de couro sobre mapa apoiado na grama.
+763|territorio|PG|nivel|fria|Campo quase sem luz entre montanhas escuras, sob céu azul carregado.
+764|cotidiano|PA|nivel|neutra|Duas pessoas com papéis e instrumento em tripé junto a veículo branco no campo.
+765|documento|PD|obliquo|neutra|Mãos de luvas seguram folha com desenho topográfico e linhas coloridas.
+766|documento|PD|obliquo|quente|Planta urbana envelhecida com quadras e área oval; inscrição YUNGAY visível.
+767|pessoa|PA|baixo|neutra|Pessoa descalça de bermuda em terreno baixo; parte superior do corpo fora do quadro.
+768|objeto|PD|nivel|neutra|Marco de madeira com números pintados e fio amarrado, diante de gramado desfocado.
+769|territorio|PG|nivel|neutra|Campo amplo sob céu carregado; palmeiras espaçadas no horizonte do vale.
+770|territorio|PG|nivel|fria|Grupo de palmeiras sobre gramado escuro diante de montanhas e nuvens.
+771|territorio|PG|alto|fria|Encostas em silhueta enquadram faixa clara de céu no fundo do vale.
+772|pessoa|PM|lateral|quente|Duas mulheres de cabelos grisalhos e mantas escuras, lado a lado no campo.
+773|territorio|PG|baixo|neutra|Grupo de palmeiras altas sobre gramado; cumes e céu claro atrás.
+774|documento|PD|frontal|neutra|Fotografia monocromática de grupo numa rua presa a tronco por pequeno fixador.
+775|agua_cultivo|PG|alto|fria|Rio largo ramificado entre terraços e encostas escuras; névoa ao fundo.
+776|territorio|PG|baixo|fria|Tronco de palmeira muito próximo à direita; fileiras de palmeiras altas no gramado.
+777|memoria|PA|baixo|neutra|Bloco de pedra com duas placas de inscrições diante de cordilheira nevada.
+778|territorio|PG|nivel|fria|Campo em sombra sob nuvens pesadas; palmeira isolada perto do centro.
+779|pessoa|PM|lateral|neutra|Pessoa examina fenda no terreno com caderno; identificação textual sobreposta no canto inferior.
+780|territorio|PG|nivel|fria|Névoa baixa sobre campo escuro, com pico pontudo em silhueta no fundo.
+781|documento|PD|obliquo|quente|Folha datilografada envelhecida sob luz de mesa; partículas iluminadas acima.
+782|documento|PD|frontal|quente|Mãos pousadas em livro aberto com escrita densa, sob luminária lateral.
+783|territorio|PG|baixo|neutra|Capim no vale com áreas de umidade, diante de cadeia branca sob nuvens.
+784|documento|PD|alto|quente|Mãos sobre artigo impresso e mapa com linhas; luminária de mesa ao lado.
+785|gelo|PG|alto|fria|Superfície glacial azul com fissuras longitudinais entre montanhas brancas.
+786|cotidiano|PG|nivel|neutra|Adultos de terno em reunião à mesa; mapa-múndi projetado na parede.
+787|gelo|PG|nivel|fria|Cume nevado acima de encostas rochosas e vale estreito sob céu claro.
+788|documento|PD|alto|quente|Folhas antigas abertas com pequenas entradas tabuladas, bordas gastas e luz amarela.
+789|objeto|PD|baixo|quente|Borda espessa de livro antigo fechado; páginas amareladas e poeira em foco raso.
+790|territorio|PG|baixo|neutra|Campo de tufos de capim claro diante de cordilheira parcialmente encoberta.
+791|pessoa|PM|frontal|quente|Homem grisalho folheia livro à mesa; pilha de volumes e janela atrás.
+792|documento|PD|obliquo|quente|Mão junto à borda de livro aberto com texto impresso sob luminária.
+793|gelo|PG|nivel|mista|Cume branco iluminado em dourado acima de vale escuro quase plano.
+794|territorio|PG|nivel|neutra|Montanhas em silhueta no crepúsculo; pico distante no centro do horizonte.
+795|documento|PD|alto|neutra|Mão envelhecida sobre página com colunas impressas e desenho cartográfico.
+796|territorio|PG|alto|neutra|Vale com campo verde, palmeiras distantes e capim em primeiro plano.
+797|gelo|PG|baixo|fria|Grande pico branco sob céu azul saturado, com nuvens contornando a crista.
+798|gelo|PG|alto|fria|Dois cumes pontudos e glaciar em primeiro plano; faixa de nuvem no vale distante.
+799|cotidiano|PA|nivel|fria|Duas pessoas de roupas laranja e azul ajustam equipamento em haste na montanha nevada.
+800|objeto|PD|lateral|fria|Caixa de sensor ou câmera com gotas d'água, cabos e suporte metálico.
+801|gelo|PG|nivel|fria|Cume triangular com grande língua glacial e pequeno brilho junto à crista.
+802|objeto|PA|nivel|fria|Caixas elétricas, antena, cabos e painéis solares instalados entre pedras na montanha.
+803|territorio|PG|alto|fria|Cidade densa com eixo central e torre de comunicação; cordilheira branca atrás.
+804|objeto|PA|baixo|neutra|Cornetas amarelas em postes de concreto acima de cidade e campos verdes.
+805|cotidiano|PG|alto|neutra|Fila de crianças e adultos atravessa pátio de escola entre prédios amarelos.
+806|cotidiano|PA|nivel|quente|Aula vista através de janela de madeira; mulher diante de mapa e alunos sentados.
+807|territorio|PG|nivel|quente|Trilha estreita segue crista verde e sinuosa, com vale profundo à direita.
+808|gelo|PG|nivel|fria|Pico branco alto contra céu azul escuro, com base em sombra.
+809|gelo|PG|nivel|fria|Maciço branco ocupa quase todo o horizonte; povoação muito pequena na base.
+810|agua_cultivo|PG|alto|neutra|Terraços e campos verdes no vale sob nuvens escuras e picos brancos.
+811|cartela|PG|frontal|grafica|Montanha nevada escurecida com frase branca central: A MONTANHA AINDA ESTÁ VIVA.
+812|memoria|PA|nivel|neutra|Cruz de madeira isolada entre capim e trilhas no vale, diante de neve e névoa.
+813|memoria|PG|alto|quente|Parque com palmeiras e pequenos monumentos; duas pessoas em luz dourada.
+814|territorio|PG|nivel|neutra|Planície bege com tufos esparsos de capim entre encostas sob céu claro.
+815|memoria|PG|nivel|quente|Caminho de terra entre vegetação, palmeiras, placas e cruzes no vale.
+816|memoria|PA|frontal|neutra|Portão de ferro enferrujado em muro branco descascado; cruzes atrás.
+817|territorio|PG|nivel|neutra|Palmeira central em terreno claro com outras palmeiras alinhadas entre montanhas.
+818|objeto|PD|baixo|quente|Trilha de pedras e terra junto à base de palmeira, com vegetação seca.
+819|memoria|PA|lateral|neutra|Parede de placas com inscrições e ramo de flores secas na base.
+820|memoria|PG|alto|neutra|Palmeiras e estruturas baixas distribuídas no vale, sob montanhas e nuvens densas.
+821|memoria|PD|lateral|neutra|Inscrições escuras em parede clara vistas muito de perto, com foco raso.
+822|memoria|PD|baixo|neutra|Flores secas e desbotadas no chão diante de parede escura com muitos nomes.
+823|memoria|PD|lateral|neutra|Sobrenome RAMÁREZ em letras escuras sobre parede clara; linhas adjacentes desfocadas.
+824|memoria|PD|obliquo|neutra|Colunas de sobrenomes pintados ou gravados em superfície clara irregular.
+825|memoria|PD|lateral|neutra|Longa parede com colunas de nomes em perspectiva, repetição tipográfica e foco raso.
+826|gelo|PG|baixo|fria|Hastes claras de capim em primeiro plano; pico branco rosado no fundo azul.
+827|territorio|PG|baixo|quente|Capim dourado ocupa quase todo o quadro; poucas palmeiras contra céu branco.
+828|memoria|PG|baixo|neutra|Estátua de braços abertos no alto de colina com cruzes e capim claro.
+829|memoria|PG|nivel|neutra|Lago pequeno reflete palmeiras; monumento de braços abertos em elevação à direita.
+830|memoria|PA|baixo|mista|Estátua escura de braços abertos emoldurada por capim e grande montanha branca.
+831|territorio|PG|nivel|neutra|Planície dourada com palmeiras à esquerda, diante de pico branco e névoa.
+832|memoria|PA|frontal|fria|Estátua branca de braços abertos diante de montanha glacial e cruzes na base.
+833|memoria|PG|nivel|neutra|Palmeiras e monumento em silhueta no parque sob céu crepuscular.
+834|gelo|PG|frontal|fria|Face branca de montanha com grande glaciar estriado ocupando quase todo o quadro.
+835|memoria|PG|nivel|fria|Palmeiras e estátua sobre elevação diante de enorme montanha branca, em tons azuis.
+836|gelo|PG|alto|fria|Cordilheira nevada ampla com vales escuros e glaciar central sob céu cinzento.
+837|gelo|PG|nivel|fria|Pico pontudo branco entre encostas escuras; gelo fragmentado cobre a base.
+838|gelo|PG|nivel|fria|Montanha arredondada branca com língua glacial larga e sinuosa ao centro.
+839|memoria|PG|nivel|neutra|Palmeiras e monumento ao fundo de campo dourado; nuvem branca ocupa a encosta esquerda.
+840|gelo|PA|frontal|fria|Parede glacial azulada com fraturas verticais e blocos sobre rocha escura.
+841|memoria|PA|frontal|neutra|Estátua branca de braços abertos acima de cemitério; pico escuro e nuvens atrás.
+842|cotidiano|PA|nivel|fria|Duas pessoas de roupas vermelha e azul junto a caixa e instrumentos sobre neve.
+843|cotidiano|PA|nivel|fria|Duas pessoas com equipamento em tripé sobre terreno nevado, diante de pico branco.
+844|gelo|PG|nivel|fria|Montanha branca alta com língua glacial; nuvem iluminada à direita do cume.
+845|gelo|PA|frontal|fria|Parede de gelo com fenda vertical central e rochas escuras na base.
+846|gelo|PG|nivel|fria|Glaciar distante no corredor entre paredes de rocha; detritos em primeiro plano.
+847|territorio|PG|alto|fria|Cristas nevadas à esquerda e vale verde muito abaixo à direita.
+848|gelo|PD|alto|fria|Fissura escura estreita entre duas superfícies de gelo com estrias paralelas.
+849|territorio|PG|nivel|fria|Vale rochoso estreito em sombra azul; rio pequeno e pico branco distante.
+850|gelo|PD|alto|fria|Sulco raso com água entre ondulações translúcidas de gelo claro.
+851|gelo|PD|baixo|fria|Borda de gelo quebrada e cristais sobre pequena cavidade azul com água.
+852|gelo|PG|alto|fria|Depressão circular com água no meio de glaciar fissurado, entre encostas nevadas.
+853|gelo|PG|alto|fria|Lago claro arredondado cercado por gelo estriado; glaciar sobe pelo vale.
+854|gelo|PG|alto|fria|Vista elevada do lago leitoso com extensas fendas radiais no gelo ao redor.
+855|territorio|PG|alto|quente|Casas e campos em vale ocre sob morros e cadeia de montanhas parcialmente nevadas.
+856|territorio|PG|alto|fria|Cidade densa no vale diante de pico pontudo e grande língua glacial.
+857|gelo|PG|alto|fria|Picos brancos e duas línguas de gelo separadas por crista rochosa.
+858|agua|PG|alto|fria|Canais ramificados de água sobre sedimento diante de glaciar; casas nas margens.
+859|territorio|PG|alto|neutra|Povoação compacta de telhados claros sob glaciar largo e montanhas brancas.
+860|gelo|PG|nivel|fria|Cume rochoso pontudo com cobertura irregular de neve, entre encostas escuras.
+861|gelo|PG|alto|fria|Língua glacial azul clara conduz a cume parcialmente encoberto por nuvem.
+862|objeto|PD|lateral|quente|Fissuras em parede rochosa com faixas laranja, cinza e preta.
+863|agua|PG|alto|neutra|Rio estreito sai de vale glacial entre montanhas rochosas e nuvem lateral.
+864|territorio|PG|alto|neutra|Encosta rochosa com grande mancha branca de gelo em terreno íngreme.
+865|gelo|PA|frontal|fria|Blocos glaciares com grandes fendas horizontais e verticais sobre rocha escura.
+866|gelo|PA|frontal|fria|Enquadramento mais próximo de parede de gelo dividida em placas e pilares.
+867|processo|PA|nivel|neutra|Lama, pedras e pedaços de gelo entre fragmentos de construções no vale.
+868|agua|PG|alto|fria|Rio branco encaixado em corredor rochoso azul, com luz no horizonte superior.
+869|cotidiano|PM|nivel|neutra|Duas mulheres de colete examinam mapas e escrevem à mesa.
+870|documento|PD|obliquo|quente|Livro aberto com mapa e grade de linhas sobre página amarelada.
+871|agua|PG|alto|fria|Curso d'água claro no fundo de vale de cascalho entre encostas escuras.
+872|pessoa|PM|lateral|neutra|Homem de jaqueta segura caderno aberto e observa desfiladeiro abaixo.
+873|gelo|PG|alto|fria|Glaciar entre paredes rochosas, com cascalho escuro e névoa na base.
+874|gelo|PG|alto|fria|Glaciar longo em curva entre montanhas nevadas, visto de grande altura.
+875|gelo|PG|alto|mista|Cume branco iluminado em dourado acima de glaciar escuro e nuvens.
+876|cotidiano|PM|lateral|quente|Pessoa de luvas azuis usa pincel sobre corte de terra iluminado.
+877|documento|PD|alto|neutra|Luva azul sobre página com desenho de camadas geológicas coloridas e mapa.
+878|agua_cultivo|PG|alto|quente|Sol muito forte no fundo do vale ocre; rio estreito e névoa dourada.
+879|objeto|PD|baixo|quente|Corte de sedimento com camadas escuras e claras; pincel repousa na base.
+880|objeto|PD|baixo|quente|Mãos com luvas escovam peça de cerâmica decorada parcialmente exposta na terra.
+881|territorio|PG|alto|neutra|Campos no vale sob névoa branca localizada e montanhas nevadas distantes.
+882|objeto|PD|baixo|quente|Pedra escura lascada e fragmento cerâmico com desenho geométrico sobre apoio claro.
+883|arquitetura|PA|nivel|fria|Pequena estrutura de pedras empilhadas com abertura central diante de glaciar.
+884|agua|PG|alto|fria|Rio claro sinuoso no fundo de vale escuro, com neve e nuvens distantes.
+885|territorio|PG|alto|neutra|Planície seca recortada por valas e degraus de sedimento diante de morros.
+886|territorio|PG|nivel|neutra|Superfície lisa de sedimento no vale sob grande glaciar e nuvens densas.
+887|territorio|PG|nivel|neutra|Canal claro passa entre dois montes de sedimento escuro no vale árido.
+888|gelo|PG|nivel|fria|Dois cumes nevados recortados contra céu com nuvens finas.
+889|objeto|PD|baixo|quente|Pedra com desenho geométrico gravado, musgo e terra na base.
+890|territorio|PG|alto|neutra|Canal profundo sinuoso corta planície de sedimento diante das montanhas.
+891|territorio|PA|alto|neutra|Parede de terreno com faixas horizontais claras e escuras, desnível à direita.
+892|gelo|PG|nivel|fria|Maciço nevado irregular acima de língua glacial central e encostas escuras.
+893|objeto|PD|frontal|fria|Mãos de luvas azuis seguram amostra cilíndrica com camadas alternadas de sedimento.
+894|territorio|PA|frontal|quente|Paredões de sedimento ocre erodido com estratos e pequenas colunas naturais.
+895|agua|PG|alto|neutra|Rio claro contorna corte de terreno em camadas brancas, pretas e ocres.
+896|agua|PG|alto|neutra|Canal barrento largo ocupa fundo de vale entre encostas escuras sob céu claro.
+897|pessoa|PM|frontal|neutra|Três idosos sentados diante de parede branca rachada, com mantas e chapéu de lã.
+898|gelo|PG|nivel|fria|Grande glaciar fissurado no centro do vale sob cume branco arredondado.
+899|pessoa|PM|lateral|quente|Mulher idosa sentada junto à janela, segurando tecido escuro diante do corpo.
+900|objeto|PD|baixo|quente|Mão envelhecida pousada sobre tecido claro, em forte luz lateral dourada.
+901|pessoa|PP|frontal|quente|Rosto de mulher envolta em manta colorida, com interior escuro ao fundo.
+902|gelo|PG|nivel|fria|Montanha branca central com capim em primeiro plano e céu parcialmente nublado.
+903|gelo|PG|nivel|fria|Cume largo nevado e face fragmentada sob nuvens iluminadas.
+904|gelo|PG|baixo|fria|Tufos de capim diante de pico branco pontudo e rochas escuras.
+905|gelo|PG|alto|fria|Maciço branco e glaciar estreito sob céu azul carregado, com encostas em sombra.
+906|pessoa|PM|lateral|quente|Mulher idosa com manta marrom em perfil no terreno seco iluminado.
+907|cotidiano|PM|lateral|neutra|Mulher de manta colorida coloca flores brancas e amarelas junto a monumento claro.
+908|memoria|PG|frontal|neutra|Estátua isolada sobre pedestal diante de grande montanha glacial e terreno pedregoso.
+909|pessoa|PM|lateral|neutra|Mulher idosa de manta diante de pequeno microfone segurado por mão fora do quadro.
+910|memoria|PG|alto|neutra|Caminho retilíneo central e pequenas placas claras conduzem a monumento sob cordilheira.
+911|pessoa|PP|lateral|neutra|Perfil de mulher grisalha com pele marcada; montanha branca desfocada atrás.
+912|territorio|PG|alto|fria|Vale amplo em sombra com pequeno monumento central e pico branco distante.
+913|memoria|PG|frontal|neutra|Estátua de braços abertos diante de montanhas, cercada por pequenas placas brancas.
+914|gelo|PG|nivel|fria|Dois cumes pontudos acima de glaciar, com nuvens brancas junto à base.
+915|agua_cultivo|PG|alto|neutra|Vale dividido em parcelas agrícolas entre encostas escuras sob céu carregado.
+916|territorio|PG|alto|mista|Estrada curva entre árvores no vale escuro; cume recebe luz rosada.
+917|arquitetura|PG|nivel|mista|Casa pequena com janela amarela em paisagem quase noturna; montanhas em silhueta.
+918|gelo|PG|nivel|quente|Maciço nevado de dois cumes recebe luz dourada lateral sob céu cinzento.
+919|gelo|PG|nivel|mista|Pico nevado iluminado em laranja, com base azul e nuvem junto ao topo.
+920|gelo|PG|alto|mista|Dois cumes iluminados em rosa sobre glaciar sinuoso ao crepúsculo.
+921|gelo|PG|baixo|mista|Face nevada recebe luz dourada intensa sob céu azul profundo.
+922|cotidiano|PA|nivel|mista|Quatro visitantes com mochilas coloridas diante da montanha; uma pessoa aponta para o cume.
+923|pessoa|PM|nivel|quente|Homem de chapéu e poncho aponta para cima ao lado de outro homem na montanha.
+924|pessoa|PA|nivel|neutra|Duas pessoas de chapéu e manta vistas de costas diante de grande parede glacial.
+925|memoria|PG|alto|neutra|Pequena base ou monumento no centro de leito de sedimento cercado por montanhas.
+926|territorio|PG|alto|quente|Superfície arenosa ocre com ondulações baixas e montanhas recortadas ao fundo.
+927|memoria|PG|nivel|neutra|Monumento branco muito pequeno no centro de planície vazia diante de montanhas nevadas.
+928|territorio|PG|baixo|neutra|Solo cinza rachado com tufo de capim à direita; monumento distante no vale.
+929|pessoa|PM|lateral|neutra|Mulher de manta marrom em perfil diante do vale; flores e inscrições à direita.
+930|objeto|PD|baixo|quente|Bilhete amarelo no chão diante de cartaz de circo fixado em parede de terra.
+931|objeto|PD|baixo|quente|Vela grossa acesa sobre altar de pedra, junto a livro e manga escura de roupa.
+932|pessoa|PM|lateral|quente|Mulher inclina-se sobre cama e acomoda manta, com luz entrando pela janela.
+933|pessoa|PM|frontal|quente|Homem lê folhas diante de microfone antigo; rolos de fita e máquina de escrever atrás.
+934|pessoa|PM|baixo|quente|Homem inclinado segura câmera junto ao joelho na rua de pedras iluminada.
+935|agua_cultivo|PG|alto|fria|Rio sinuoso entre campos e povoação no vale, com névoa diante do cume distante.
+936|objeto|PD|lateral|quente|Letras escuras parcialmente recortadas sobre superfície de madeira ou reboco muito fissurada.
+937|pessoa|PG|nivel|fria|Mulher pequena e isolada em campo aberto com placas brancas; montanha ao fundo.
+938|objeto|PD|baixo|quente|Mãos sobre tecido junto a pequenos sapatos e recipiente de barro iluminados.
+939|memoria|PG|alto|neutra|Área retangular clara cercada por árvores no fundo do vale verde e rochoso.
+940|gelo|PG|nivel|fria|Grande pico branco com nuvem horizontal junto à face e glaciar na base.
+941|objeto|PD|baixo|neutra|Fissura larga em solo seco claro; vegetação baixa e encostas desfocadas atrás.
+942|gelo|PG|alto|mista|Cordilheira branca recebe luz suave rosada acima de encostas em sombra.
+943|gelo|PG|nivel|fria|Pico nevado sob céu noturno azul com ponto lunar brilhante no alto à direita.
