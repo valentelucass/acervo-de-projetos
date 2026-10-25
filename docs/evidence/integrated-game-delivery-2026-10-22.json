@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-22T17:21:19.5008737-03:00",
+  "status": "complete",
+  "frontendTests": 596,
+  "frontendFiles": 55,
+  "ctest": "5/5",
+  "toolchain": 13,
+  "launcher": 76,
+  "nodeDataTests": 13,
+  "assetsFiles": 790,
+  "verifiedAssets": 349,
+  "deployedCopies": 296,
+  "provenanceOnly": 2,
+  "finalBundle": "map-view-Cuo9IWqo.js",
+  "indexSha256": "0958c4adbbf6ce65ff488059ee3f4547f45fbd2d7425370da4e6fb5dfc5796c1",
+  "executableSha256": "1b3b824ab1fd27b2e860bb6bde932d2ffecd4b182ff3317fa5e5b127120f3218",
+  "legendCssSha256": "e4d20da45ad943d22e95ac3c731b9f618cdd8a77ab505ffd02b391f9f3990083",
+  "finalSmokeExit": 0,
+  "nativeLegend": "pass",
+  "personalSaveSha256": "20e057733845c79655fb7cb2262f05dd9d2851b2937f7557a8b04c7509275d59",
+  "qaWindow": "PID11756, input humano detectado, automação suspensa, janela preservada",
+  "limitations": [
+    "sem benchmark FPS/memória",
+    "sem audição humana",
+    "campanha completa e aceite artístico não concluídos"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "note": "Visible-blue classification is a diagnostic, not a geometry oracle. Pixel changes may include smoke or other moving art. All captures are final renderer screenshots; first-visit filenames do not imply an empty browser context per location.",
+  "images": 3,
+  "errors": [],
+  "warnings": [],
+  "failed": [],
+  "finalDrawCalls": 2106,
+  "revisits": [
+    {
+      "place": "santos",
+      "total": 1036800,
+      "changed": 0,
+      "largeChanges": 0,
+      "blueChanged": 0,
+      "changedPercent": 0,
+      "largeChangePercent": 0,
+      "blueChangedPercent": 0,
+      "cameraSame": true,
+      "treesBefore": "132",
+      "treesAfter": "132",
+      "citiesBefore": "14",
+      "citiesAfter": "14",
+      "coastalBefore": "2870",
+      "coastalAfter": "2870"
+    }
+  ],
+  "cases": [
+    {
+      "name": "santos-192-cold",
+      "ground": "ready",
+      "coast": "active",
+      "coastOpacity": "1",
+      "coastReady": "true",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "open-ocean",
+          "point": [
+            -46.25,
+            -24.14
+          ],
+          "x": 780,
+          "y": 497,
+          "expectedWater": true,
+          "rgba": [
+            8,
+            71,
+            114,
+            255
+          ]
+        },
+        {
+          "label": "city",
+          "point": [
+            -46.328496,
+            -23.961836
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            255,
+            228,
+            162,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "santos-192-pan",
+      "ground": "ready",
+      "coast": "active",
+      "coastOpacity": "1",
+      "coastReady": "true",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "open-ocean",
+          "point": [
+            -46.25,
+            -24.14
+          ],
+          "x": 550,
+          "y": 497,
+          "expectedWater": true,
+          "rgba": [
+            7,
+            70,
+            115,
+            255
+          ]
+        },
+        {
+          "label": "city",
+          "point": [
+            -46.328496,
+            -23.961836
+          ],
+          "x": 490,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            255,
+            228,
+            162,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "santos-192-return",
+      "ground": "ready",
+      "coast": "active",
+      "coastOpacity": "1",
+      "coastReady": "true",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "open-ocean",
+          "point": [
+            -46.25,
+            -24.14
+          ],
+          "x": 780,
+          "y": 497,
+          "expectedWater": true,
+          "rgba": [
+            8,
+            71,
+            114,
+            255
+          ]
+        },
+        {
+          "label": "city",
+          "point": [
+            -46.328496,
+            -23.961836
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            255,
+            228,
+            162,
+            255
+          ]
+        }
+      ]
+    }
+  ]
+}

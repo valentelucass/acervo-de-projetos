@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "atlas-mark-v1",
+      "file": "atlas-mark-v1.png",
+      "format": "png",
+      "bytes": 223368,
+      "sha256": "42a440bb6d2959d59d068f98a30ed9e461a7455559aad0639a5d5a10d9a7f445",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "atlas-logo-v1",
+      "file": "atlas-logo-v1.png",
+      "format": "png",
+      "bytes": 558335,
+      "sha256": "5286a49c2556ae22b4a9b159f7781f0bc13404ee5f87b5e3505c99a8c86b7e8d",
+      "width": 1804,
+      "height": 416
+    },
+    {
+      "id": "favicon-v1",
+      "file": "favicon-v1.png",
+      "format": "png",
+      "bytes": 1950,
+      "sha256": "e4e453611653a95a056617ff6b82e8ec2d070802955911767215206236fa99ed",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "atlas-mark-16-v1",
+      "file": "atlas-mark-16-v1.png",
+      "format": "png",
+      "bytes": 631,
+      "sha256": "4d8f7924c9a35db593caf64eb16b360ec9e9c8a46a9995fc6093be53c69f6cf7",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "atlas-mark-24-v1",
+      "file": "atlas-mark-24-v1.png",
+      "format": "png",
+      "bytes": 1193,
+      "sha256": "6bc0ff528de5a46fa0413cceb051b84d5b74b6a6fe44ca21efccbd9a6c68a659",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "atlas-mark-32-v1",
+      "file": "atlas-mark-32-v1.png",
+      "format": "png",
+      "bytes": 1950,
+      "sha256": "e4e453611653a95a056617ff6b82e8ec2d070802955911767215206236fa99ed",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "atlas-mark-48-v1",
+      "file": "atlas-mark-48-v1.png",
+      "format": "png",
+      "bytes": 3941,
+      "sha256": "8a13ea853451518a46e1cfc471cb2f7391bbfb462ad776e8bb489320329cb190",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "id": "atlas-mark-64-v1",
+      "file": "atlas-mark-64-v1.png",
+      "format": "png",
+      "bytes": 6547,
+      "sha256": "73566487d02714bbd549b9c15ecb5085c174ad5686129956f39b6402b5e1116c",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "atlas-mark-128-v1",
+      "file": "atlas-mark-128-v1.png",
+      "format": "png",
+      "bytes": 22300,
+      "sha256": "39174d25721dca3993eeb17c0232f53f9d5767e7b9608e3b0135a1e91db43488",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "atlas-mark-256-v1",
+      "file": "atlas-mark-256-v1.png",
+      "format": "png",
+      "bytes": 71839,
+      "sha256": "41cf2a3d8e0ab360fcd40fc5f9a6e0711780b3653b760862998b70db2810dca7",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "atlas-icon-v1",
+      "file": "atlas-icon-v1.ico",
+      "format": "ico",
+      "bytes": 108519,
+      "sha256": "a737ab7b77d5fd37f0ab775557bd1dc37bb8017c506a5ac767a00b6e1157717f",
+      "sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "id": "mark-original-v1",
+      "file": "atlas-mark-original-v1.png",
+      "format": "png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 908875,
+      "sha256": "5f1a9621979d162e702473e8c66b2509cb135fdd4c8bba0e402fd9135c26a19c"
+    },
+    {
+      "id": "logo-original-v1",
+      "file": "atlas-logo-original-v1.png",
+      "format": "png",
+      "width": 2079,
+      "height": 756,
+      "bytes": 697925,
+      "sha256": "534d000fe799e534f6d1a75bc8d7eca631fcf8e9f52b2e3482cb18ea9952b88d"
+    },
+    {
+      "id": "logo-original-v2",
+      "file": "atlas-logo-original-v2.png",
+      "format": "png",
+      "width": 2079,
+      "height": 756,
+      "bytes": 573846,
+      "sha256": "aedf51712c040f54149e3fd4d3c9c8b5d37bebbeddd95e1a3f6437a213822a8f"
+    }
+  ]
+}

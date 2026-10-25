@@ -1,0 +1,414 @@
+{
+  "passed": true,
+  "samples": [
+    {
+      "point": [
+        140,
+        95
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        52,
+        39,
+        23,
+        58
+      ],
+      "measured": 0.023529411764705882,
+      "expectedAlpha": 0.24666666666666665,
+      "water": false,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1568,
+        "y": 1120,
+        "value": 255
+      }
+    },
+    {
+      "point": [
+        130,
+        95
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        14,
+        10,
+        6,
+        15
+      ],
+      "measured": 0.0029411764705882353,
+      "expectedAlpha": 0.06166666666666666,
+      "water": false,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1456,
+        "y": 1120,
+        "value": 255
+      }
+    },
+    {
+      "point": [
+        120,
+        85
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        13,
+        10,
+        6,
+        15
+      ],
+      "measured": 0.000980392156862745,
+      "expectedAlpha": 0.06166666666666666,
+      "water": false,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1344,
+        "y": 1008,
+        "value": 255
+      }
+    },
+    {
+      "point": [
+        140,
+        110
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0,
+      "expectedAlpha": 0,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1568,
+        "y": 1288,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        150,
+        95
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0,
+      "expectedAlpha": 0,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1680,
+        "y": 1120,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        100.21875,
+        87.03125
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0.06912530637254902,
+      "expectedAlpha": 0.4316666666666667,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1122,
+        "y": 1030,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        135.34375,
+        88.84375
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0.03042279411764706,
+      "expectedAlpha": 0.24666666666666665,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1515,
+        "y": 1051,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        131.96875,
+        107.65625
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0.1443627450980392,
+      "expectedAlpha": 0.6166666666666667,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1478,
+        "y": 1261,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        132.03125,
+        107.65625
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0.15416666666666667,
+      "expectedAlpha": 0.6783333333333333,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1478,
+        "y": 1261,
+        "value": 0
+      }
+    },
+    {
+      "point": [
+        123.40625,
+        117.65625
+      ],
+      "x": 720,
+      "y": 360,
+      "rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "measured": 0.005399816176470588,
+      "expectedAlpha": 0.12333333333333332,
+      "water": true,
+      "mask": {
+        "width": 4032,
+        "height": 2016,
+        "x": 1382,
+        "y": 1373,
+        "value": 0
+      }
+    },
+    {
+      "source": "maskBytes",
+      "width": 4032,
+      "height": 2016,
+      "sha256": "2e595cd92faf1c4394e016d063b39b2829c50da01ef8caf5a8616d5c7f4524c1",
+      "filename": "solar-renderer-regional-probe-software-maskBytes.png"
+    },
+    {
+      "source": "fieldBytes",
+      "width": 360,
+      "height": 180,
+      "sha256": "ffa002d8ebf1c641bc045352ba28a8edd54ea5f508dedc26aa7f51a6689a5a25",
+      "filename": "solar-renderer-regional-probe-software-fieldBytes.png"
+    }
+  ],
+  "diagnostics": {
+    "regional": {
+      "ready": true,
+      "pending": false,
+      "maskBuilds": 1,
+      "completedMaskBuilds": 1,
+      "maskTilesComplete": 128,
+      "maskWidth": 4032,
+      "maskHeight": 2016,
+      "maskBytes": 8128512,
+      "sourceBytes": 64800,
+      "textureBytes": 8193312,
+      "geometryBuilds": 1,
+      "selectedQuad": 1,
+      "uniformUpdates": 1,
+      "physicalRevision": 1,
+      "destroyed": false
+    },
+    "street": {
+      "selected": 0,
+      "visible": 0,
+      "allocated": 96,
+      "maximum": 96,
+      "meshes": 1,
+      "geometryUpdates": 0,
+      "materialUpdates": 1,
+      "vertices": 0,
+      "triangles": 0
+    },
+    "geometryUid": 2,
+    "bufferUids": [
+      3,
+      4,
+      5
+    ],
+    "streetGeometryUid": 3,
+    "streetBufferUids": [
+      6,
+      7,
+      8
+    ],
+    "camera": {
+      "zoom": 16,
+      "longitude": -56.59375,
+      "latitude": -32.65625,
+      "dx": 0,
+      "dy": 0
+    },
+    "frame": {
+      "mode": "cidades-ao-anoitecer",
+      "phase01": 0.1444444444,
+      "paused": true,
+      "cycleEnabled": true
+    },
+    "selectedCountry": null,
+    "facadeCount": 0,
+    "source": {
+      "id": "black-marble-2016-grid",
+      "year": 2016,
+      "width": 360,
+      "height": 180
+    }
+  },
+  "timestamp": "2026-10-22T19:48:19.184Z",
+  "kind": "regional-probe-software",
+  "errors": [],
+  "warnings": [
+    "[.WebGL-0x9bc0018be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x9bc0018be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x9bc0018be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x9bc0018be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "failed": [],
+  "delivered": {
+    "regional-probe-software.html": {
+      "sha256": "1a14069941c5a54d9ed66b00149bbf38095e9faef9841abfe77a62bbb34b10cc",
+      "bytes": 911
+    },
+    "assets/regional-probe-software-DezmSJXE.js": {
+      "sha256": "64beca62689095d7edd3250e52189350d2b81fdc21e435795579f9df88c2ff35",
+      "bytes": 116676
+    },
+    "assets/getTexelRangeRects-lO0b-2xb.js": {
+      "sha256": "b254fdae8cd5af59f63360ad093185cb82345d2fba3d84cb234ae85122d141d4",
+      "bytes": 19233
+    },
+    "assets/getTextureBatchBindGroup-BMt4Jz3e.js": {
+      "sha256": "1af1c25cc5adadb7ee8a383a39740d5aa1fcf456255c437cb5e8c0fc24fcec60",
+      "bytes": 1089
+    },
+    "assets/CanvasPool-CRIAup_o.js": {
+      "sha256": "11c80ab040d7afb1969b92867ed52a3b09856fe2068d75a7a48512a1aecfb0b3",
+      "bytes": 368945
+    },
+    "assets/WebGLRenderer-aV4aErP4.js": {
+      "sha256": "f17238134a0dc129d2130a34ba9870167d61ed9c3ff241658994233553d5f666",
+      "bytes": 139202
+    },
+    "assets/RenderTargetSystem-D8gaqijd.js": {
+      "sha256": "957d1252731111398a33b90d9681befaf785b9bf925cbef1a143619820916a0b",
+      "bytes": 181249
+    },
+    "assets/canvasUtils-jZ8lI8e4.js": {
+      "sha256": "8355ef9ff9a453bc8cc3d58d21245dd6d610c3ccf17a0e5fe7f71c09b098236e",
+      "bytes": 12905
+    },
+    "assets/WebGPURenderer-BodLyoST.js": {
+      "sha256": "ab7723b052999977d5dc95d84415d5334624e7cc59927b14f5ba80d7eb3d62a0",
+      "bytes": 110166
+    },
+    "assets/init-CKWkr6hj.js": {
+      "sha256": "207842d37a26ec4c2b7b1415b96ccf4887d5542857b146ee98cb92e515d8e184",
+      "bytes": 65312
+    },
+    "assets/WebGLRenderer-Ph7ojZkt.js": {
+      "sha256": "206b829778bf3c1c2df6b6bcb02e6b9adea46fd0483e94325fbf434ff460ce3b",
+      "bytes": 66
+    },
+    "assets/init-B9IU1x_5.js": {
+      "sha256": "30df92b77d2f7c9ea59f588c5d9122f6bc6b304a6d2f557ccb8886f4d0156ff0",
+      "bytes": 33203
+    },
+    "assets/browserAll-CLqOg3_B.js": {
+      "sha256": "d84c14fe841c6cce57321214e05b8d65f3ea22860da9cbf2e58910b6c087458e",
+      "bytes": 104519
+    },
+    "maps/night-lights/black-marble-2016-grid.json": {
+      "sha256": "441914862759ef54194dbe58cb2aca85196aeef066ef3c2cf84a704b8272d8b4",
+      "bytes": 131878
+    },
+    "maps/physical-water-regional.json": {
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d",
+      "bytes": 1491791
+    },
+    "maps/physical-water.json": {
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3",
+      "bytes": 3983447
+    },
+    "maps/world-detail.json": {
+      "sha256": "1c9887bc528d0cb4a663bfe82f0d507a1d18d737d71c73efb2fbe935fc458e98",
+      "bytes": 12443634
+    }
+  },
+  "compiledSources": {
+    "map-geometry.ts": "c7e791b7ca6ff06284dcb484395161495823ba83d073c695103325e0b10717f6",
+    "physical-light-mask.ts": "48f567bb8f0c160b1d05adc4461cccf729b2ffd410ca541f8159b00be6ada238",
+    "map-visual-types.ts": "534aa9295450c217dbe82365495f0f5f06a10a88b7b778ee1a882931fb7b2e92",
+    "map-visual-presets.ts": "a6eaf4fce29dd3aacbdab3dd117fede56e6d391326efc0e93938860880736231",
+    "visual-cycle.ts": "3946f39635cba097e9634e2aa7f9be2dc3d1683f6e4d2a3a9b6ef27ef79f063b",
+    "regional-night-light-source.ts": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07",
+    "regional-light-layer.ts": "81bdc829009c3267c953919bfcf9b8d6919fc8c83f138062119be828c465bae9",
+    "city-street-light-geometry.ts": "ab9caa5caccbbeae3fa2b78444e5fe7fb851cba1a0c98501b1fb2adaf17c4117",
+    "street-night-layer.ts": "2e6ac53831e991843392a1da2d6d522d6cd410502a25cda1f4183f6465663062",
+    "physical-geography.ts": "c5c959f652e11964e7a7f0514565fbba61604c9e24b802b6c55db347c8eb6fdc"
+  }
+}

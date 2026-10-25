@@ -1,0 +1,881 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atlas.local/contracts/bridge.schema.json",
+  "title": "Atlas of Influence native bridge API v1",
+  "description": "window.atlas_command(request) returns a Promise of response. The webview transport wraps one request in an argument array. Requests are limited to 65536 UTF-8 bytes. uint64 values cross the bridge as decimal strings.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/response"
+    }
+  ],
+  "$defs": {
+    "uint64": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20,
+      "description": "Canonical decimal representation of a C++ uint64_t; consumers must retain it as a string or BigInt."
+    },
+    "request": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/baseRequest"
+        },
+        {
+          "$ref": "#/$defs/policyRequest"
+        },
+        {
+          "$ref": "#/$defs/cabinetCandidatesRequest"
+        },
+        {
+          "$ref": "#/$defs/cabinetAppointRequest"
+        },
+        {
+          "$ref": "#/$defs/cabinetDismissRequest"
+        }
+      ]
+    },
+    "baseRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "command"
+      ],
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "command": {
+          "enum": [
+            "get_snapshot",
+            "advance_month",
+            "save",
+            "load"
+          ]
+        }
+      }
+    },
+    "policyAction": {
+      "type": "string",
+      "enum": [
+        "education",
+        "health",
+        "fiscal_stabilization",
+        "development"
+      ]
+    },
+    "policyRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "command",
+        "countryCode",
+        "policy",
+        "expectedMonth"
+      ],
+      "description": "Applies one player-selected policy and advances one complete C++ month. Other countries use AI decisions. expectedMonth is required so the host can reject a stale command before changing the world.",
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "command": {
+          "const": "apply_policy"
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "policy": {
+          "$ref": "#/$defs/policyAction"
+        },
+        "expectedMonth": {
+          "$ref": "#/$defs/uint64"
+        }
+      }
+    },
+    "policyOption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "policy",
+        "cost",
+        "available",
+        "reason",
+        "description"
+      ],
+      "properties": {
+        "policy": {
+          "$ref": "#/$defs/policyAction"
+        },
+        "cost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 4096
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      }
+    },
+    "policyOptions": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/policyOption"
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "policy": {
+                "const": "education"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "policy": {
+                "const": "health"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "policy": {
+                "const": "fiscal_stabilization"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "policy": {
+                "const": "development"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ],
+      "description": "Exactly one option for each known policy, supplied by C++. Omitted by older API v1 hosts. The frontend does not infer availability or simulate its outcome."
+    },
+    "country": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "name",
+        "profile",
+        "population",
+        "balances",
+        "treasury",
+        "workforceShares"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "profile": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "0 GlobalPower, 1 Developed, 2 RegionalPower, 3 SmallerState"
+        },
+        "population": {
+          "$ref": "#/$defs/uint64"
+        },
+        "balances": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "description": "EconomicStability, FiscalSustainability, LivingConditions, PublicHealth, PublicSafety, SocialCohesion, Governability"
+        },
+        "treasury": {
+          "type": "number",
+          "minimum": 0
+        },
+        "workforceShares": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "description": "Basic, technical and higher qualification; the backend additionally verifies the sum is one."
+        },
+        "policyOptions": {
+          "$ref": "#/$defs/policyOptions"
+        },
+        "cabinet": {
+          "$ref": "#/$defs/cabinet"
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "countryCode",
+        "action",
+        "reason",
+        "utility"
+      ],
+      "properties": {
+        "countryCode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "enum": [
+            "education",
+            "health",
+            "fiscal_stabilization",
+            "development",
+            "wait"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "utility": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "source": {
+          "enum": [
+            "ai",
+            "player"
+          ]
+        },
+        "cost": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "synthetic",
+        "seed",
+        "month",
+        "countries",
+        "memoryCount",
+        "decisions"
+      ],
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "synthetic": {
+          "const": true
+        },
+        "seed": {
+          "$ref": "#/$defs/uint64"
+        },
+        "month": {
+          "$ref": "#/$defs/uint64"
+        },
+        "countries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/country"
+          }
+        },
+        "memoryCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decision"
+          }
+        }
+      }
+    },
+    "response": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ok",
+            "snapshot"
+          ],
+          "properties": {
+            "ok": {
+              "const": true
+            },
+            "snapshot": {
+              "$ref": "#/$defs/snapshot"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ok",
+            "error"
+          ],
+          "properties": {
+            "ok": {
+              "const": false
+            },
+            "error": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "ministryId": {
+      "type": "string",
+      "enum": [
+        "economy",
+        "finance",
+        "infrastructure",
+        "industry",
+        "education",
+        "health",
+        "security",
+        "defense",
+        "foreign_affairs"
+      ]
+    },
+    "cabinetBalances": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "number",
+        "minimum": -100,
+        "maximum": 100
+      }
+    },
+    "cabinetEffects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "balances",
+        "treasury"
+      ],
+      "properties": {
+        "balances": {
+          "$ref": "#/$defs/cabinetBalances"
+        },
+        "treasury": {
+          "type": "number"
+        }
+      },
+      "description": "Signed nominal monthly effects in the seven Balance slots. Current minister effects include tenure problems. Cabinet aggregate is scaled to available treasury; policy spending occurs first. Balances clamp to [0,100]."
+    },
+    "cabinetAction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cost",
+        "balanceEffects",
+        "available",
+        "reason"
+      ],
+      "properties": {
+        "cost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "balanceEffects": {
+          "$ref": "#/$defs/cabinetBalances"
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      }
+    },
+    "ministerCandidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "portraitKey",
+        "style",
+        "description",
+        "tradeOff",
+        "monthlyEffects",
+        "fictional",
+        "appointment"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "portraitKey": {
+          "type": "string",
+          "pattern": "^minister-(0[1-9]|1[0-6])$"
+        },
+        "style": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "tradeOff": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "monthlyEffects": {
+          "$ref": "#/$defs/cabinetEffects"
+        },
+        "fictional": {
+          "const": true
+        },
+        "appointment": {
+          "$ref": "#/$defs/cabinetAction"
+        }
+      }
+    },
+    "ministerProblem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "description",
+        "severity",
+        "monthlyEffects"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "severity": {
+          "enum": [
+            "attention",
+            "serious"
+          ]
+        },
+        "monthlyEffects": {
+          "$ref": "#/$defs/cabinetEffects"
+        }
+      }
+    },
+    "minister": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidateId",
+        "name",
+        "portraitKey",
+        "style",
+        "description",
+        "tradeOff",
+        "monthlyEffects",
+        "appointedMonth",
+        "monthsInOffice",
+        "problems"
+      ],
+      "properties": {
+        "candidateId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "portraitKey": {
+          "type": "string",
+          "pattern": "^minister-(0[1-9]|1[0-6])$"
+        },
+        "style": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "tradeOff": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "monthlyEffects": {
+          "$ref": "#/$defs/cabinetEffects"
+        },
+        "appointedMonth": {
+          "$ref": "#/$defs/uint64"
+        },
+        "monthsInOffice": {
+          "$ref": "#/$defs/uint64"
+        },
+        "problems": {
+          "type": "array",
+          "maxItems": 1,
+          "items": {
+            "$ref": "#/$defs/ministerProblem"
+          }
+        }
+      }
+    },
+    "ministry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "minister",
+        "candidates",
+        "dismissal"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ministryId"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "minister": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/minister"
+            }
+          ]
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/ministerCandidate"
+          }
+        },
+        "dismissal": {
+          "$ref": "#/$defs/cabinetAction"
+        }
+      }
+    },
+    "cabinet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "synthetic",
+        "revision",
+        "mandate",
+        "monthlyEffects",
+        "ministries"
+      ],
+      "properties": {
+        "synthetic": {
+          "const": true
+        },
+        "revision": {
+          "$ref": "#/$defs/uint64"
+        },
+        "mandate": {
+          "const": "until_dismissed"
+        },
+        "monthlyEffects": {
+          "$ref": "#/$defs/cabinetEffects"
+        },
+        "ministries": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "$ref": "#/$defs/ministry"
+          },
+          "allOf": [
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "economy"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "finance"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "infrastructure"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "industry"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "education"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "health"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "security"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "defense"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "foreign_affairs"
+                  }
+                }
+              },
+              "minContains": 1,
+              "maxContains": 1
+            }
+          ]
+        }
+      },
+      "description": "Available only on simulated countries. New campaigns and legacy saves begin with vacant ministries. Ministers remain until explicitly replaced or dismissed; commands never advance the month. Fictional profiles and tenure problems are game rules, not factual evaluations."
+    },
+    "cabinetCandidatesRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "countryCode",
+        "ministryId",
+        "command"
+      ],
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "ministryId": {
+          "$ref": "#/$defs/ministryId"
+        },
+        "command": {
+          "const": "cabinet.candidates"
+        }
+      },
+      "description": "Read-only candidate query. Returns the standard full snapshot with candidates under the requested ministry."
+    },
+    "cabinetAppointRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "countryCode",
+        "ministryId",
+        "command",
+        "candidateId",
+        "expectedMonth",
+        "expectedCabinetRevision"
+      ],
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "ministryId": {
+          "$ref": "#/$defs/ministryId"
+        },
+        "command": {
+          "const": "cabinet.appoint"
+        },
+        "candidateId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expectedMonth": {
+          "$ref": "#/$defs/uint64"
+        },
+        "expectedCabinetRevision": {
+          "$ref": "#/$defs/uint64"
+        }
+      },
+      "description": "Appointments and replacements charge the authoritative preview, increment the cabinet revision and do not advance time. Both stale guards are mandatory."
+    },
+    "cabinetDismissRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apiVersion",
+        "countryCode",
+        "ministryId",
+        "command",
+        "expectedMonth",
+        "expectedCabinetRevision"
+      ],
+      "properties": {
+        "apiVersion": {
+          "const": 1
+        },
+        "countryCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "ministryId": {
+          "$ref": "#/$defs/ministryId"
+        },
+        "command": {
+          "const": "cabinet.dismiss"
+        },
+        "expectedMonth": {
+          "$ref": "#/$defs/uint64"
+        },
+        "expectedCabinetRevision": {
+          "$ref": "#/$defs/uint64"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6826 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-22T19:19:43.771Z",
+  "source": {
+    "id": "world-bank-wdi",
+    "name": "The World Bank — World Development Indicators",
+    "url": "https://data.worldbank.org/",
+    "apiSourceId": "2",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://data.worldbank.org/summary-terms-of-use",
+    "attribution": "The World Bank: World Development Indicators; fornecedores originais identificados em indicators.*.upstreamSources."
+  },
+  "selection": {
+    "rule": "Última observação não nula de cada país e indicador retornada por mrnev=1; anos podem diferir. Sem interpolação, previsão própria ou substituição por zero.",
+    "countryFilter": "Excluir region.id=NA (agregados WDI) e CHI (Channel Islands, agrupamento de Jersey e Guernsey).",
+    "codeStandard": "Chaves de três letras do Banco Mundial, compatíveis com ISO 3166-1 salvo XKX, explicitado com iso3=null.",
+    "excludedCodes": [
+      "AFE",
+      "AFR",
+      "AFW",
+      "ARB",
+      "BEA",
+      "BEC",
+      "BHI",
+      "BLA",
+      "BMN",
+      "BSS",
+      "CAA",
+      "CEA",
+      "CEB",
+      "CEU",
+      "CHI",
+      "CLA",
+      "CME",
+      "CSA",
+      "CSS",
+      "DEA",
+      "DEC",
+      "DLA",
+      "DMN",
+      "DNS",
+      "DSA",
+      "DSF",
+      "DSS",
+      "EAP",
+      "EAR",
+      "EAS",
+      "ECA",
+      "ECS",
+      "EMU",
+      "EUU",
+      "FCV",
+      "FXS",
+      "HIC",
+      "HPC",
+      "IBB",
+      "IBD",
+      "IBT",
+      "IDA",
+      "IDB",
+      "IDX",
+      "INX",
+      "LAC",
+      "LCN",
+      "LDC",
+      "LIC",
+      "LMC",
+      "LMY",
+      "LTE",
+      "MDE",
+      "MEA",
+      "MIC",
+      "MNA",
+      "NAC",
+      "NAF",
+      "NRS",
+      "NXS",
+      "OED",
+      "OSS",
+      "PRE",
+      "PSS",
+      "PST",
+      "RRS",
+      "SAS",
+      "SSA",
+      "SSF",
+      "SST",
+      "SXZ",
+      "TEA",
+      "TEC",
+      "TLA",
+      "TMN",
+      "TSA",
+      "TSS",
+      "UMC",
+      "WLD",
+      "XZN"
+    ],
+    "territorialScope": "Cobertura estatística da fonte; valores nacionais não são atribuídos a territórios sem observação própria. Diferenças de limites entre fonte e mapa não são resolvidas por este arquivo."
+  },
+  "indicators": {
+    "population": {
+      "code": "SP.POP.TOTL",
+      "name": "População total",
+      "unit": "people",
+      "description": "População residente total, em pessoas, segundo a série WDI.",
+      "source": "world-bank-wdi",
+      "sourceName": "Population, total",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "upstreamSources": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+      "license": "CC-BY-4.0"
+    },
+    "gdp": {
+      "code": "NY.GDP.MKTP.CD",
+      "name": "PIB nominal",
+      "unit": "current USD",
+      "description": "Produto interno bruto anual a preços correntes, convertido em dólares dos Estados Unidos.",
+      "source": "world-bank-wdi",
+      "sourceName": "GDP (current US$)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "upstreamSources": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "license": "CC-BY-4.0"
+    },
+    "gdpPerCapita": {
+      "code": "NY.GDP.PCAP.CD",
+      "name": "PIB nominal por habitante",
+      "unit": "current USD/person",
+      "description": "PIB anual por habitante a preços correntes. Não representa salário, renda domiciliar ou patrimônio.",
+      "source": "world-bank-wdi",
+      "sourceName": "GDP per capita (current US$)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+      "upstreamSources": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "license": "CC-BY-4.0"
+    },
+    "area": {
+      "code": "AG.SRF.TOTL.K2",
+      "name": "Área de superfície",
+      "unit": "km²",
+      "description": "Área de superfície, incluindo águas interiores, conforme a definição WDI/FAO. Não é área calculada dos polígonos do mapa.",
+      "source": "world-bank-wdi",
+      "sourceName": "Surface area (sq. km)",
+      "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+      "upstreamSources": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)",
+      "license": "CC-BY-4.0"
+    }
+  },
+  "coverage": {
+    "countries": 216,
+    "mappedCatalogUnits": 216,
+    "catalogUnits": 258,
+    "indicators": {
+      "population": {
+        "available": 216,
+        "missing": 0,
+        "oldestYear": 2025,
+        "newestYear": 2025
+      },
+      "gdp": {
+        "available": 213,
+        "missing": 3,
+        "oldestYear": 2011,
+        "newestYear": 2025
+      },
+      "gdpPerCapita": {
+        "available": 213,
+        "missing": 3,
+        "oldestYear": 2011,
+        "newestYear": 2025
+      },
+      "area": {
+        "available": 213,
+        "missing": 3,
+        "oldestYear": 2023,
+        "newestYear": 2024
+      }
+    }
+  },
+  "provenance": {
+    "requests": [
+      {
+        "id": "countries",
+        "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+        "cacheFile": "countries.json",
+        "retrievedAt": "2026-10-22T19:19:37.440Z",
+        "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+        "bytes": 113954
+      },
+      {
+        "id": "values-SP.POP.TOTL",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=400&source=2&mrnev=1&footnote=y",
+        "cacheFile": "values-SP.POP.TOTL.json",
+        "retrievedAt": "2026-10-22T19:19:38.895Z",
+        "sha256": "15b9c6eafc34b21960bbdf65f1ca2ad32fd50b0a78fcea776f74f3d4d117d0a3",
+        "bytes": 56429,
+        "sourceLastUpdated": "2026-10-08"
+      },
+      {
+        "id": "metadata-SP.POP.TOTL",
+        "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json&source=2",
+        "cacheFile": "metadata-SP.POP.TOTL.json",
+        "retrievedAt": "2026-10-22T19:19:38.942Z",
+        "sha256": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+        "bytes": 1099
+      },
+      {
+        "id": "values-NY.GDP.MKTP.CD",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&per_page=400&source=2&mrnev=1&footnote=y",
+        "cacheFile": "values-NY.GDP.MKTP.CD.json",
+        "retrievedAt": "2026-10-22T19:19:40.315Z",
+        "sha256": "fbb91fa5dc0f89b43cb29bef33822caf1bc8e8d71734a38cb90d90010e4ce515",
+        "bytes": 56701,
+        "sourceLastUpdated": "2026-10-08"
+      },
+      {
+        "id": "metadata-NY.GDP.MKTP.CD",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD?format=json&source=2",
+        "cacheFile": "metadata-NY.GDP.MKTP.CD.json",
+        "retrievedAt": "2026-10-22T19:19:40.400Z",
+        "sha256": "51cec1e144a5bad8d92238630c0a305e20116e86d34ad95c7c315ed166255b28",
+        "bytes": 938
+      },
+      {
+        "id": "values-NY.GDP.PCAP.CD",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=400&source=2&mrnev=1&footnote=y",
+        "cacheFile": "values-NY.GDP.PCAP.CD.json",
+        "retrievedAt": "2026-10-22T19:19:41.621Z",
+        "sha256": "21af4104c31b05d790b2bb82ff2f458999bfeb6528988da872705762d933529e",
+        "bytes": 59689,
+        "sourceLastUpdated": "2026-10-08"
+      },
+      {
+        "id": "metadata-NY.GDP.PCAP.CD",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.CD?format=json&source=2",
+        "cacheFile": "metadata-NY.GDP.PCAP.CD.json",
+        "retrievedAt": "2026-10-22T19:19:41.764Z",
+        "sha256": "96520c3a22b1f9da1c7456349a6e70b1643db88d427671faced17cb8b9eaf907",
+        "bytes": 1044
+      },
+      {
+        "id": "values-AG.SRF.TOTL.K2",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/AG.SRF.TOTL.K2?format=json&per_page=400&source=2&mrnev=1&footnote=y",
+        "cacheFile": "values-AG.SRF.TOTL.K2.json",
+        "retrievedAt": "2026-10-22T19:19:43.632Z",
+        "sha256": "c707475062c925909a30022b19191ab3d0e13a06236e68308ec55cf0bd29c9ed",
+        "bytes": 55797,
+        "sourceLastUpdated": "2026-10-08"
+      },
+      {
+        "id": "metadata-AG.SRF.TOTL.K2",
+        "url": "https://api.worldbank.org/v2/indicator/AG.SRF.TOTL.K2?format=json&source=2",
+        "cacheFile": "metadata-AG.SRF.TOTL.K2.json",
+        "retrievedAt": "2026-10-22T19:19:43.771Z",
+        "sha256": "0b359a437f7bc6501fb7dfaae43262ddb181ff7c5ab4ba760c0a6a5356684b10",
+        "bytes": 596
+      }
+    ],
+    "catalog": {
+      "file": "assets/data/country-catalog/catalog.json",
+      "sha256": "18d754a2d73d628078343e89d075bcd4beb3b09b6c19f06d05f3baddb5e46cd0",
+      "bytes": 258711
+    },
+    "qualityExclusions": [
+      {
+        "countryCode": "CAN",
+        "indicator": "area",
+        "observation": {
+          "value": 15634410,
+          "year": 2024,
+          "source": "world-bank-wdi",
+          "unit": "km²"
+        },
+        "reason": "A série WDI retorna 15.634.410 km² em 2024, enquanto a fonte oficial canadense informa 9.984.670 km² para território terrestre e águas interiores. A diferença de escopo não foi esclarecida. A observação foi retida para revisão e não é exibida como área territorial.",
+        "comparison": {
+          "value": 9984670,
+          "year": 2025,
+          "unit": "km²",
+          "scope": "National terrestrial",
+          "source": "Environment and Climate Change Canada — Canadian Protected and Conserved Areas Database",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/national-wildlife-areas/protected-conserved-areas-database.html"
+        }
+      },
+      {
+        "countryCode": "BMU",
+        "indicator": "area",
+        "observation": {
+          "value": 4290,
+          "year": 2024,
+          "source": "world-bank-wdi",
+          "unit": "km²"
+        },
+        "reason": "A série WDI retorna 4.290 km² em 2024; publicações do Governo de Bermuda indicam aproximadamente 54 km² de terra. A diferença de escopo não foi esclarecida. A observação foi retida para revisão e não é exibida como área territorial.",
+        "comparison": {
+          "value": 54.4,
+          "year": 2008,
+          "unit": "km²",
+          "scope": "Land area",
+          "source": "Government of Bermuda — Environmental Statistics Compendium 2020, Department of Planning",
+          "url": "https://www.gov.bm/sites/default/files/2020_Environmental_Statistics_Compendium_Report_0.pdf"
+        },
+        "additionalSourceUrl": "https://www.gov.bm/articles/introduction-marine-resources-enforcement-strategy"
+      }
+    ]
+  },
+  "mapCodeToCountryCode": {
+    "ABW": "ABW",
+    "AFG": "AFG",
+    "AGO": "AGO",
+    "AIA": null,
+    "ALB": "ALB",
+    "ALD": null,
+    "AND": "AND",
+    "ARE": "ARE",
+    "ARG": "ARG",
+    "ARM": "ARM",
+    "ASM": "ASM",
+    "ATA": null,
+    "ATC": null,
+    "ATF": null,
+    "ATG": "ATG",
+    "AUS": "AUS",
+    "AUT": "AUT",
+    "AZE": "AZE",
+    "BDI": "BDI",
+    "BEL": "BEL",
+    "BEN": "BEN",
+    "BFA": "BFA",
+    "BGD": "BGD",
+    "BGR": "BGR",
+    "BHR": "BHR",
+    "BHS": "BHS",
+    "BIH": "BIH",
+    "BJN": null,
+    "BLM": null,
+    "BLR": "BLR",
+    "BLZ": "BLZ",
+    "BMU": "BMU",
+    "BOL": "BOL",
+    "BRA": "BRA",
+    "BRB": "BRB",
+    "BRI": null,
+    "BRN": "BRN",
+    "BRT": null,
+    "BTN": "BTN",
+    "BWA": "BWA",
+    "CAF": "CAF",
+    "CAN": "CAN",
+    "CHE": "CHE",
+    "CHL": "CHL",
+    "CHN": "CHN",
+    "CIV": "CIV",
+    "CLP": null,
+    "CMR": "CMR",
+    "CNM": null,
+    "COD": "COD",
+    "COG": "COG",
+    "COK": null,
+    "COL": "COL",
+    "COM": "COM",
+    "CPV": "CPV",
+    "CRI": "CRI",
+    "CSI": null,
+    "CUB": "CUB",
+    "CUW": "CUW",
+    "CYM": "CYM",
+    "CYN": null,
+    "CYP": "CYP",
+    "CZE": "CZE",
+    "DEU": "DEU",
+    "DJI": "DJI",
+    "DMA": "DMA",
+    "DNK": "DNK",
+    "DOM": "DOM",
+    "DZA": "DZA",
+    "ECU": "ECU",
+    "EGY": "EGY",
+    "ERI": "ERI",
+    "ESB": null,
+    "ESP": "ESP",
+    "EST": "EST",
+    "ETH": "ETH",
+    "FIN": "FIN",
+    "FJI": "FJI",
+    "FLK": null,
+    "FRA": "FRA",
+    "FRO": "FRO",
+    "FSM": "FSM",
+    "GAB": "GAB",
+    "GBR": "GBR",
+    "GEO": "GEO",
+    "GGY": null,
+    "GHA": "GHA",
+    "GIB": "GIB",
+    "GIN": "GIN",
+    "GMB": "GMB",
+    "GNB": "GNB",
+    "GNQ": "GNQ",
+    "GRC": "GRC",
+    "GRD": "GRD",
+    "GRL": "GRL",
+    "GTM": "GTM",
+    "GUM": "GUM",
+    "GUY": "GUY",
+    "HKG": "HKG",
+    "HMD": null,
+    "HND": "HND",
+    "HRV": "HRV",
+    "HTI": "HTI",
+    "HUN": "HUN",
+    "IDN": "IDN",
+    "IMN": "IMN",
+    "IND": "IND",
+    "IOA": null,
+    "IOT": null,
+    "IRL": "IRL",
+    "IRN": "IRN",
+    "IRQ": "IRQ",
+    "ISL": "ISL",
+    "ISR": "ISR",
+    "ITA": "ITA",
+    "JAM": "JAM",
+    "JEY": null,
+    "JOR": "JOR",
+    "JPN": "JPN",
+    "KAB": null,
+    "KAS": null,
+    "KAZ": "KAZ",
+    "KEN": "KEN",
+    "KGZ": "KGZ",
+    "KHM": "KHM",
+    "KIR": "KIR",
+    "KNA": "KNA",
+    "KOR": "KOR",
+    "KOS": "XKX",
+    "KWT": "KWT",
+    "LAO": "LAO",
+    "LBN": "LBN",
+    "LBR": "LBR",
+    "LBY": "LBY",
+    "LCA": "LCA",
+    "LIE": "LIE",
+    "LKA": "LKA",
+    "LSO": "LSO",
+    "LTU": "LTU",
+    "LUX": "LUX",
+    "LVA": "LVA",
+    "MAC": "MAC",
+    "MAF": "MAF",
+    "MAR": "MAR",
+    "MCO": "MCO",
+    "MDA": "MDA",
+    "MDG": "MDG",
+    "MDV": "MDV",
+    "MEX": "MEX",
+    "MHL": "MHL",
+    "MKD": "MKD",
+    "MLI": "MLI",
+    "MLT": "MLT",
+    "MMR": "MMR",
+    "MNE": "MNE",
+    "MNG": "MNG",
+    "MNP": "MNP",
+    "MOZ": "MOZ",
+    "MRT": "MRT",
+    "MSR": null,
+    "MUS": "MUS",
+    "MWI": "MWI",
+    "MYS": "MYS",
+    "NAM": "NAM",
+    "NCL": "NCL",
+    "NER": "NER",
+    "NFK": null,
+    "NGA": "NGA",
+    "NIC": "NIC",
+    "NIU": null,
+    "NLD": "NLD",
+    "NOR": "NOR",
+    "NPL": "NPL",
+    "NRU": "NRU",
+    "NZL": "NZL",
+    "OMN": "OMN",
+    "PAK": "PAK",
+    "PAN": "PAN",
+    "PCN": null,
+    "PER": "PER",
+    "PGA": null,
+    "PHL": "PHL",
+    "PLW": "PLW",
+    "PNG": "PNG",
+    "POL": "POL",
+    "PRI": "PRI",
+    "PRK": "PRK",
+    "PRT": "PRT",
+    "PRY": "PRY",
+    "PSX": "PSE",
+    "PYF": "PYF",
+    "QAT": "QAT",
+    "ROU": "ROU",
+    "RUS": "RUS",
+    "RWA": "RWA",
+    "SAH": null,
+    "SAU": "SAU",
+    "SCR": null,
+    "SDN": "SDN",
+    "SDS": "SSD",
+    "SEN": "SEN",
+    "SER": null,
+    "SGP": "SGP",
+    "SGS": null,
+    "SHN": null,
+    "SLB": "SLB",
+    "SLE": "SLE",
+    "SLV": "SLV",
+    "SMR": "SMR",
+    "SOL": null,
+    "SOM": "SOM",
+    "SPI": null,
+    "SPM": null,
+    "SRB": "SRB",
+    "STP": "STP",
+    "SUR": "SUR",
+    "SVK": "SVK",
+    "SVN": "SVN",
+    "SWE": "SWE",
+    "SWZ": "SWZ",
+    "SXM": "SXM",
+    "SYC": "SYC",
+    "SYR": "SYR",
+    "TCA": "TCA",
+    "TCD": "TCD",
+    "TGO": "TGO",
+    "THA": "THA",
+    "TJK": "TJK",
+    "TKM": "TKM",
+    "TLS": "TLS",
+    "TON": "TON",
+    "TTO": "TTO",
+    "TUN": "TUN",
+    "TUR": "TUR",
+    "TUV": "TUV",
+    "TWN": null,
+    "TZA": "TZA",
+    "UGA": "UGA",
+    "UKR": "UKR",
+    "UMI": null,
+    "URY": "URY",
+    "USA": "USA",
+    "USG": null,
+    "UZB": "UZB",
+    "VAT": null,
+    "VCT": "VCT",
+    "VEN": "VEN",
+    "VGB": "VGB",
+    "VIR": "VIR",
+    "VNM": "VNM",
+    "VUT": "VUT",
+    "WLF": null,
+    "WSB": null,
+    "WSM": "WSM",
+    "YEM": "YEM",
+    "ZAF": "ZAF",
+    "ZMB": "ZMB",
+    "ZWE": "ZWE"
+  },
+  "countries": {
+    "ABW": {
+      "iso3": "ABW",
+      "worldBankCode": "ABW",
+      "name": "Aruba",
+      "population": {
+        "value": 108785,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4167588070.29217,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 38590.5650288641,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 180,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AFG": {
+      "iso3": "AFG",
+      "worldBankCode": "AFG",
+      "name": "Afghanistan",
+      "population": {
+        "value": 43844111,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 17778508875.7396,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 416.871146273728,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 652870,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AGO": {
+      "iso3": "AGO",
+      "worldBankCode": "AGO",
+      "name": "Angola",
+      "population": {
+        "value": 39040039,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 122174889423.635,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3129.47662331063,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1246700,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ALB": {
+      "iso3": "ALB",
+      "worldBankCode": "ALB",
+      "name": "Albania",
+      "population": {
+        "value": 2349580,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 30540188271.3421,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 12998.147869552,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 28750,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AND": {
+      "iso3": "AND",
+      "worldBankCode": "AND",
+      "name": "Andorra",
+      "population": {
+        "value": 82904,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4500982731.80784,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 54291.5026031052,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 468,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ARE": {
+      "iso3": "ARE",
+      "worldBankCode": "ARE",
+      "name": "United Arab Emirates",
+      "population": {
+        "value": 11513149,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 552324919095.872,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 50273.5126243239,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 98647.9,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ARG": {
+      "iso3": "ARG",
+      "worldBankCode": "ARG",
+      "name": "Argentina",
+      "population": {
+        "value": 45851378,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 683097891618.597,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14898.0885943842,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2780400,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ARM": {
+      "iso3": "ARM",
+      "worldBankCode": "ARM",
+      "name": "Armenia",
+      "population": {
+        "value": 3086700,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 29243452882.3545,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 9474.01849300368,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 29740,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ASM": {
+      "iso3": "ASM",
+      "worldBankCode": "ASM",
+      "name": "American Samoa",
+      "population": {
+        "value": 46029,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 871000000,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 18017.4589383973,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 199,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ATG": {
+      "iso3": "ATG",
+      "worldBankCode": "ATG",
+      "name": "Antigua and Barbuda",
+      "population": {
+        "value": 94209,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2338196296.2963,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 24819.2454680158,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 440.298,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AUS": {
+      "iso3": "AUS",
+      "worldBankCode": "AUS",
+      "name": "Australia",
+      "population": {
+        "value": 27614411,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1798518933689.21,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 65129.7227990563,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 7741220,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AUT": {
+      "iso3": "AUT",
+      "worldBankCode": "AUT",
+      "name": "Austria",
+      "population": {
+        "value": 9208163,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 579470021095.418,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 62930.0351324599,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 83879,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "AZE": {
+      "iso3": "AZE",
+      "worldBankCode": "AZE",
+      "name": "Azerbaijan",
+      "population": {
+        "value": 10246996,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 75937647058.8235,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7410.72281660142,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 86600,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BDI": {
+      "iso3": "BDI",
+      "worldBankCode": "BDI",
+      "name": "Burundi",
+      "population": {
+        "value": 14390003,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3364713864.08488,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 233.823013385395,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 27834,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BEL": {
+      "iso3": "BEL",
+      "worldBankCode": "BEL",
+      "name": "Belgium",
+      "population": {
+        "value": 11941781,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 725466462859.646,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 60750.2735864647,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 30689.17,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BEN": {
+      "iso3": "BEN",
+      "worldBankCode": "BEN",
+      "name": "Benin",
+      "population": {
+        "value": 14814460,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 24566420903.5337,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1658.27312662991,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 114760,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BFA": {
+      "iso3": "BFA",
+      "worldBankCode": "BFA",
+      "name": "Burkina Faso",
+      "population": {
+        "value": 24074580,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 27627297461.3181,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1147.57131635601,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 274200,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BGD": {
+      "iso3": "BGD",
+      "worldBankCode": "BGD",
+      "name": "Bangladesh",
+      "population": {
+        "value": 175686899,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 456319229255.578,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2597.34352335275,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 147570,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BGR": {
+      "iso3": "BGR",
+      "worldBankCode": "BGR",
+      "name": "Bulgaria",
+      "population": {
+        "value": 6433302,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 130777235529.606,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 20328.1667065538,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 111000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BHR": {
+      "iso3": "BHR",
+      "worldBankCode": "BHR",
+      "name": "Bahrain",
+      "population": {
+        "value": 1600366,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 48965725531.9149,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 30596.5794898885,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 800,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BHS": {
+      "iso3": "BHS",
+      "worldBankCode": "BHS",
+      "name": "Bahamas, The",
+      "population": {
+        "value": 403033,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 15832800000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 39455.4466548546,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 13878,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BIH": {
+      "iso3": "BIH",
+      "worldBankCode": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "population": {
+        "value": 3140095,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 32599982936.3931,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 10381.8460703874,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 51210,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BLR": {
+      "iso3": "BLR",
+      "worldBankCode": "BLR",
+      "name": "Belarus",
+      "population": {
+        "value": 9085991,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as the one between 2024 average population and 2025 January 1st population of National Statistical Committee website."
+      },
+      "gdp": {
+        "value": 93397215864.198,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 10279.2547190723,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 207629,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BLZ": {
+      "iso3": "BLZ",
+      "worldBankCode": "BLZ",
+      "name": "Belize",
+      "population": {
+        "value": 422924,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3326500000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7865.47937690933,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 22966,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BMU": {
+      "iso3": "BMU",
+      "worldBankCode": "BMU",
+      "name": "Bermuda",
+      "population": {
+        "value": 64555,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 9194499000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 142250.433195123,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": null,
+      "metricNotes": {
+        "area": "Área indisponível nesta referência por divergência de escopo entre fontes oficiais; ver provenance.qualityExclusions."
+      }
+    },
+    "BOL": {
+      "iso3": "BOL",
+      "worldBankCode": "BOL",
+      "name": "Bolivia",
+      "population": {
+        "value": 12581843,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 64768947525.3256,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5147.81081955367,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1098580,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BRA": {
+      "iso3": "BRA",
+      "worldBankCode": "BRA",
+      "name": "Brazil",
+      "population": {
+        "value": 212812405,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2279920092492.13,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 10713.2856869511,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 8510420,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BRB": {
+      "iso3": "BRB",
+      "worldBankCode": "BRB",
+      "name": "Barbados",
+      "population": {
+        "value": 282623,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 8016550000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 28364.8181499736,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 431,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BRN": {
+      "iso3": "BRN",
+      "worldBankCode": "BRN",
+      "name": "Brunei Darussalam",
+      "population": {
+        "value": 466330,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 15031980994.1121,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 32234.6428368582,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 5770,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BTN": {
+      "iso3": "BTN",
+      "worldBankCode": "BTN",
+      "name": "Bhutan",
+      "population": {
+        "value": 796682,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3579320145.13077,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4492.78400306618,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 38390,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "BWA": {
+      "iso3": "BWA",
+      "worldBankCode": "BWA",
+      "name": "Botswana",
+      "population": {
+        "value": 2562122,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 19928479839.4476,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7778.1151090571,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 581730,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CAF": {
+      "iso3": "CAF",
+      "worldBankCode": "CAF",
+      "name": "Central African Republic",
+      "population": {
+        "value": 5513282,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3066109226.40165,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 556.131398031455,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 622980,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CAN": {
+      "iso3": "CAN",
+      "worldBankCode": "CAN",
+      "name": "Canada",
+      "population": {
+        "value": 41651653,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 2319899772425.92,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 55697.6639660837,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": null,
+      "metricNotes": {
+        "area": "Área indisponível nesta referência por divergência de escopo entre fontes oficiais; ver provenance.qualityExclusions."
+      }
+    },
+    "CHE": {
+      "iso3": "CHE",
+      "worldBankCode": "CHE",
+      "name": "Switzerland",
+      "population": {
+        "value": 9092436,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 1043529899250.92,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 114769.012314293,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 41290.7,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CHL": {
+      "iso3": "CHL",
+      "worldBankCode": "CHL",
+      "name": "Chile",
+      "population": {
+        "value": 19859921,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 357371159574.862,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 17994.5911957485,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 756556.4,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CHN": {
+      "iso3": "CHN",
+      "worldBankCode": "CHN",
+      "name": "China",
+      "population": {
+        "value": 1406585000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 19498039388042.6,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 13861.970224368,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 9562910,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CIV": {
+      "iso3": "CIV",
+      "worldBankCode": "CIV",
+      "name": "Cote d'Ivoire",
+      "population": {
+        "value": 32711547,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 99773555666.1988,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3050.10202257321,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 322460,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CMR": {
+      "iso3": "CMR",
+      "worldBankCode": "CMR",
+      "name": "Cameroon",
+      "population": {
+        "value": 29879337,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 58933453923.761,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1972.3815800786,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 475442,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "COD": {
+      "iso3": "COD",
+      "worldBankCode": "COD",
+      "name": "Congo, Dem. Rep.",
+      "population": {
+        "value": 112832473,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 91030531316.9936,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 806.776000708534,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2345410,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "COG": {
+      "iso3": "COG",
+      "worldBankCode": "COG",
+      "name": "Congo, Rep.",
+      "population": {
+        "value": 6484437,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 16306633778.765,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2514.73393584747,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 342000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "COL": {
+      "iso3": "COL",
+      "worldBankCode": "COL",
+      "name": "Colombia",
+      "population": {
+        "value": 53425635,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 457410034202.523,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8561.62091854449,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1140619.1,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "COM": {
+      "iso3": "COM",
+      "worldBankCode": "COM",
+      "name": "Comoros",
+      "population": {
+        "value": 882847,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1814920856.27026,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2055.75921566281,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1869.7,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CPV": {
+      "iso3": "CPV",
+      "worldBankCode": "CPV",
+      "name": "Cabo Verde",
+      "population": {
+        "value": 527326,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3056630435.32463,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5796.47207860911,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 4030,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CRI": {
+      "iso3": "CRI",
+      "worldBankCode": "CRI",
+      "name": "Costa Rica",
+      "population": {
+        "value": 5152950,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 102904921157.478,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 19970.0989059622,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 51100,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CUB": {
+      "iso3": "CUB",
+      "worldBankCode": "CUB",
+      "name": "Cuba",
+      "population": {
+        "value": 10937203,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 107352000000,
+        "year": 2020,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 9605.27914559614,
+        "year": 2020,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 109884.01,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CUW": {
+      "iso3": "CUW",
+      "worldBankCode": "CUW",
+      "name": "Curacao",
+      "population": {
+        "value": 156263,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 3561178212.2905,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 22832.895498987,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 444,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CYM": {
+      "iso3": "CYM",
+      "worldBankCode": "CYM",
+      "name": "Cayman Islands",
+      "population": {
+        "value": 75844,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 7765336505.34319,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 104292.900672109,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 264,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CYP": {
+      "iso3": "CYP",
+      "worldBankCode": "CYP",
+      "name": "Cyprus",
+      "population": {
+        "value": 1370754,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 41225787247.3309,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 41783.08984375,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 9250,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "CZE": {
+      "iso3": "CZE",
+      "worldBankCode": "CZE",
+      "name": "Czechia",
+      "population": {
+        "value": 10886878,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 391026962800.475,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 35917.2724081665,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 78871.42,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DEU": {
+      "iso3": "DEU",
+      "worldBankCode": "DEU",
+      "name": "Germany",
+      "population": {
+        "value": 83491249,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 5050922925047.05,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 60496.4350820414,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 357680,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DJI": {
+      "iso3": "DJI",
+      "worldBankCode": "DJI",
+      "name": "Djibouti",
+      "population": {
+        "value": 1184076,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4624533092.31886,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3905.604954681,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 23200,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DMA": {
+      "iso3": "DMA",
+      "worldBankCode": "DMA",
+      "name": "Dominica",
+      "population": {
+        "value": 65871,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 723859259.259259,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 10989.0431185083,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 751,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DNK": {
+      "iso3": "DNK",
+      "worldBankCode": "DNK",
+      "name": "Denmark",
+      "population": {
+        "value": 6009169,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 462526660468.393,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 76970.1535217919,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 42920,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DOM": {
+      "iso3": "DOM",
+      "worldBankCode": "DOM",
+      "name": "Dominican Republic",
+      "population": {
+        "value": 11520487,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 127407463759.043,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 11059.2081531834,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 146839.46,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "DZA": {
+      "iso3": "DZA",
+      "worldBankCode": "DZA",
+      "name": "Algeria",
+      "population": {
+        "value": 47435312,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 287031225987.736,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6051.00322704182,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2381740,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ECU": {
+      "iso3": "ECU",
+      "worldBankCode": "ECU",
+      "name": "Ecuador",
+      "population": {
+        "value": 18289896,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 130320560400,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7125.27618527738,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 256370,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "EGY": {
+      "iso3": "EGY",
+      "worldBankCode": "EGY",
+      "name": "Egypt, Arab Rep.",
+      "population": {
+        "value": 118365995,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 365254630179.737,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3085.80712036204,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1001450,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ERI": {
+      "iso3": "ERI",
+      "worldBankCode": "ERI",
+      "name": "Eritrea",
+      "population": {
+        "value": 3607003,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2065001626.01626,
+        "year": 2011,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 688.68165957684,
+        "year": 2011,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 121630,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ESP": {
+      "iso3": "ESP",
+      "worldBankCode": "ESP",
+      "name": "Spain",
+      "population": {
+        "value": 49355143,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 1906453309985.88,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 38627.2472148623,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 505981.25,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "EST": {
+      "iso3": "EST",
+      "worldBankCode": "EST",
+      "name": "Estonia",
+      "population": {
+        "value": 1366475,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 47030833798.5866,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 34417.6320815138,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 45340,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ETH": {
+      "iso3": "ETH",
+      "worldBankCode": "ETH",
+      "name": "Ethiopia",
+      "population": {
+        "value": 135472051,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 126358758448.356,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 932.729352775179,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1129818.8,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "FIN": {
+      "iso3": "FIN",
+      "worldBankCode": "FIN",
+      "name": "Finland",
+      "population": {
+        "value": 5646436,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 317039368819.607,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 56148.580949046,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 338485,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "FJI": {
+      "iso3": "FJI",
+      "worldBankCode": "FJI",
+      "name": "Fiji",
+      "population": {
+        "value": 933154,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 6198013062.06553,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6642.00449450523,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 18333,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "FRA": {
+      "iso3": "FRA",
+      "worldBankCode": "FRA",
+      "name": "France",
+      "population": {
+        "value": 68720337,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 3366315927447.33,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 48985.7307807924,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 606410,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "FRO": {
+      "iso3": "FRO",
+      "worldBankCode": "FRO",
+      "name": "Faroe Islands",
+      "population": {
+        "value": 54900,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4052937169.76536,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 74175.2776311377,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 12960,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "FSM": {
+      "iso3": "FSM",
+      "worldBankCode": "FSM",
+      "name": "Micronesia, Fed. Sts.",
+      "population": {
+        "value": 113683,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 501797600,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4414.00737137479,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 701,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GAB": {
+      "iso3": "GAB",
+      "worldBankCode": "GAB",
+      "name": "Gabon",
+      "population": {
+        "value": 2593130,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 21427119323.2764,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8263.03321595,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 267670,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GBR": {
+      "iso3": "GBR",
+      "worldBankCode": "GBR",
+      "name": "United Kingdom",
+      "population": {
+        "value": 69487000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4002587541846.01,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 57601.9621201954,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 243610,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GEO": {
+      "iso3": "GEO",
+      "worldBankCode": "GEO",
+      "name": "Georgia",
+      "population": {
+        "value": 3935766,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Average of January 1st populations that are based on the results of the 2024 census."
+      },
+      "gdp": {
+        "value": 38143612855.1367,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 9691.53472415196,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 69700,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GHA": {
+      "iso3": "GHA",
+      "worldBankCode": "GHA",
+      "name": "Ghana",
+      "population": {
+        "value": 35064272,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 114209905278.717,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3257.1588903576,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 238539,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GIB": {
+      "iso3": "GIB",
+      "worldBankCode": "GIB",
+      "name": "Gibraltar",
+      "population": {
+        "value": 40126,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": null,
+      "gdpPerCapita": null,
+      "area": {
+        "value": 10,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GIN": {
+      "iso3": "GIN",
+      "worldBankCode": "GIN",
+      "name": "Guinea",
+      "population": {
+        "value": 15099727,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 28346024753.2924,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1877.2541220972,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 245857,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GMB": {
+      "iso3": "GMB",
+      "worldBankCode": "GMB",
+      "name": "Gambia, The",
+      "population": {
+        "value": 2822093,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2593673987.53306,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 919.060423427951,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 11295,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GNB": {
+      "iso3": "GNB",
+      "worldBankCode": "GNB",
+      "name": "Guinea-Bissau",
+      "population": {
+        "value": 2249515,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2527930272.92988,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1123.76679992349,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 36125,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GNQ": {
+      "iso3": "GNQ",
+      "worldBankCode": "GNQ",
+      "name": "Equatorial Guinea",
+      "population": {
+        "value": 1938431,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 12823210425.9217,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6615.25245207167,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 28051.5,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GRC": {
+      "iso3": "GRC",
+      "worldBankCode": "GRC",
+      "name": "Greece",
+      "population": {
+        "value": 10413962,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 280635521324.441,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 26948.0070432791,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 131960,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GRD": {
+      "iso3": "GRD",
+      "worldBankCode": "GRD",
+      "name": "Grenada",
+      "population": {
+        "value": 117303,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1420173228.56948,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 12106.8790105068,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 344,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GRL": {
+      "iso3": "GRL",
+      "worldBankCode": "GRL",
+      "name": "Greenland",
+      "population": {
+        "value": 56831,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3326543974.39193,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 58498.9707973609,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 410449,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GTM": {
+      "iso3": "GTM",
+      "worldBankCode": "GTM",
+      "name": "Guatemala",
+      "population": {
+        "value": 18687881,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 123306008821.471,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6598.18032988711,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 108889,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GUM": {
+      "iso3": "GUM",
+      "worldBankCode": "GUM",
+      "name": "Guam",
+      "population": {
+        "value": 168999,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 6910000000,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 41833.1517132825,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 541,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "GUY": {
+      "iso3": "GUY",
+      "worldBankCode": "GUY",
+      "name": "Guyana",
+      "population": {
+        "value": 835986,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 27097477218.2254,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 32413.7930757518,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 214970,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "HKG": {
+      "iso3": "HKG",
+      "worldBankCode": "HKG",
+      "name": "Hong Kong SAR, China",
+      "population": {
+        "value": 7498900,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 427310315921.993,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 56983.0663059906,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1110,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "HND": {
+      "iso3": "HND",
+      "worldBankCode": "HND",
+      "name": "Honduras",
+      "population": {
+        "value": 11005850,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 39601409103.3005,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3598.21450440452,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 112492,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "HRV": {
+      "iso3": "HRV",
+      "worldBankCode": "HRV",
+      "name": "Croatia",
+      "population": {
+        "value": 3876200,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 105060182186.274,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 27103.9116109268,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 88070,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "HTI": {
+      "iso3": "HTI",
+      "worldBankCode": "HTI",
+      "name": "Haiti",
+      "population": {
+        "value": 11906095,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 32077278409.2339,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2694.18969101404,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 27750,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "HUN": {
+      "iso3": "HUN",
+      "worldBankCode": "HUN",
+      "name": "Hungary",
+      "population": {
+        "value": 9514251,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 246490213513.054,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 25907.4743259406,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 93030,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IDN": {
+      "iso3": "IDN",
+      "worldBankCode": "IDN",
+      "name": "Indonesia",
+      "population": {
+        "value": 285721236,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1445642584163.81,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5059.62596411213,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1916906.8,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IMN": {
+      "iso3": "IMN",
+      "worldBankCode": "IMN",
+      "name": "Isle of Man",
+      "population": {
+        "value": 84118,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 7576129932.79381,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 90015.2074234398,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 572.387,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IND": {
+      "iso3": "IND",
+      "worldBankCode": "IND",
+      "name": "India",
+      "population": {
+        "value": 1463865525,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 3956067115771.63,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2702.47987141553,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 3287263,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IRL": {
+      "iso3": "IRL",
+      "worldBankCode": "IRL",
+      "name": "Ireland",
+      "population": {
+        "value": 5484367,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 721701359046.313,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 131592.462547877,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 70280,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IRN": {
+      "iso3": "IRN",
+      "worldBankCode": "IRN",
+      "name": "Iran, Islamic Rep.",
+      "population": {
+        "value": 92417681,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 362682115433.364,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3924.38017821898,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1745150,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "IRQ": {
+      "iso3": "IRQ",
+      "worldBankCode": "IRQ",
+      "name": "Iraq",
+      "population": {
+        "value": 47020774,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 254367293538.462,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5409.67899716967,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 435050,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ISL": {
+      "iso3": "ISL",
+      "worldBankCode": "ISL",
+      "name": "Iceland",
+      "population": {
+        "value": 392404,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 38582528789.0033,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 98323.4849517418,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 103000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ISR": {
+      "iso3": "ISR",
+      "worldBankCode": "ISR",
+      "name": "Israel",
+      "population": {
+        "value": 10122800,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 610777842873.595,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 60336.8477964194,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 22070,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ITA": {
+      "iso3": "ITA",
+      "worldBankCode": "ITA",
+      "name": "Italy",
+      "population": {
+        "value": 58915656,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 2551556954100.35,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 43308.6403060733,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 302070,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "JAM": {
+      "iso3": "JAM",
+      "worldBankCode": "JAM",
+      "name": "Jamaica",
+      "population": {
+        "value": 2837077,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 22704903217.5631,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8002.92104076242,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 10991,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "JOR": {
+      "iso3": "JOR",
+      "worldBankCode": "JOR",
+      "name": "Jordan",
+      "population": {
+        "value": 11520684,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 61610052535.2113,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5347.77731384797,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 89318,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "JPN": {
+      "iso3": "JPN",
+      "worldBankCode": "JPN",
+      "name": "Japan",
+      "population": {
+        "value": 123366734,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4435162999976.94,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 35951.0449549304,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 377974.71,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KAZ": {
+      "iso3": "KAZ",
+      "worldBankCode": "KAZ",
+      "name": "Kazakhstan",
+      "population": {
+        "value": 20843754,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 306239209650.024,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14692.1331757237,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2724902,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KEN": {
+      "iso3": "KEN",
+      "worldBankCode": "KEN",
+      "name": "Kenya",
+      "population": {
+        "value": 57532493,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 135941278878.815,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2362.86091198611,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 591970,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KGZ": {
+      "iso3": "KGZ",
+      "worldBankCode": "KGZ",
+      "name": "Kyrgyz Republic",
+      "population": {
+        "value": 7343064,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 22623752095.4613,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3080.96893823359,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 199950,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KHM": {
+      "iso3": "KHM",
+      "worldBankCode": "KHM",
+      "name": "Cambodia",
+      "population": {
+        "value": 17847982,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 51267065842.9641,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2872.42926639909,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 181035,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KIR": {
+      "iso3": "KIR",
+      "worldBankCode": "KIR",
+      "name": "Kiribati",
+      "population": {
+        "value": 136488,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 349227254.158833,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2558.66636011102,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 811,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KNA": {
+      "iso3": "KNA",
+      "worldBankCode": "KNA",
+      "name": "St. Kitts and Nevis",
+      "population": {
+        "value": 46922,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1183514814.81481,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 25223.0257622185,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 261,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KOR": {
+      "iso3": "KOR",
+      "worldBankCode": "KOR",
+      "name": "Korea, Rep.",
+      "population": {
+        "value": 51684564,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1872374961553.15,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 36226.9663637512,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 100460,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "KWT": {
+      "iso3": "KWT",
+      "worldBankCode": "KWT",
+      "name": "Kuwait",
+      "population": {
+        "value": 4865298,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 157209026926.418,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 32312.3119953634,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 17820,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LAO": {
+      "iso3": "LAO",
+      "worldBankCode": "LAO",
+      "name": "Lao PDR",
+      "population": {
+        "value": 7873046,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 18302970218.5902,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2324.76353098791,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 236800,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LBN": {
+      "iso3": "LBN",
+      "worldBankCode": "LBN",
+      "name": "Lebanon",
+      "population": {
+        "value": 5849421,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 25971643441.3408,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4473.27134441128,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 10452,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LBR": {
+      "iso3": "LBR",
+      "worldBankCode": "LBR",
+      "name": "Liberia",
+      "population": {
+        "value": 5731206,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 5245938900,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 915.328972645548,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 111370,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LBY": {
+      "iso3": "LBY",
+      "worldBankCode": "LBY",
+      "name": "Libya",
+      "population": {
+        "value": 7458555,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 48098909613.6316,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6448.82415074121,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1759540,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LCA": {
+      "iso3": "LCA",
+      "worldBankCode": "LCA",
+      "name": "St. Lucia",
+      "population": {
+        "value": 180149,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2656444444.44444,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14745.8184305461,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 616,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LIE": {
+      "iso3": "LIE",
+      "worldBankCode": "LIE",
+      "name": "Liechtenstein",
+      "population": {
+        "value": 41024,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 8905764270.4054,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 220167.225473557,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 160,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LKA": {
+      "iso3": "LKA",
+      "worldBankCode": "LKA",
+      "name": "Sri Lanka",
+      "population": {
+        "value": 21756000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 108825231671.196,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5002.07904353724,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 65610,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LSO": {
+      "iso3": "LSO",
+      "worldBankCode": "LSO",
+      "name": "Lesotho",
+      "population": {
+        "value": 2363325,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2573572920.05159,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1088.96276223185,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 30360,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LTU": {
+      "iso3": "LTU",
+      "worldBankCode": "LTU",
+      "name": "Lithuania",
+      "population": {
+        "value": 2888774,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 95210150818.3512,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 32958.6706396386,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 65290,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LUX": {
+      "iso3": "LUX",
+      "worldBankCode": "LUX",
+      "name": "Luxembourg",
+      "population": {
+        "value": 686970,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 101157829491.107,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 147252.179121515,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2590,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "LVA": {
+      "iso3": "LVA",
+      "worldBankCode": "LVA",
+      "name": "Latvia",
+      "population": {
+        "value": 1847785,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 48618869160.3254,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 26311.9730706362,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 64590,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MAC": {
+      "iso3": "MAC",
+      "worldBankCode": "MAC",
+      "name": "Macao SAR, China",
+      "population": {
+        "value": 685900,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 52061007670.169,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 75901.7461294198,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 33.3,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MAF": {
+      "iso3": "MAF",
+      "worldBankCode": "MAF",
+      "name": "St. Martin (French part)",
+      "population": {
+        "value": 24941,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 649206262.847519,
+        "year": 2021,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 21668.3776525323,
+        "year": 2021,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 53,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MAR": {
+      "iso3": "MAR",
+      "worldBankCode": "MAR",
+      "name": "Morocco",
+      "population": {
+        "value": 38430770,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 182374250612.28,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4672.46826171875,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 446550,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MCO": {
+      "iso3": "MCO",
+      "worldBankCode": "MCO",
+      "name": "Monaco",
+      "population": {
+        "value": 38341,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 11125788838.2812,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 288001.574856495,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 74.9,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MDA": {
+      "iso3": "MDA",
+      "worldBankCode": "MDA",
+      "name": "Moldova",
+      "population": {
+        "value": 2360527,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 20351796275.2943,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8621.71721623786,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 33849,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MDG": {
+      "iso3": "MDG",
+      "worldBankCode": "MDG",
+      "name": "Madagascar",
+      "population": {
+        "value": 32740678,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 19620352035.7899,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 599.265294255357,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 591896,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MDV": {
+      "iso3": "MDV",
+      "worldBankCode": "MDV",
+      "name": "Maldives",
+      "population": {
+        "value": 529676,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 7741066860.6337,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14614.7208116541,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 300,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MEX": {
+      "iso3": "MEX",
+      "worldBankCode": "MEX",
+      "name": "Mexico",
+      "population": {
+        "value": 131946900,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1832641364775.52,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 13889.2339628708,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1957193.9,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MHL": {
+      "iso3": "MHL",
+      "worldBankCode": "MHL",
+      "name": "Marshall Islands",
+      "population": {
+        "value": 36282,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 308000000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8489.05793506422,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 181,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MKD": {
+      "iso3": "MKD",
+      "worldBankCode": "MKD",
+      "name": "North Macedonia",
+      "population": {
+        "value": 1820909,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 19101199817.0174,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 10489.9255355525,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 25713,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MLI": {
+      "iso3": "MLI",
+      "worldBankCode": "MLI",
+      "name": "Mali",
+      "population": {
+        "value": 25198821,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 30069148580.7688,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1193.27601004701,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1241238,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MLT": {
+      "iso3": "MLT",
+      "worldBankCode": "MLT",
+      "name": "Malta",
+      "population": {
+        "value": 579704,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 27771821560.9411,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 47906.9000057635,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 315.15,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MMR": {
+      "iso3": "MMR",
+      "worldBankCode": "MMR",
+      "name": "Myanmar",
+      "population": {
+        "value": 54850648,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 81665773809.5238,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1488.87527836542,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 676578,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MNE": {
+      "iso3": "MNE",
+      "worldBankCode": "MNE",
+      "name": "Montenegro",
+      "population": {
+        "value": 623129,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 9232801464.79257,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14816.8380299947,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 13883,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MNG": {
+      "iso3": "MNG",
+      "worldBankCode": "MNG",
+      "name": "Mongolia",
+      "population": {
+        "value": 3568978,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 25369107325.4549,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7108.22743246244,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1564115.746,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MNP": {
+      "iso3": "MNP",
+      "worldBankCode": "MNP",
+      "name": "Northern Mariana Islands",
+      "population": {
+        "value": 43541,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1096000000,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 23785.754590043,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 457,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MOZ": {
+      "iso3": "MOZ",
+      "worldBankCode": "MOZ",
+      "name": "Mozambique",
+      "population": {
+        "value": 35631653,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 22337997046.1913,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 626.914419215727,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 799380,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MRT": {
+      "iso3": "MRT",
+      "worldBankCode": "MRT",
+      "name": "Mauritania",
+      "population": {
+        "value": 5315065,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 11679910946.4371,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2197.51046251309,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1030700,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MUS": {
+      "iso3": "MUS",
+      "worldBankCode": "MUS",
+      "name": "Mauritius",
+      "population": {
+        "value": 1243741,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Preliminary."
+      },
+      "gdp": {
+        "value": 16157804491.7614,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 12991.2935987166,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2010,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MWI": {
+      "iso3": "MWI",
+      "worldBankCode": "MWI",
+      "name": "Malawi",
+      "population": {
+        "value": 22216120,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 14918276698.303,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 671.506847203876,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 118484,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "MYS": {
+      "iso3": "MYS",
+      "worldBankCode": "MYS",
+      "name": "Malaysia",
+      "population": {
+        "value": 35977838,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 472193128644.597,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 13124.5554178269,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 330534,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NAM": {
+      "iso3": "NAM",
+      "worldBankCode": "NAM",
+      "name": "Namibia",
+      "population": {
+        "value": 3092816,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 15080340653.5276,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4875.92558158247,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 824292,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NCL": {
+      "iso3": "NCL",
+      "worldBankCode": "NCL",
+      "name": "New Caledonia",
+      "population": {
+        "value": 295333,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 8548919387.12607,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 29213.1923192946,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 18576,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NER": {
+      "iso3": "NER",
+      "worldBankCode": "NER",
+      "name": "Niger",
+      "population": {
+        "value": 27917831,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 21646191388.2507,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 775.353622143879,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1267000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NGA": {
+      "iso3": "NGA",
+      "worldBankCode": "NGA",
+      "name": "Nigeria",
+      "population": {
+        "value": 237527782,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 290794361542.112,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1224.25410237743,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 923768,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NIC": {
+      "iso3": "NIC",
+      "worldBankCode": "NIC",
+      "name": "Nicaragua",
+      "population": {
+        "value": 7007502,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 22237167113.0916,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3173.33724815085,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 130370,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NLD": {
+      "iso3": "NLD",
+      "worldBankCode": "NLD",
+      "name": "Netherlands",
+      "population": {
+        "value": 18087633,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1332767651100.39,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 73683.917132794,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 41540,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NOR": {
+      "iso3": "NOR",
+      "worldBankCode": "NOR",
+      "name": "Norway",
+      "population": {
+        "value": 5610870,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 530755719438.879,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 94594.1929573987,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 624500,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NPL": {
+      "iso3": "NPL",
+      "worldBankCode": "NPL",
+      "name": "Nepal",
+      "population": {
+        "value": 29618118,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 45489810283.1132,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1535.87781246307,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 147181,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NRU": {
+      "iso3": "NRU",
+      "worldBankCode": "NRU",
+      "name": "Naoero",
+      "population": {
+        "value": 12025,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 176040043.932346,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 14639.5046929186,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 21,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "NZL": {
+      "iso3": "NZL",
+      "worldBankCode": "NZL",
+      "name": "New Zealand",
+      "population": {
+        "value": 5324700,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 264057413739.965,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 49591.0405731713,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 267710,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "OMN": {
+      "iso3": "OMN",
+      "worldBankCode": "OMN",
+      "name": "Oman",
+      "population": {
+        "value": 5494691,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 109604780696.23,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 19947.3966227092,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 309500,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PAK": {
+      "iso3": "PAK",
+      "worldBankCode": "PAK",
+      "name": "Pakistan",
+      "population": {
+        "value": 255219554,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 407307214476.222,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1595.90912252837,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 796100,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PAN": {
+      "iso3": "PAN",
+      "worldBankCode": "PAN",
+      "name": "Panama",
+      "population": {
+        "value": 4571189,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 90462600000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 19789.7308555826,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 75320,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PER": {
+      "iso3": "PER",
+      "worldBankCode": "PER",
+      "name": "Peru",
+      "population": {
+        "value": 34576665,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 334854659181.893,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 9684.41170314988,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1285215.6,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PHL": {
+      "iso3": "PHL",
+      "worldBankCode": "PHL",
+      "name": "Philippines",
+      "population": {
+        "value": 116786962,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 487086123720.417,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4170.72347271451,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 300000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PLW": {
+      "iso3": "PLW",
+      "worldBankCode": "PLW",
+      "name": "Palau",
+      "population": {
+        "value": 17663,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 345000000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 19532.3557719527,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 460,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PNG": {
+      "iso3": "PNG",
+      "worldBankCode": "PNG",
+      "name": "Papua New Guinea",
+      "population": {
+        "value": 10762817,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 32498658653.8415,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3019.5309140573,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 462840,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "POL": {
+      "iso3": "POL",
+      "worldBankCode": "POL",
+      "name": "Poland",
+      "population": {
+        "value": 36435861,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 1035491784197.44,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 28419.5777395638,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 313940,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PRI": {
+      "iso3": "PRI",
+      "worldBankCode": "PRI",
+      "name": "Puerto Rico (US)",
+      "population": {
+        "value": 3184835,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 129368484000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 40620.1526923687,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 8870,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PRK": {
+      "iso3": "PRK",
+      "worldBankCode": "PRK",
+      "name": "Korea, Dem. People's Rep.",
+      "population": {
+        "value": 26571036,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": null,
+      "gdpPerCapita": null,
+      "area": {
+        "value": 120540,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PRT": {
+      "iso3": "PRT",
+      "worldBankCode": "PRT",
+      "name": "Portugal",
+      "population": {
+        "value": 10804871,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 346639825141.821,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 32081.8106150292,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 92230,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PRY": {
+      "iso3": "PRY",
+      "worldBankCode": "PRY",
+      "name": "Paraguay",
+      "population": {
+        "value": 7013078,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 49278227554.3339,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7026.61906146401,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 406752,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PSE": {
+      "iso3": "PSE",
+      "worldBankCode": "PSE",
+      "name": "West Bank and Gaza",
+      "population": {
+        "value": 5413596,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 17167100000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3171.10844621579,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 6025,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "PYF": {
+      "iso3": "PYF",
+      "worldBankCode": "PYF",
+      "name": "French Polynesia",
+      "population": {
+        "value": 282465,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 6323716355.05009,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 22439.8838746025,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 3521,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "QAT": {
+      "iso3": "QAT",
+      "worldBankCode": "QAT",
+      "name": "Qatar",
+      "population": {
+        "value": 2972215,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 215559615384.615,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 72524.9066385222,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 11636.8,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ROU": {
+      "iso3": "ROU",
+      "worldBankCode": "ROU",
+      "name": "Romania",
+      "population": {
+        "value": 19020271,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 428677977854.826,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 22537.9532108047,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 238397,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "RUS": {
+      "iso3": "RUS",
+      "worldBankCode": "RUS",
+      "name": "Russian Federation",
+      "population": {
+        "value": 143513328,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 2561310169358.74,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 17546.609375,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 17125190,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "RWA": {
+      "iso3": "RWA",
+      "worldBankCode": "RWA",
+      "name": "Rwanda",
+      "population": {
+        "value": 14569341,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 16372132990.2271,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1123.73874633225,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 26340,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SAU": {
+      "iso3": "SAU",
+      "worldBankCode": "SAU",
+      "name": "Saudi Arabia",
+      "population": {
+        "value": 36973555,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous year."
+      },
+      "gdp": {
+        "value": 1276942933333.33,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 34536.6555456551,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2149690,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SDN": {
+      "iso3": "SDN",
+      "worldBankCode": "SDN",
+      "name": "Sudan",
+      "population": {
+        "value": 51662147,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 60162634574.4689,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1164.53991699219,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1878000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SEN": {
+      "iso3": "SEN",
+      "worldBankCode": "SEN",
+      "name": "Senegal",
+      "population": {
+        "value": 18931966,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 37006536238.3731,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1954.71174194867,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 196710,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SGP": {
+      "iso3": "SGP",
+      "worldBankCode": "SGP",
+      "name": "Singapore",
+      "population": {
+        "value": 6111175,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 603869516998.738,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 98813.9788172877,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 735.6,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SLB": {
+      "iso3": "SLB",
+      "worldBankCode": "SLB",
+      "name": "Solomon Islands",
+      "population": {
+        "value": 838645,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1749572442.95016,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 2086.18955928928,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 28446,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SLE": {
+      "iso3": "SLE",
+      "worldBankCode": "SLE",
+      "name": "Sierra Leone",
+      "population": {
+        "value": 8819794,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 7464157904.43509,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 846.296172499617,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 72300,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SLV": {
+      "iso3": "SLV",
+      "worldBankCode": "SLV",
+      "name": "El Salvador",
+      "population": {
+        "value": 6365503,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 36708110000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5766.72574029107,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 21040,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SMR": {
+      "iso3": "SMR",
+      "worldBankCode": "SMR",
+      "name": "San Marino",
+      "population": {
+        "value": 34109,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2027243193.5116,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 59871.3288101478,
+        "year": 2023,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 61.2,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SOM": {
+      "iso3": "SOM",
+      "worldBankCode": "SOM",
+      "name": "Somalia, Fed. Rep.",
+      "population": {
+        "value": 19654739,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 12995200000.2658,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 661.173877723116,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 637657,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SRB": {
+      "iso3": "SRB",
+      "worldBankCode": "SRB",
+      "name": "Serbia",
+      "population": {
+        "value": 6549143,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people",
+        "footnote": "Extrapolated assuming the same growth rate as previous 6 months."
+      },
+      "gdp": {
+        "value": 99953324472.9042,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 15262.0464193413,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 88490,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SSD": {
+      "iso3": "SSD",
+      "worldBankCode": "SSD",
+      "name": "South Sudan",
+      "population": {
+        "value": 12188788,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 11997800760.2242,
+        "year": 2015,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1080.14718624765,
+        "year": 2015,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 646883,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "STP": {
+      "iso3": "STP",
+      "worldBankCode": "STP",
+      "name": "Sao Tome and Principe",
+      "population": {
+        "value": 240254,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 981293586.906408,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4084.40062145233,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 960,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SUR": {
+      "iso3": "SUR",
+      "worldBankCode": "SUR",
+      "name": "Suriname",
+      "population": {
+        "value": 639850,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4523657796.86421,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7069.87230892274,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 163820,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SVK": {
+      "iso3": "SVK",
+      "worldBankCode": "SVK",
+      "name": "Slovak Republic",
+      "population": {
+        "value": 5413813,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 154530066506.895,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 28543.6653439813,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 49030,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SVN": {
+      "iso3": "SVN",
+      "worldBankCode": "SVN",
+      "name": "Slovenia",
+      "population": {
+        "value": 2130986,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 79648204979.3618,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 37376.2216079138,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 20480,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SWE": {
+      "iso3": "SWE",
+      "worldBankCode": "SWE",
+      "name": "Sweden",
+      "population": {
+        "value": 10596620,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 668998664082.081,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 63133.2126736715,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 528860,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SWZ": {
+      "iso3": "SWZ",
+      "worldBankCode": "SWZ",
+      "name": "Eswatini",
+      "population": {
+        "value": 1256174,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 5160679612.81734,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4108.25221093363,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 17364,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SXM": {
+      "iso3": "SXM",
+      "worldBankCode": "SXM",
+      "name": "Sint Maarten (Dutch part)",
+      "population": {
+        "value": 43923,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1887728480.44693,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 42978.1317407037,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 34,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SYC": {
+      "iso3": "SYC",
+      "worldBankCode": "SYC",
+      "name": "Seychelles",
+      "population": {
+        "value": 122730,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 2387022853.48583,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 19449.3836346926,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 457,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "SYR": {
+      "iso3": "SYR",
+      "worldBankCode": "SYR",
+      "name": "Syrian Arab Republic",
+      "population": {
+        "value": 25620427,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 23737634644.3994,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1056.78264718197,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 185180,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TCA": {
+      "iso3": "TCA",
+      "worldBankCode": "TCA",
+      "name": "Turks and Caicos Islands",
+      "population": {
+        "value": 46855,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1745378000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 37506.7798431288,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 948.23,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TCD": {
+      "iso3": "TCD",
+      "worldBankCode": "TCD",
+      "name": "Chad",
+      "population": {
+        "value": 21003705,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 21472835225.4338,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1022.33559390754,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1284000,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TGO": {
+      "iso3": "TGO",
+      "worldBankCode": "TGO",
+      "name": "Togo",
+      "population": {
+        "value": 8591626,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 11889949067.4697,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1383.89974929887,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 56785,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "THA": {
+      "iso3": "THA",
+      "worldBankCode": "THA",
+      "name": "Thailand",
+      "population": {
+        "value": 71619863,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 577009981112.015,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 8056.56359761558,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 513115,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TJK": {
+      "iso3": "TJK",
+      "worldBankCode": "TJK",
+      "name": "Tajikistan",
+      "population": {
+        "value": 10786734,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 17660626562.4832,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1637.2542942547,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 141379,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TKM": {
+      "iso3": "TKM",
+      "worldBankCode": "TKM",
+      "name": "Turkmenistan",
+      "population": {
+        "value": 7618847,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 49828621355.6516,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6540.17876401136,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 491209,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TLS": {
+      "iso3": "TLS",
+      "worldBankCode": "TLS",
+      "name": "Timor-Leste",
+      "population": {
+        "value": 1418517,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1902180257.82737,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1340.9640193437,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 14870,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TON": {
+      "iso3": "TON",
+      "worldBankCode": "TON",
+      "name": "Tonga",
+      "population": {
+        "value": 103742,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 679218218.578017,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6547.18646814228,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 749,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TTO": {
+      "iso3": "TTO",
+      "worldBankCode": "TTO",
+      "name": "Trinidad and Tobago",
+      "population": {
+        "value": 1367764,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 25942749718.4685,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 18967.2704636681,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 5128,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TUN": {
+      "iso3": "TUN",
+      "worldBankCode": "TUN",
+      "name": "Tunisia",
+      "population": {
+        "value": 12348573,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 57502836548.0878,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4656.63818386852,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 163610,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TUR": {
+      "iso3": "TUR",
+      "worldBankCode": "TUR",
+      "name": "Turkiye",
+      "population": {
+        "value": 85878556,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1597293229287,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 18599.4420922378,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 785350,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TUV": {
+      "iso3": "TUV",
+      "worldBankCode": "TUV",
+      "name": "Tuvalu",
+      "population": {
+        "value": 9492,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 57345434.7234984,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6041.44908591428,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 26,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "TZA": {
+      "iso3": "TZA",
+      "worldBankCode": "TZA",
+      "name": "Tanzania",
+      "population": {
+        "value": 70545865,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 90143496090.4411,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1318.81921386719,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 945500,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "UGA": {
+      "iso3": "UGA",
+      "worldBankCode": "UGA",
+      "name": "Uganda",
+      "population": {
+        "value": 51384894,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 61985829288.1496,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1206.30450825002,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 241551,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "UKR": {
+      "iso3": "UKR",
+      "worldBankCode": "UKR",
+      "name": "Ukraine",
+      "population": {
+        "value": 38980376,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 214233312784.397,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5865.884765625,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 603550,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "URY": {
+      "iso3": "URY",
+      "worldBankCode": "URY",
+      "name": "Uruguay",
+      "population": {
+        "value": 3384688,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 85347696277.6859,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 25215.8238152781,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 176215,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "USA": {
+      "iso3": "USA",
+      "worldBankCode": "USA",
+      "name": "United States",
+      "population": {
+        "value": 341784857,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 30769700000000,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 90026.5163005744,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 9831510,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "UZB": {
+      "iso3": "UZB",
+      "worldBankCode": "UZB",
+      "name": "Uzbekistan",
+      "population": {
+        "value": 37053428,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 147038081129.405,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3968.2720079072,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 448923,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VCT": {
+      "iso3": "VCT",
+      "worldBankCode": "VCT",
+      "name": "St. Vincent and the Grenadines",
+      "population": {
+        "value": 99924,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1255222222.22222,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 12561.769166789,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 389,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VEN": {
+      "iso3": "VEN",
+      "worldBankCode": "VEN",
+      "name": "Venezuela, RB",
+      "population": {
+        "value": 28516896,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 99661244155.6306,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3494.8138870244,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 912050,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VGB": {
+      "iso3": "VGB",
+      "worldBankCode": "VGB",
+      "name": "British Virgin Islands",
+      "population": {
+        "value": 39732,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": null,
+      "gdpPerCapita": null,
+      "area": {
+        "value": 151,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VIR": {
+      "iso3": "VIR",
+      "worldBankCode": "VIR",
+      "name": "Virgin Islands (U.S.)",
+      "population": {
+        "value": 103792,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 4672000000,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 44320.909185774,
+        "year": 2022,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 348,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VNM": {
+      "iso3": "VNM",
+      "worldBankCode": "VNM",
+      "name": "Viet Nam",
+      "population": {
+        "value": 101598527,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 514697215165.065,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5065.99091899299,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 331338.31,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "VUT": {
+      "iso3": "VUT",
+      "worldBankCode": "VUT",
+      "name": "Vanuatu",
+      "population": {
+        "value": 335169,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1353658840.63993,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 4038.73520713411,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 12189,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "WSM": {
+      "iso3": "WSM",
+      "worldBankCode": "WSM",
+      "name": "Samoa",
+      "population": {
+        "value": 219306,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 1287936621.64619,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 5872.78333308796,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 2840,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "XKX": {
+      "iso3": null,
+      "worldBankCode": "XKX",
+      "name": "Kosovo",
+      "population": {
+        "value": 1576876,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 12456403306.8191,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 7899.41841135202,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": null,
+      "codeNote": "XKX é identificador do Banco Mundial para Kosovo; não é código ISO 3166-1 oficialmente atribuído."
+    },
+    "YEM": {
+      "iso3": "YEM",
+      "worldBankCode": "YEM",
+      "name": "Yemen, Rep.",
+      "population": {
+        "value": 41773878,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 21606160663.0318,
+        "year": 2018,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 633.887202451545,
+        "year": 2018,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 527968,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ZAF": {
+      "iso3": "ZAF",
+      "worldBankCode": "ZAF",
+      "name": "South Africa",
+      "population": {
+        "value": 64747319,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 427184325997.307,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 6597.71450918774,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 1219602,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ZMB": {
+      "iso3": "ZMB",
+      "worldBankCode": "ZMB",
+      "name": "Zambia",
+      "population": {
+        "value": 21913874,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 28879806220.1264,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 1317.87771619597,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 752612,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    },
+    "ZWE": {
+      "iso3": "ZWE",
+      "worldBankCode": "ZWE",
+      "name": "Zimbabwe",
+      "population": {
+        "value": 16950795,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "people"
+      },
+      "gdp": {
+        "value": 51215643905.5886,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD"
+      },
+      "gdpPerCapita": {
+        "value": 3021.43019873632,
+        "year": 2025,
+        "source": "world-bank-wdi",
+        "unit": "current USD/person"
+      },
+      "area": {
+        "value": 390760,
+        "year": 2024,
+        "source": "world-bank-wdi",
+        "unit": "km²"
+      }
+    }
+  }
+}

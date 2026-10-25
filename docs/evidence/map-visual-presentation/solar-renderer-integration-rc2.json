@@ -1,0 +1,2476 @@
+{
+  "timestamp": "2026-10-22T18:49:52.505Z",
+  "kind": "integration",
+  "limitations": [
+    "Isolated Chrome headless WebGL/ANGLE SwiftShader, not native WebView2 or hardware FPS evidence.",
+    "All runtime assets fulfilled from local files by Playwright; no server, native game, save, or frontend/dist mutation.",
+    "RAF timestamps are virtual and deterministic. Document hidden state is an explicit synthetic override plus visibilitychange event."
+  ],
+  "renderer": {
+    "context": "WebGL2RenderingContext",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "draws": 31640
+  },
+  "results": [
+    {
+      "name": "Real macro locality anchors load in a cold map without country selection",
+      "passed": true,
+      "details": {
+        "data": {
+          "cameraZoom": "4.0000",
+          "cameraScale": "16.000000",
+          "cameraX": "-1328.000",
+          "cameraY": "-1192.000",
+          "terrainTiles": "8",
+          "mapDetail": "fine",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "24",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.6936028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "false",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.502083333",
+          "visualPaused": "true",
+          "visualLongitude": "-52.000000",
+          "visualLatitude": "-12.000000",
+          "visualDaylight": "1.000000",
+          "cityNightLights": "0",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "13"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.5020833333333331,
+          "paused": true,
+          "focusLongitude": -52,
+          "focusLatitude": -12,
+          "illumination": {
+            "localPhase01": 0.3576388888888887,
+            "daylight01": 1,
+            "night01": 0,
+            "twilight01": 0
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 4480,
+          "hidden": false,
+          "queued": 3,
+          "requests": 259,
+          "calls": 244
+        }
+      }
+    },
+    {
+      "name": "Visible RAF reaches phase 0.644444 without a production setter",
+      "passed": true,
+      "details": {
+        "start": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9096028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "false",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.502083333",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "1.000000",
+            "cityNightLights": "0",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "14"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.5020833333333331,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.3576388888888887,
+              "daylight01": 1,
+              "night01": 0,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 4560,
+            "hidden": false,
+            "queued": 3,
+            "requests": 266,
+            "calls": 250
+          }
+        },
+        "final": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9351028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "false",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.644527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "1.000000",
+            "cityNightLights": "0",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "16"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.6445277777777776,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.5000833333333332,
+              "daylight01": 1,
+              "night01": 0,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 73053.33333333336,
+            "hidden": false,
+            "queued": 3,
+            "requests": 283,
+            "calls": 265
+          }
+        },
+        "visibleAdvanceMs": 68333.33333333336
+      }
+    },
+    {
+      "name": "Visible RAF reaches phase 0.894444 without a production setter",
+      "passed": true,
+      "details": {
+        "start": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.94710281893921,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.644527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "1.000000",
+            "cityNightLights": "0",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "17"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.6445277777777776,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.5000833333333332,
+              "daylight01": 1,
+              "night01": 0,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 73173.33333333336,
+            "hidden": false,
+            "queued": 2,
+            "requests": 290,
+            "calls": 273
+          }
+        },
+        "final": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9726028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.894527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.319675",
+            "cityNightLights": "91",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "19"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.8945277777777778,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.7500833333333334,
+              "daylight01": 0.319674598402969,
+              "night01": 0.680325401597031,
+              "twilight01": 0.9510616010430685
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 193293.33333333343,
+            "hidden": false,
+            "queued": 2,
+            "requests": 300,
+            "calls": 283
+          }
+        },
+        "visibleAdvanceMs": 119960.00000000006
+      }
+    },
+    {
+      "name": "Visible RAF reaches phase 0.144444 without a production setter",
+      "passed": true,
+      "details": {
+        "start": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9846028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.894527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.319675",
+            "cityNightLights": "91",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "20"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.8945277777777778,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.7500833333333334,
+              "daylight01": 0.319674598402969,
+              "night01": 0.680325401597031,
+              "twilight01": 0.9510616010430685
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 193413.33333333343,
+            "hidden": false,
+            "queued": 2,
+            "requests": 306,
+            "calls": 289
+          }
+        },
+        "final": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0101028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.144527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "22"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.1445277777777776,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.00008333333333315762,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 313533.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 316,
+            "calls": 299
+          }
+        },
+        "visibleAdvanceMs": 119959.99999999996
+      }
+    },
+    {
+      "name": "Day, twilight and night use the same Brazil camera and mode",
+      "passed": true,
+      "details": [
+        {
+          "label": "day",
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9351028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "false",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.644527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "1.000000",
+            "cityNightLights": "0",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "16"
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          }
+        },
+        {
+          "label": "twilight",
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9726028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.894527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.319675",
+            "cityNightLights": "91",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "19"
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          }
+        },
+        {
+          "label": "night",
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0101028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.144527778",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "22"
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Night visibly darkens the same Brazilian terrain beyond the day material",
+      "passed": true,
+      "details": [
+        {
+          "label": "day",
+          "luminance": 84.23660000000001,
+          "pixels": [
+            {
+              "label": "-52,-12",
+              "point": [
+                -52,
+                -12
+              ],
+              "x": 720,
+              "y": 360,
+              "rgba": [
+                21,
+                35,
+                40,
+                255
+              ]
+            },
+            {
+              "label": "-48,-15",
+              "point": [
+                -48,
+                -15
+              ],
+              "x": 784,
+              "y": 408,
+              "rgba": [
+                58,
+                59,
+                47,
+                255
+              ]
+            },
+            {
+              "label": "-45,-20",
+              "point": [
+                -45,
+                -20
+              ],
+              "x": 832,
+              "y": 488,
+              "rgba": [
+                103,
+                134,
+                90,
+                255
+              ]
+            },
+            {
+              "label": "-58,-10",
+              "point": [
+                -58,
+                -10
+              ],
+              "x": 624,
+              "y": 328,
+              "rgba": [
+                83,
+                138,
+                84,
+                255
+              ]
+            }
+          ]
+        },
+        {
+          "label": "twilight",
+          "luminance": 46.7055,
+          "pixels": [
+            {
+              "label": "-52,-12",
+              "point": [
+                -52,
+                -12
+              ],
+              "x": 720,
+              "y": 360,
+              "rgba": [
+                17,
+                29,
+                37,
+                255
+              ]
+            },
+            {
+              "label": "-48,-15",
+              "point": [
+                -48,
+                -15
+              ],
+              "x": 784,
+              "y": 408,
+              "rgba": [
+                16,
+                24,
+                27,
+                255
+              ]
+            },
+            {
+              "label": "-45,-20",
+              "point": [
+                -45,
+                -20
+              ],
+              "x": 832,
+              "y": 488,
+              "rgba": [
+                18,
+                29,
+                27,
+                255
+              ]
+            },
+            {
+              "label": "-58,-10",
+              "point": [
+                -58,
+                -10
+              ],
+              "x": 624,
+              "y": 328,
+              "rgba": [
+                76,
+                124,
+                82,
+                255
+              ]
+            }
+          ]
+        },
+        {
+          "label": "night",
+          "luminance": 22.715549999999997,
+          "pixels": [
+            {
+              "label": "-52,-12",
+              "point": [
+                -52,
+                -12
+              ],
+              "x": 720,
+              "y": 360,
+              "rgba": [
+                14,
+                25,
+                34,
+                255
+              ]
+            },
+            {
+              "label": "-48,-15",
+              "point": [
+                -48,
+                -15
+              ],
+              "x": 784,
+              "y": 408,
+              "rgba": [
+                11,
+                19,
+                20,
+                255
+              ]
+            },
+            {
+              "label": "-45,-20",
+              "point": [
+                -45,
+                -20
+              ],
+              "x": 832,
+              "y": 488,
+              "rgba": [
+                17,
+                28,
+                25,
+                255
+              ]
+            },
+            {
+              "label": "-58,-10",
+              "point": [
+                -58,
+                -10
+              ],
+              "x": 624,
+              "y": 328,
+              "rgba": [
+                14,
+                28,
+                24,
+                255
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unselected macro night lights remain within the shared 512 cap",
+      "passed": true,
+      "details": {
+        "data": {
+          "cameraZoom": "4.0000",
+          "cameraScale": "16.000000",
+          "cameraX": "-1328.000",
+          "cameraY": "-1192.000",
+          "terrainTiles": "8",
+          "mapDetail": "fine",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "24",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0101028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "true",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.144527778",
+          "visualPaused": "true",
+          "visualLongitude": "-52.000000",
+          "visualLatitude": "-12.000000",
+          "visualDaylight": "0.000000",
+          "cityNightLights": "128",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "22"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.1445277777777776,
+          "paused": true,
+          "focusLongitude": -52,
+          "focusLatitude": -12,
+          "illumination": {
+            "localPhase01": 0.00008333333333315762,
+            "daylight01": 0,
+            "night01": 1,
+            "twilight01": 0
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 313573.3333333334,
+          "hidden": false,
+          "queued": 2,
+          "requests": 318,
+          "calls": 301
+        }
+      }
+    },
+    {
+      "name": "Macro solar ticks do not rebuild locality light geometry",
+      "passed": true,
+      "details": {
+        "tickStart": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0221028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.144527778",
+            "visualPaused": "false",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "23"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.1445277777777776,
+            "paused": false,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.00008333333333315762,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": false,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 313653.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 322,
+            "calls": 305
+          }
+        },
+        "tickEnd": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0221028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.148861111",
+            "visualPaused": "false",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "23"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14886111111111044,
+            "paused": false,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.004416666666666014,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": false,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 316053.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 442,
+            "calls": 425
+          }
+        }
+      }
+    },
+    {
+      "name": "Macro pan and return preserve bounded culling and restore anchor count",
+      "passed": true,
+      "details": {
+        "beforePan": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.38810281893922,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "24"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.005166666666665931,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 316133.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 446,
+            "calls": 429
+          }
+        },
+        "panned": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1488.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.41210281893922,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-42.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "26"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -42,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.03294444444444369,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 316933.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 486,
+            "calls": 469
+          }
+        },
+        "returned": {
+          "data": {
+            "cameraZoom": "4.0000",
+            "cameraScale": "16.000000",
+            "cameraX": "-1328.000",
+            "cameraY": "-1192.000",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "128",
+            "clouds": "24",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.5261028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "0",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-52.000000",
+            "visualLatitude": "-12.000000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "128",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "28"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -52,
+            "focusLatitude": -12,
+            "illumination": {
+              "localPhase01": 0.005166666666665931,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 317733.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 526,
+            "calls": 509
+          }
+        }
+      }
+    },
+    {
+      "name": "The opposite hemisphere stays in geographic daylight during Brazil night",
+      "passed": true,
+      "details": {
+        "phase01": 0.14961111111111036,
+        "east": {
+          "localPhase01": 0.5051666666666659,
+          "daylight01": 1,
+          "night01": 0,
+          "twilight01": 0
+        },
+        "brazil": {
+          "localPhase01": 0.005166666666665931,
+          "daylight01": 0,
+          "night01": 1,
+          "twilight01": 0
+        }
+      }
+    },
+    {
+      "name": "Unselected São Paulo keeps its macro marker at zoom32 without facade coverage",
+      "passed": true,
+      "details": {
+        "unselected": {
+          "data": {
+            "cameraZoom": "32.0000",
+            "cameraScale": "128.000000",
+            "cameraX": "-16351.360",
+            "cameraY": "-13534.400",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "",
+            "selectedCountry": "",
+            "regions": "unloaded",
+            "regionCount": "0",
+            "regionCachedCountries": "0",
+            "cachedLabels": "7",
+            "miniatureSprites": "0",
+            "miniatureCities": "0",
+            "miniatureAtlas": "unloaded",
+            "localityLightAnchors": "95",
+            "clouds": "9",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"regional:28:23:0\",\"groupId\":\"regional:28:23\",\"renderId\":\"regional:28:23:0:0\",\"style\":\"dense-shadowed\",\"x\":136.42161108977342,\"y\":107.72852499141791,\"width\":0.782426700929334,\"screenWidth\":100.15061771895475}",
+            "urbanAllocated": "0",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "2442",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-46.630000",
+            "visualLatitude": "-23.550000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "95",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "31"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -46.629999999999995,
+            "focusLatitude": -23.549999999999997,
+            "illumination": {
+              "localPhase01": 0.020083333333332593,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 319373.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 608,
+            "calls": 591
+          }
+        },
+        "saoPaulo": {
+          "id": "locality:NE-1159151621",
+          "point": [
+            133.373034,
+            108.556734
+          ],
+          "kind": "locality",
+          "width": 0.001,
+          "screenSize": 5,
+          "opacity": 1,
+          "priority": 3.6,
+          "distance": 0.00738592661756283
+        },
+        "coverage": []
+      }
+    },
+    {
+      "name": "Selected locality fades only against ready visible facade light coverage",
+      "passed": true,
+      "details": {
+        "selected": {
+          "data": {
+            "cameraZoom": "32.0000",
+            "cameraScale": "128.000000",
+            "cameraX": "-16351.360",
+            "cameraY": "-13534.400",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "BRA",
+            "selectedCountry": "BRA",
+            "regions": "visible",
+            "regionCount": "27",
+            "regionCachedCountries": "1",
+            "cachedLabels": "24",
+            "miniatureSprites": "26",
+            "miniatureCities": "18",
+            "miniatureAtlas": "ready",
+            "localityLightAnchors": "79",
+            "clouds": "9",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"regional:28:23:0\",\"groupId\":\"regional:28:23\",\"renderId\":\"regional:28:23:0:0\",\"style\":\"dense-shadowed\",\"x\":136.44681108977343,\"y\":107.72852499141791,\"width\":0.782426700929334,\"screenWidth\":100.15061771895475}",
+            "urbanAllocated": "26",
+            "urbanMetropolis": "1",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "2442",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-46.630000",
+            "visualLatitude": "-23.550000",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "95",
+            "cityNightAllocated": "128",
+            "cityNightGeometryUpdates": "32"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -46.629999999999995,
+            "focusLatitude": -23.549999999999997,
+            "illumination": {
+              "localPhase01": 0.020083333333332593,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "BRA",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 319533.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 616,
+            "calls": 599
+          }
+        },
+        "sourceId": "NE-1159151621",
+        "readyCoverage": 1,
+        "coverage": [
+          [
+            "NE-1159151621",
+            1
+          ],
+          [
+            "NE-1159132015",
+            1
+          ],
+          [
+            "NE-1159148975",
+            1
+          ],
+          [
+            "NE-1159132011",
+            1
+          ],
+          [
+            "NE-1159132001",
+            1
+          ],
+          [
+            "NE-1159132101",
+            1
+          ],
+          [
+            "NE-1159132019",
+            1
+          ],
+          [
+            "NE-1159132033",
+            1
+          ],
+          [
+            "NE-1159144395",
+            1
+          ],
+          [
+            "NE-1159148981",
+            1
+          ],
+          [
+            "NE-1159131993",
+            1
+          ],
+          [
+            "NE-1159130957",
+            1
+          ],
+          [
+            "NE-1159132043",
+            1
+          ],
+          [
+            "NE-1159132029",
+            1
+          ],
+          [
+            "NE-1159144411",
+            1
+          ],
+          [
+            "NE-1159132047",
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Asunción keeps its macro marker while Brazil remains selected",
+      "passed": true,
+      "details": {
+        "neighbor": {
+          "data": {
+            "cameraZoom": "32.0000",
+            "cameraScale": "128.000000",
+            "cameraX": "-14942.605",
+            "cameraY": "-13758.490",
+            "terrainTiles": "8",
+            "mapDetail": "fine",
+            "exploredCountry": "BRA",
+            "selectedCountry": "BRA",
+            "regions": "visible",
+            "regionCount": "27",
+            "regionCachedCountries": "1",
+            "cachedLabels": "31",
+            "miniatureSprites": "21",
+            "miniatureCities": "18",
+            "miniatureAtlas": "ready",
+            "localityLightAnchors": "50",
+            "clouds": "18",
+            "cloudAnimation": "active",
+            "cloudSpace": "world",
+            "cloudAllocated": "24",
+            "firstCloud": "{\"id\":\"regional:24:23:0\",\"groupId\":\"regional:24:23\",\"renderId\":\"regional:24:23:0:0\",\"style\":\"thin-sparse\",\"x\":117.65023849881875,\"y\":108.23730635655676,\"width\":0.7090020026313444,\"screenWidth\":90.75225633681208}",
+            "urbanAllocated": "21",
+            "urbanMetropolis": "0",
+            "urbanCapitals": "0",
+            "urbanSmokeEmitters": "0",
+            "urbanSmokePuffs": "0",
+            "urbanSmokeAllocated": "0",
+            "coastalScene": "inactive",
+            "coastalOpacity": "0",
+            "coastalSprites": "0",
+            "coastalAllocated": "0",
+            "coastalGeography": "unprepared",
+            "coastalPreparing": "false",
+            "coastalReady": "false",
+            "coastalPrepareMs": "0.00",
+            "urbanGround": "loading",
+            "urbanGroundChunks": "0",
+            "urbanGroundPending": "0",
+            "urbanGroundTrees": "0",
+            "urbanGroundPrepareMs": "0.00",
+            "urbanBiomeReady": "true",
+            "urbanGroundGeography": "ADM0-coast",
+            "physicalGeography": "ADM0-10m-and-vector-lakes",
+            "physicalRiverLines": "2442",
+            "visualMode": "cidades-ao-anoitecer",
+            "visualPhase": "0.149611111",
+            "visualPaused": "true",
+            "visualLongitude": "-57.635900",
+            "visualLatitude": "-25.300700",
+            "visualDaylight": "0.000000",
+            "cityNightLights": "113",
+            "cityNightAllocated": "157",
+            "cityNightGeometryUpdates": "35"
+          },
+          "latest": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.14961111111111036,
+            "paused": true,
+            "focusLongitude": -57.63589999999999,
+            "focusLatitude": -25.300700000000006,
+            "illumination": {
+              "localPhase01": 0.9895113888888881,
+              "daylight01": 0,
+              "night01": 1,
+              "twilight01": 0
+            }
+          },
+          "settings": {
+            "mode": "cidades-ao-anoitecer",
+            "paused": true,
+            "selected": "BRA",
+            "balanceLayer": null
+          },
+          "clock": {
+            "now": 320333.3333333334,
+            "hidden": false,
+            "queued": 2,
+            "requests": 656,
+            "calls": 639
+          }
+        },
+        "asuncion": {
+          "id": "locality:NE-1159150621",
+          "point": [
+            122.374166,
+            110.290671
+          ],
+          "kind": "locality",
+          "width": 0.001,
+          "screenSize": 5,
+          "opacity": 1,
+          "priority": 14.8,
+          "distance": 0.014209334854241246
+        },
+        "coverage": [
+          [
+            "NE-1159143459",
+            1
+          ],
+          [
+            "NE-1159130927",
+            1
+          ],
+          [
+            "NE-1159131117",
+            1
+          ],
+          [
+            "NE-1159143441",
+            1
+          ],
+          [
+            "NE-1159143447",
+            1
+          ],
+          [
+            "NE-1159131103",
+            1
+          ],
+          [
+            "NE-1159147607",
+            1
+          ],
+          [
+            "NE-1159143455",
+            1
+          ],
+          [
+            "NE-1159131109",
+            1
+          ],
+          [
+            "NE-1159131121",
+            1
+          ],
+          [
+            "NE-1159131113",
+            1
+          ],
+          [
+            "NE-1159131173",
+            1
+          ],
+          [
+            "NE-1159147605",
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "warningEvents": [],
+  "failed": [],
+  "captures": [
+    {
+      "filename": "solar-renderer-rc2-brazil-day.png",
+      "sha256": "aff85aabf2f37438faf4b24e43548b7e8bbeefcec49f47f24189d84a83601ea9",
+      "state": {
+        "data": {
+          "cameraZoom": "4.0000",
+          "cameraScale": "16.000000",
+          "cameraX": "-1328.000",
+          "cameraY": "-1192.000",
+          "terrainTiles": "8",
+          "mapDetail": "fine",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "24",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9351028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "false",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.644527778",
+          "visualPaused": "true",
+          "visualLongitude": "-52.000000",
+          "visualLatitude": "-12.000000",
+          "visualDaylight": "1.000000",
+          "cityNightLights": "0",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "16"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.6445277777777776,
+          "paused": true,
+          "focusLongitude": -52,
+          "focusLatitude": -12,
+          "illumination": {
+            "localPhase01": 0.5000833333333332,
+            "daylight01": 1,
+            "night01": 0,
+            "twilight01": 0
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 73093.33333333336,
+          "hidden": false,
+          "queued": 3,
+          "requests": 286,
+          "calls": 268
+        }
+      },
+      "method": "WebGL canvas encoded in the same RAF task, before browser presentation"
+    },
+    {
+      "filename": "solar-renderer-rc2-brazil-twilight.png",
+      "sha256": "1328a17ba4992076c52f94045795b10460a8d2cf997fcb188fa8612e067598f0",
+      "state": {
+        "data": {
+          "cameraZoom": "4.0000",
+          "cameraScale": "16.000000",
+          "cameraX": "-1328.000",
+          "cameraY": "-1192.000",
+          "terrainTiles": "8",
+          "mapDetail": "fine",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "24",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":158.9726028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "true",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.894527778",
+          "visualPaused": "true",
+          "visualLongitude": "-52.000000",
+          "visualLatitude": "-12.000000",
+          "visualDaylight": "0.319675",
+          "cityNightLights": "91",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "19"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.8945277777777778,
+          "paused": true,
+          "focusLongitude": -52,
+          "focusLatitude": -12,
+          "illumination": {
+            "localPhase01": 0.7500833333333334,
+            "daylight01": 0.319674598402969,
+            "night01": 0.680325401597031,
+            "twilight01": 0.9510616010430685
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 193333.33333333343,
+          "hidden": false,
+          "queued": 2,
+          "requests": 302,
+          "calls": 285
+        }
+      },
+      "method": "WebGL canvas encoded in the same RAF task, before browser presentation"
+    },
+    {
+      "filename": "solar-renderer-rc2-brazil-night.png",
+      "sha256": "68d5f347ac4153f1a41b8cc0e02021fbb1838f2c5ef19f05bd3766a8b346e899",
+      "state": {
+        "data": {
+          "cameraZoom": "4.0000",
+          "cameraScale": "16.000000",
+          "cameraX": "-1328.000",
+          "cameraY": "-1192.000",
+          "terrainTiles": "8",
+          "mapDetail": "fine",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "24",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:2:1:0\",\"groupId\":\"macro:2:1\",\"renderId\":\"macro:2:1:0:0\",\"style\":\"low-banks\",\"x\":159.0101028189392,\"y\":100.12610055554273,\"width\":15.036652107635225,\"screenWidth\":240.5864337221636}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "true",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.144527778",
+          "visualPaused": "true",
+          "visualLongitude": "-52.000000",
+          "visualLatitude": "-12.000000",
+          "visualDaylight": "0.000000",
+          "cityNightLights": "128",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "22"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.1445277777777776,
+          "paused": true,
+          "focusLongitude": -52,
+          "focusLatitude": -12,
+          "illumination": {
+            "localPhase01": 0.00008333333333315762,
+            "daylight01": 0,
+            "night01": 1,
+            "twilight01": 0
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 313573.3333333334,
+          "hidden": false,
+          "queued": 2,
+          "requests": 318,
+          "calls": 301
+        }
+      },
+      "method": "WebGL canvas encoded in the same RAF task, before browser presentation"
+    },
+    {
+      "filename": "solar-renderer-rc2-world-at-brazil-night.png",
+      "sha256": "696ad7d67d2f68ff2e5feaaff2b18281e57e1a424d54352835ee782615df1eea",
+      "state": {
+        "data": {
+          "cameraZoom": "1.0000",
+          "cameraScale": "4.000000",
+          "cameraX": "0.000",
+          "cameraY": "20.000",
+          "terrainTiles": "8",
+          "mapDetail": "coarse",
+          "exploredCountry": "",
+          "selectedCountry": "",
+          "regions": "unloaded",
+          "regionCount": "0",
+          "regionCachedCountries": "0",
+          "cachedLabels": "7",
+          "miniatureSprites": "0",
+          "miniatureCities": "0",
+          "miniatureAtlas": "unloaded",
+          "localityLightAnchors": "128",
+          "clouds": "22",
+          "cloudAnimation": "active",
+          "cloudSpace": "world",
+          "cloudAllocated": "24",
+          "firstCloud": "{\"id\":\"macro:3:0:0\",\"groupId\":\"macro:3:0\",\"renderId\":\"macro:3:0:0:0\",\"style\":\"dense-shadowed\",\"x\":209.46145536046612,\"y\":16.978378216676912,\"width\":9.817515278262382,\"screenWidth\":39.27006111304953}",
+          "urbanAllocated": "0",
+          "urbanMetropolis": "0",
+          "urbanCapitals": "0",
+          "urbanSmokeEmitters": "0",
+          "urbanSmokePuffs": "0",
+          "urbanSmokeAllocated": "0",
+          "coastalScene": "inactive",
+          "coastalOpacity": "0",
+          "coastalSprites": "0",
+          "coastalAllocated": "0",
+          "coastalGeography": "unprepared",
+          "coastalPreparing": "false",
+          "coastalReady": "false",
+          "coastalPrepareMs": "0.00",
+          "urbanGround": "loading",
+          "urbanGroundChunks": "0",
+          "urbanGroundPending": "0",
+          "urbanGroundTrees": "0",
+          "urbanGroundPrepareMs": "0.00",
+          "urbanBiomeReady": "true",
+          "urbanGroundGeography": "ADM0-coast",
+          "physicalGeography": "ADM0-10m-and-vector-lakes",
+          "physicalRiverLines": "0",
+          "visualMode": "cidades-ao-anoitecer",
+          "visualPhase": "0.149611111",
+          "visualPaused": "true",
+          "visualLongitude": "0.000000",
+          "visualLatitude": "0.000000",
+          "visualDaylight": "0.000000",
+          "cityNightLights": "80",
+          "cityNightAllocated": "128",
+          "cityNightGeometryUpdates": "29"
+        },
+        "latest": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.14961111111111036,
+          "paused": true,
+          "focusLongitude": 0,
+          "focusLatitude": 0,
+          "illumination": {
+            "localPhase01": 0.14961111111111036,
+            "daylight01": 0,
+            "night01": 1,
+            "twilight01": 0
+          }
+        },
+        "settings": {
+          "mode": "cidades-ao-anoitecer",
+          "paused": true,
+          "selected": "",
+          "balanceLayer": null
+        },
+        "clock": {
+          "now": 318573.3333333334,
+          "hidden": false,
+          "queued": 2,
+          "requests": 568,
+          "calls": 551
+        }
+      },
+      "method": "WebGL canvas encoded in the same RAF task, before browser presentation"
+    }
+  ],
+  "hashes": {
+    "map-view.tsx": "ef35cbf7011d42b85c7854a2fb07219793b1fe2009dce3cd847a9d49b06799ca",
+    "day-night-layer.ts": "62ec5d6f8e8c07da9d4f765671a3c748070bf0f27dced14729a71f2543dcc4e9",
+    "map-material-filter.ts": "cef9ffa0e4469e3f28b5688ee6498a021e6f79ca39a30173072ac20f152d9248",
+    "national-theme-filter.ts": "3964dc3d53ba3f5cd1b9de9921a4373b2e90a24609e43460b2b2941ea06ba89d",
+    "map-balance-style.ts": "28f179d4881b9757849e0e6142e96bd9ac7019db47648177e6ffaf0ce54cce85",
+    "visual-cycle.ts": "be7e1959ff8a428f0f27713accfe9ae7fcd4fad745790b9abac041516f8725bc",
+    "map-visual-clock.ts": "932903aa2d280a1ae3dd8d90c17c28c67f1ae49c67764d4c37cf28de21db3d56",
+    "map-visual-types.ts": "ea33ea27a01debb2cbc7dcb5dfe8cd93b8a95d66d9cc37b16950fc19b185d908",
+    "map-visual-presets.ts": "a6eaf4fce29dd3aacbdab3dd117fede56e6d391326efc0e93938860880736231",
+    "pixel-world-layer.ts": "898868505b596486d98ecf8a9633073224df4250a6c09b0a8d9c81f2f88da7c0",
+    "pixel-city-layer.ts": "73cedd93936272a10145fb4fc592d950424f6e5ed056c2eaa7c093f8837cd52c",
+    "city-night-layer.ts": "1fbba047ed3e4c05bc7cbd9782c7629aab5a50c803562ecc84d85743a796d60a",
+    "city-light-geometry.ts": "5edb4b4b662fd8b1e80c135f6ee099bd05e87409ad6141254a59ab23ea0e7a88"
+  },
+  "delivered": {
+    "integration.html": {
+      "bytes": 771,
+      "sha256": "a1772ca50d0af62891dd6097f917d01f47796339455b0faa1034f7ad6ba31f85"
+    },
+    "assets/integration-BlLeiyo_.js": {
+      "bytes": 1579228,
+      "sha256": "8194f3391e291f3a6b313031718d751fdf997716137d63031c74eb5cb228ab1d"
+    },
+    "assets/getTexelRangeRects-CW5sIZ5e.js": {
+      "bytes": 18633,
+      "sha256": "be893d9ed9f8ec78e32f9ace869e7d72035205b4ad30eb203f5f6aa20acd764d"
+    },
+    "assets/RenderTargetSystem-BMU-Z2MC.js": {
+      "bytes": 177072,
+      "sha256": "4faa0c808468e541b742776449fc5cdb715fccc1a44a58ee46ae68fd4a9d70fd"
+    },
+    "assets/CanvasPool-Cb2jR0c8.js": {
+      "bytes": 363730,
+      "sha256": "888e0bee97ce954fa58b05f7fe26e48df74ceaeb334252ddd8c091b6def8b6e5"
+    },
+    "maps/terrain/terrain.json": {
+      "bytes": 15494,
+      "sha256": "9a180bcd9d7bf50a8e31adfbdbaca95f83c9966f3ebd85611a05a58c19536fdd"
+    },
+    "maps/world.json": {
+      "bytes": 2320177,
+      "sha256": "372a797b0f48c025c3e7204a3d36fd0501c6a4cb1110c5226d0f3998b47e24e1"
+    },
+    "assets/init-BMRLZSCE.js": {
+      "bytes": 31058,
+      "sha256": "bc0ca9f8634dbd9a6eff87d12237fb8839e7785527f9671155ab73df94ffe7c9"
+    },
+    "assets/browserAll-Fyh5pWRq.js": {
+      "bytes": 103506,
+      "sha256": "c36a23167da6b533540d7b33b19a6f192288a965f6f00fa40fe43333e8896f13"
+    },
+    "maps/terrain/pixel-base-map.png": {
+      "bytes": 3007325,
+      "sha256": "26cb60f7108def51405fb953d0618d8c14f7da35d0db533af8c89f2a24d07cb1"
+    },
+    "art/clouds/cloud-styles-v1.json": {
+      "bytes": 1015,
+      "sha256": "43eff3e74f6fc77d0ffa355ea6b86534ceaa82696fb6443cb63c9581c7256198"
+    },
+    "maps/world-places.json": {
+      "bytes": 2220804,
+      "sha256": "955d0c02afe1cb51a39cd8ba8b3be6559d33fdcbf66be88205f28ead1222c16f"
+    },
+    "art/clouds/cloud-study-03-thin-sparse-v3.png": {
+      "bytes": 426658,
+      "sha256": "976f66b59c6bf92aa4efd781b61c874209f337e07e5937454085b016631127f8"
+    },
+    "art/clouds/cloud-study-02-low-banks-v1.png": {
+      "bytes": 617364,
+      "sha256": "c53a03dd87c8e0652213b9d6d9717ce4928b9c8809fd19b63bcee535dc108602"
+    },
+    "art/clouds/cloud-study-04-dense-shadowed-v1.png": {
+      "bytes": 773044,
+      "sha256": "cfed9c045a47b43043bd2dd947228250341b6b98393ab9c1632f5db72904dba3"
+    },
+    "maps/physical-water-regional.json": {
+      "bytes": 1491791,
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d"
+    },
+    "maps/physical-water.json": {
+      "bytes": 3983447,
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3"
+    },
+    "maps/terrain/tiles/r3-c3.png": {
+      "bytes": 834018,
+      "sha256": "a4c097ecf3eb395aa6d9aeb5a80b3d7bf5fed24b9c89b16440fbfe134d178ed7"
+    },
+    "maps/terrain/tiles/r3-c4.png": {
+      "bytes": 831577,
+      "sha256": "e088ecc173971a7732f0376c9160221cb6aa1c4c2bf44363702de111531ae901"
+    },
+    "maps/world-detail.json": {
+      "bytes": 12443634,
+      "sha256": "1c9887bc528d0cb4a663bfe82f0d507a1d18d737d71c73efb2fbe935fc458e98"
+    },
+    "maps/terrain/tiles/r2-c4.png": {
+      "bytes": 689272,
+      "sha256": "1c0b355d506368f7de8041573b86b952079e62d251f2efa6b6a4f13f551228bb"
+    },
+    "maps/terrain/tiles/r4-c4.png": {
+      "bytes": 669912,
+      "sha256": "5fc9f8e1681dc57b6a44dd137d53f9c7649977ae2c584d371fa3f2c968a48104"
+    },
+    "maps/terrain/tiles/r2-c3.png": {
+      "bytes": 832394,
+      "sha256": "461c77b0ad54636783d13b964edcb4ae78c76f6f1316f1ac66667d45ed67fabf"
+    },
+    "maps/terrain/tiles/r3-c5.png": {
+      "bytes": 659107,
+      "sha256": "7b2d0d10de0302da4c18bfd646c2c36d244b68e37b407871575d88b4766bc921"
+    },
+    "maps/terrain/tiles/r4-c3.png": {
+      "bytes": 733057,
+      "sha256": "dffcc8dea7c3fe25834bfc48b89139d971383dea7cd25c8817052d6f93444002"
+    },
+    "maps/terrain/tiles/r2-c5.png": {
+      "bytes": 654545,
+      "sha256": "d1149d34a5547ee4366927a6cef0bb462e930dc172e3432fd6288e5252b0b826"
+    },
+    "maps/terrain/tiles/r4-c5.png": {
+      "bytes": 656358,
+      "sha256": "2592c0f3ef86fc2194451aedb8eb4452702ff0df407003ef09576209ce70b81d"
+    },
+    "maps/physical-rivers.json": {
+      "bytes": 6050875,
+      "sha256": "fbabf348b20a127a56934d7455c113441fc031f5db8e81e25bdbdca8f55f359d"
+    },
+    "maps/world-regions.json": {
+      "bytes": 15553,
+      "sha256": "7cbb460d7393d854f58a3c76b611266c51daee93db89937842b0e3944385644b"
+    },
+    "art/miniature-world-v2.json": {
+      "bytes": 1893,
+      "sha256": "7be6920e95573e3ddc724ae6f5303645bd47c2ce9d14fbf2c56cfb0bbc6a43e4"
+    },
+    "art/miniature-world-v2.png": {
+      "bytes": 2070247,
+      "sha256": "23b17ed4ecce5451685f441b31575c4b7af79a523250146a8c6778db70da962a"
+    },
+    "maps/regions/BRA.json": {
+      "bytes": 1007721,
+      "sha256": "4c9f120f1db70658253c771ec575c9eb98c80e6d44945d5a41b75a187017bf3c"
+    }
+  }
+}

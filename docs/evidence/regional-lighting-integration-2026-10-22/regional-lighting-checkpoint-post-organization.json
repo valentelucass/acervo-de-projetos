@@ -1,0 +1,603 @@
+{
+  "capturedAtUtc": "2026-10-22T19:58:11.8908906Z",
+  "scope": "Phase2 source organization; verifies bytes against organizer manifest, not behavioral equivalence",
+  "verified": 85,
+  "failures": 0,
+  "files": [
+    {
+      "from": "frontend/src/app/app.tsx",
+      "to": "frontend/src/app/app.tsx",
+      "expectedSha256": "3cbaf1c814154dd348370629b8af4dc893e1df856511d6013cbea6a45f043a6d",
+      "actualSha256": "3cbaf1c814154dd348370629b8af4dc893e1df856511d6013cbea6a45f043a6d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/audio/geography-adapter.test.ts",
+      "to": "frontend/src/audio/geography-adapter.test.ts",
+      "expectedSha256": "68baa6d688322ecc9031e83a805648e7a2a1a00591d2389318e38ba5397cebad",
+      "actualSha256": "68baa6d688322ecc9031e83a805648e7a2a1a00591d2389318e38ba5397cebad",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/audio/geography-adapter.ts",
+      "to": "frontend/src/audio/geography-adapter.ts",
+      "expectedSha256": "cd9b363f7d9c1fe88d4599d8106a922b025b2bec94493a83137354a59abc7570",
+      "actualSha256": "cd9b363f7d9c1fe88d4599d8106a922b025b2bec94493a83137354a59abc7570",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/audio/visual-frame.test.ts",
+      "to": "frontend/src/audio/visual-frame.test.ts",
+      "expectedSha256": "f3e0ad755dae7f0559b3549732bfc1f0e915f621032c3122d2f9baa26ab30ff3",
+      "actualSha256": "f3e0ad755dae7f0559b3549732bfc1f0e915f621032c3122d2f9baa26ab30ff3",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-light-geometry.test.ts",
+      "to": "frontend/src/features/map/lighting/city-light-geometry.test.ts",
+      "expectedSha256": "7ad426bd081649a37ae4b0ede9cf253331675ffae1c0fe5b64d2cf5c9a675afe",
+      "actualSha256": "7ad426bd081649a37ae4b0ede9cf253331675ffae1c0fe5b64d2cf5c9a675afe",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-light-geometry.ts",
+      "to": "frontend/src/features/map/lighting/city-light-geometry.ts",
+      "expectedSha256": "5fb6d5a30792820f03f6150a0b0bcaee865db4e39e71199f2d7e8b0a1f093278",
+      "actualSha256": "5fb6d5a30792820f03f6150a0b0bcaee865db4e39e71199f2d7e8b0a1f093278",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-locality-lights.test.ts",
+      "to": "frontend/src/features/map/lighting/city-locality-lights.test.ts",
+      "expectedSha256": "a1e1c9a103bbaa15f9228c97d36d22429484dbd4c2788af56916b8ed3e63e4f4",
+      "actualSha256": "a1e1c9a103bbaa15f9228c97d36d22429484dbd4c2788af56916b8ed3e63e4f4",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-locality-lights.ts",
+      "to": "frontend/src/features/map/lighting/city-locality-lights.ts",
+      "expectedSha256": "60654e2569a788913a58382ac6d7fe1e4c67720556a20c7c61c720d76dc4bba2",
+      "actualSha256": "60654e2569a788913a58382ac6d7fe1e4c67720556a20c7c61c720d76dc4bba2",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-locality-night.test.ts",
+      "to": "frontend/src/features/map/lighting/city-locality-night.test.ts",
+      "expectedSha256": "de16bcd50137b57a500e117e65a2d7c88fbf2a2c7a1806b884286af1354dd488",
+      "actualSha256": "de16bcd50137b57a500e117e65a2d7c88fbf2a2c7a1806b884286af1354dd488",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-night-layer.test.ts",
+      "to": "frontend/src/features/map/lighting/city-night-layer.test.ts",
+      "expectedSha256": "48b919b82f8e19add118ebd5d105f8a83c10cfde912bbd6690879d616536dcca",
+      "actualSha256": "48b919b82f8e19add118ebd5d105f8a83c10cfde912bbd6690879d616536dcca",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-night-layer.ts",
+      "to": "frontend/src/features/map/lighting/city-night-layer.ts",
+      "expectedSha256": "2b4067b6a58813ed194ef14ddba7b46cc16fafbbd0214e61360b89771067dc28",
+      "actualSha256": "2b4067b6a58813ed194ef14ddba7b46cc16fafbbd0214e61360b89771067dc28",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-street-light-geometry.test.ts",
+      "to": "frontend/src/features/map/lighting/city-street-light-geometry.test.ts",
+      "expectedSha256": "2076c359a739b9d4249944164516100989513a4413d60faff2d9bc3ef00285b8",
+      "actualSha256": "2076c359a739b9d4249944164516100989513a4413d60faff2d9bc3ef00285b8",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/city-street-light-geometry.ts",
+      "to": "frontend/src/features/map/lighting/city-street-light-geometry.ts",
+      "expectedSha256": "ad15e7600dabde959af324f554c65a9e0e17137a5f39ea110b1f4ba4b75b6437",
+      "actualSha256": "ad15e7600dabde959af324f554c65a9e0e17137a5f39ea110b1f4ba4b75b6437",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/coastal-sample-layer.test.ts",
+      "to": "frontend/src/features/map/urban/coastal-sample-layer.test.ts",
+      "expectedSha256": "dc1583fa207eeb8e96ffd8415e7beca009eeef33786cd6c86f9f34332e234c7b",
+      "actualSha256": "dc1583fa207eeb8e96ffd8415e7beca009eeef33786cd6c86f9f34332e234c7b",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/coastal-sample-layer.ts",
+      "to": "frontend/src/features/map/urban/coastal-sample-layer.ts",
+      "expectedSha256": "279d19f11b15b235690bddd1e9a5d73a70366d8c54b0f1ba11e59f20932d698d",
+      "actualSha256": "279d19f11b15b235690bddd1e9a5d73a70366d8c54b0f1ba11e59f20932d698d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/day-night-layer.test.ts",
+      "to": "frontend/src/features/map/lighting/day-night-layer.test.ts",
+      "expectedSha256": "c46c0f7e0676fa2936220d908027ae3b95499b707d185d7b303eb70f17d3ab83",
+      "actualSha256": "c46c0f7e0676fa2936220d908027ae3b95499b707d185d7b303eb70f17d3ab83",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/day-night-layer.ts",
+      "to": "frontend/src/features/map/lighting/day-night-layer.ts",
+      "expectedSha256": "559743185b5ad389f7966ef222a1944e02b2efeb5f473f2c58cf9bb77d360c3c",
+      "actualSha256": "559743185b5ad389f7966ef222a1944e02b2efeb5f473f2c58cf9bb77d360c3c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/features/countries/regional-indicators.ts",
+      "to": "frontend/src/features/countries/regional-indicators.ts",
+      "expectedSha256": "7b866095c48b53722333621abc916ea42d056d30d19670b4b7ca2034c10b880e",
+      "actualSha256": "7b866095c48b53722333621abc916ea42d056d30d19670b4b7ca2034c10b880e",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-balance-style.test.ts",
+      "to": "frontend/src/features/map/materials/map-balance-style.test.ts",
+      "expectedSha256": "46dc11c65a3dcc5fcc9166e396f564cb3f517252a3128d633b92f6ed2f7a7f52",
+      "actualSha256": "46dc11c65a3dcc5fcc9166e396f564cb3f517252a3128d633b92f6ed2f7a7f52",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-balance-style.ts",
+      "to": "frontend/src/features/map/materials/map-balance-style.ts",
+      "expectedSha256": "a22cc0f624e89abc73b66e7ed56e72f4e3a923d4f33aa3cf950e921d88890b1f",
+      "actualSha256": "a22cc0f624e89abc73b66e7ed56e72f4e3a923d4f33aa3cf950e921d88890b1f",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-camera.test.ts",
+      "to": "frontend/src/features/map/rendering/map-camera.test.ts",
+      "expectedSha256": "a28f8a2aa401e097f3a2a0ad46ee1e2f76bec0a99b88f5dc9322efd83e31ad5a",
+      "actualSha256": "a28f8a2aa401e097f3a2a0ad46ee1e2f76bec0a99b88f5dc9322efd83e31ad5a",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-camera.ts",
+      "to": "frontend/src/features/map/rendering/map-camera.ts",
+      "expectedSha256": "689b57b14f1ecfa3adba00402a835f443d047a2b132d8f04d231e0bb3d2d6713",
+      "actualSha256": "689b57b14f1ecfa3adba00402a835f443d047a2b132d8f04d231e0bb3d2d6713",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-geometry.test.ts",
+      "to": "frontend/src/features/map/geography/map-geometry.test.ts",
+      "expectedSha256": "b2d41db41b4e6f8b492079c77adb48d6f4a9f184443936b0058380d2be70fe40",
+      "actualSha256": "b2d41db41b4e6f8b492079c77adb48d6f4a9f184443936b0058380d2be70fe40",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-geometry.ts",
+      "to": "frontend/src/features/map/geography/map-geometry.ts",
+      "expectedSha256": "c7e791b7ca6ff06284dcb484395161495823ba83d073c695103325e0b10717f6",
+      "actualSha256": "c7e791b7ca6ff06284dcb484395161495823ba83d073c695103325e0b10717f6",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-material-filter.test.ts",
+      "to": "frontend/src/features/map/materials/map-material-filter.test.ts",
+      "expectedSha256": "c63542c7532fa3a984551100e57edcd246292f08720710d5182c76e16e4d4b3b",
+      "actualSha256": "c63542c7532fa3a984551100e57edcd246292f08720710d5182c76e16e4d4b3b",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-material-filter.ts",
+      "to": "frontend/src/features/map/materials/map-material-filter.ts",
+      "expectedSha256": "9cd393c6146d2d656c17431f48c970fef8c5d186145a0fe83f03e6f5014491d5",
+      "actualSha256": "9cd393c6146d2d656c17431f48c970fef8c5d186145a0fe83f03e6f5014491d5",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-preferences.test.ts",
+      "to": "frontend/src/features/map/presentation/map-preferences.test.ts",
+      "expectedSha256": "354315b0da026590d6a6ca650890ab17462724af1da8cb535ecf7c46ebe16c79",
+      "actualSha256": "354315b0da026590d6a6ca650890ab17462724af1da8cb535ecf7c46ebe16c79",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-preferences.ts",
+      "to": "frontend/src/features/map/presentation/map-preferences.ts",
+      "expectedSha256": "4c3199a2da875479db3dd9e742d22e34a3f5033e376629e9f4566321e1bb5a2d",
+      "actualSha256": "4c3199a2da875479db3dd9e742d22e34a3f5033e376629e9f4566321e1bb5a2d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-presentation-menu.css",
+      "to": "frontend/src/features/map/presentation/map-presentation-menu.css",
+      "expectedSha256": "9fbb11c8492de94ad2328fd44bd3c8ec4221838b690cae2c83594f6fc4f20e73",
+      "actualSha256": "9fbb11c8492de94ad2328fd44bd3c8ec4221838b690cae2c83594f6fc4f20e73",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-presentation-menu.tsx",
+      "to": "frontend/src/features/map/presentation/map-presentation-menu.tsx",
+      "expectedSha256": "de0a3d8cb0affc23ff51925e668b7475750f394b55acba2236b49013197156c0",
+      "actualSha256": "de0a3d8cb0affc23ff51925e668b7475750f394b55acba2236b49013197156c0",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-view.tsx",
+      "to": "frontend/src/features/map/map-view.tsx",
+      "expectedSha256": "962e570424375d30a8531ae1c3311da04710d311e09ca5a93704775445ff969c",
+      "actualSha256": "962e570424375d30a8531ae1c3311da04710d311e09ca5a93704775445ff969c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-visual-clock.test.ts",
+      "to": "frontend/src/features/map/presentation/map-visual-clock.test.ts",
+      "expectedSha256": "d966c1e306451f6c7243219345f579c8ff3ab2ba107e25bb65bde1518f95195d",
+      "actualSha256": "d966c1e306451f6c7243219345f579c8ff3ab2ba107e25bb65bde1518f95195d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-visual-clock.ts",
+      "to": "frontend/src/features/map/presentation/map-visual-clock.ts",
+      "expectedSha256": "932903aa2d280a1ae3dd8d90c17c28c67f1ae49c67764d4c37cf28de21db3d56",
+      "actualSha256": "932903aa2d280a1ae3dd8d90c17c28c67f1ae49c67764d4c37cf28de21db3d56",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-visual-presets.test.ts",
+      "to": "frontend/src/features/map/presentation/map-visual-presets.test.ts",
+      "expectedSha256": "d4868281745d2ae18a9f1b3b6fec2fd5559ae27f7bea02730159be7efd5628d3",
+      "actualSha256": "d4868281745d2ae18a9f1b3b6fec2fd5559ae27f7bea02730159be7efd5628d3",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-visual-presets.ts",
+      "to": "frontend/src/features/map/presentation/map-visual-presets.ts",
+      "expectedSha256": "a6eaf4fce29dd3aacbdab3dd117fede56e6d391326efc0e93938860880736231",
+      "actualSha256": "a6eaf4fce29dd3aacbdab3dd117fede56e6d391326efc0e93938860880736231",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/map-visual-types.ts",
+      "to": "frontend/src/features/map/presentation/map-visual-types.ts",
+      "expectedSha256": "534aa9295450c217dbe82365495f0f5f06a10a88b7b778ee1a882931fb7b2e92",
+      "actualSha256": "534aa9295450c217dbe82365495f0f5f06a10a88b7b778ee1a882931fb7b2e92",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/national-map-colors.test.ts",
+      "to": "frontend/src/features/map/materials/national-map-colors.test.ts",
+      "expectedSha256": "89528242c1b70926a3bbada8df9728bc3e7dd9aa779841e1619a2877b094dc17",
+      "actualSha256": "89528242c1b70926a3bbada8df9728bc3e7dd9aa779841e1619a2877b094dc17",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/national-map-colors.ts",
+      "to": "frontend/src/features/map/materials/national-map-colors.ts",
+      "expectedSha256": "84222278542fcc5c839c6c2d1989f3aaa80b228817b4d7b62045316744fdfc98",
+      "actualSha256": "84222278542fcc5c839c6c2d1989f3aaa80b228817b4d7b62045316744fdfc98",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/national-theme-filter.test.ts",
+      "to": "frontend/src/features/map/materials/national-theme-filter.test.ts",
+      "expectedSha256": "c02b5ae523fae16afe0736f74573916c9b3cdcec770128daf816b4225e18387c",
+      "actualSha256": "c02b5ae523fae16afe0736f74573916c9b3cdcec770128daf816b4225e18387c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/national-theme-filter.ts",
+      "to": "frontend/src/features/map/materials/national-theme-filter.ts",
+      "expectedSha256": "3964dc3d53ba3f5cd1b9de9921a4373b2e90a24609e43460b2b2941ea06ba89d",
+      "actualSha256": "3964dc3d53ba3f5cd1b9de9921a4373b2e90a24609e43460b2b2941ea06ba89d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/physical-geography-regional.test.ts",
+      "to": "frontend/src/features/map/geography/physical-geography-regional.test.ts",
+      "expectedSha256": "3a3c86a223e028a905fd71ced81d40c7949ed6e45c22c8815add8de6fc1be6dc",
+      "actualSha256": "3a3c86a223e028a905fd71ced81d40c7949ed6e45c22c8815add8de6fc1be6dc",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/physical-geography.test.ts",
+      "to": "frontend/src/features/map/geography/physical-geography.test.ts",
+      "expectedSha256": "3afe1f4ab2ca442b83b573526366e4bb34de91b4e9a7b9f29069bd5f76370d28",
+      "actualSha256": "3afe1f4ab2ca442b83b573526366e4bb34de91b4e9a7b9f29069bd5f76370d28",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/physical-geography.ts",
+      "to": "frontend/src/features/map/geography/physical-geography.ts",
+      "expectedSha256": "c5c959f652e11964e7a7f0514565fbba61604c9e24b802b6c55db347c8eb6fdc",
+      "actualSha256": "c5c959f652e11964e7a7f0514565fbba61604c9e24b802b6c55db347c8eb6fdc",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/physical-light-mask.test.ts",
+      "to": "frontend/src/features/map/lighting/physical-light-mask.test.ts",
+      "expectedSha256": "1e4e4128dfb9ea0152c5e3db99ceb513dff069b766b2eca8220a023f2dd5610c",
+      "actualSha256": "1e4e4128dfb9ea0152c5e3db99ceb513dff069b766b2eca8220a023f2dd5610c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/physical-light-mask.ts",
+      "to": "frontend/src/features/map/lighting/physical-light-mask.ts",
+      "expectedSha256": "b191816c8bd94ed8a8c69dc577be28b8bd19048bbac33e5efc83ae570e609e93",
+      "actualSha256": "b191816c8bd94ed8a8c69dc577be28b8bd19048bbac33e5efc83ae570e609e93",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/pixel-city-layer.test.ts",
+      "to": "frontend/src/features/map/urban/pixel-city-layer.test.ts",
+      "expectedSha256": "67dd16e07f9c21c8f7e816cffd03ae948bd104d3f1133c1cc810968dc7992040",
+      "actualSha256": "67dd16e07f9c21c8f7e816cffd03ae948bd104d3f1133c1cc810968dc7992040",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/pixel-city-layer.ts",
+      "to": "frontend/src/features/map/urban/pixel-city-layer.ts",
+      "expectedSha256": "a8dc4edde02f5a4b60a7038d974ccc95aabc73f5e078663c1e72a683ff2ec166",
+      "actualSha256": "a8dc4edde02f5a4b60a7038d974ccc95aabc73f5e078663c1e72a683ff2ec166",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/pixel-world-geometry.test.ts",
+      "to": "frontend/src/features/map/geography/pixel-world-geometry.test.ts",
+      "expectedSha256": "3a69e36e1dde82655ac5790e1f6a9cd1b05a4942903743772f5910f0abcbf482",
+      "actualSha256": "3a69e36e1dde82655ac5790e1f6a9cd1b05a4942903743772f5910f0abcbf482",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/pixel-world-geometry.ts",
+      "to": "frontend/src/features/map/geography/pixel-world-geometry.ts",
+      "expectedSha256": "fd9ec959981880331b73a82a4991935d559fbca3d5f9198b06fa8adceee9d1ac",
+      "actualSha256": "fd9ec959981880331b73a82a4991935d559fbca3d5f9198b06fa8adceee9d1ac",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/pixel-world-layer.ts",
+      "to": "frontend/src/features/map/rendering/pixel-world-layer.ts",
+      "expectedSha256": "118f950bd23701b371c4e45105de4c1b7e8ba9b990fde3d41cb5dcae57d42454",
+      "actualSha256": "118f950bd23701b371c4e45105de4c1b7e8ba9b990fde3d41cb5dcae57d42454",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/regional-light-layer.test.ts",
+      "to": "frontend/src/features/map/lighting/regional-light-layer.test.ts",
+      "expectedSha256": "8500dd9f566750e598f48b6d28b19a52af3089b65c100ff45246f37eec2b759c",
+      "actualSha256": "8500dd9f566750e598f48b6d28b19a52af3089b65c100ff45246f37eec2b759c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/regional-light-layer.ts",
+      "to": "frontend/src/features/map/lighting/regional-light-layer.ts",
+      "expectedSha256": "d8043785b66fc0132e65bb23aef14c336ba7fed217b262e6a70535cfc1c1f3c5",
+      "actualSha256": "d8043785b66fc0132e65bb23aef14c336ba7fed217b262e6a70535cfc1c1f3c5",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/regional-night-light-source.test.ts",
+      "to": "frontend/src/features/map/lighting/regional-night-light-source.test.ts",
+      "expectedSha256": "a8e27651552f3921c0b594952606ee9f852c246396cb104d3d31d2534d4b406d",
+      "actualSha256": "a8e27651552f3921c0b594952606ee9f852c246396cb104d3d31d2534d4b406d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/regional-night-light-source.ts",
+      "to": "frontend/src/features/map/lighting/regional-night-light-source.ts",
+      "expectedSha256": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07",
+      "actualSha256": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/selected-border-paths.test.ts",
+      "to": "frontend/src/features/map/rendering/selected-border-paths.test.ts",
+      "expectedSha256": "e51530e6886202f3aba4e0a128d8615ca845453442b69d7f967748472276bc5a",
+      "actualSha256": "e51530e6886202f3aba4e0a128d8615ca845453442b69d7f967748472276bc5a",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/selected-border-paths.ts",
+      "to": "frontend/src/features/map/rendering/selected-border-paths.ts",
+      "expectedSha256": "0b94d4ce6e33d5ea4a6a34aefe27bf19fc1a84237e325d08f0f90d1b2708a4ab",
+      "actualSha256": "0b94d4ce6e33d5ea4a6a34aefe27bf19fc1a84237e325d08f0f90d1b2708a4ab",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/selected-country-border.test.ts",
+      "to": "frontend/src/features/map/rendering/selected-country-border.test.ts",
+      "expectedSha256": "9a98681e3bace59caeb8e991aca1304a95d0b8089321375d30659ec7ecaff3c7",
+      "actualSha256": "9a98681e3bace59caeb8e991aca1304a95d0b8089321375d30659ec7ecaff3c7",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/selected-country-border.ts",
+      "to": "frontend/src/features/map/rendering/selected-country-border.ts",
+      "expectedSha256": "de45e40edc908034786b37a5f47e3446fe85fa8d25b6ffd2a7bb2d837894284b",
+      "actualSha256": "de45e40edc908034786b37a5f47e3446fe85fa8d25b6ffd2a7bb2d837894284b",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/street-night-layer.test.ts",
+      "to": "frontend/src/features/map/lighting/street-night-layer.test.ts",
+      "expectedSha256": "573b6d021f45b5e4e3d9182cb0dbcf72ebd241b15e4a452d11639f657023f15c",
+      "actualSha256": "573b6d021f45b5e4e3d9182cb0dbcf72ebd241b15e4a452d11639f657023f15c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/street-night-layer.ts",
+      "to": "frontend/src/features/map/lighting/street-night-layer.ts",
+      "expectedSha256": "c156764017bcc1ac60b09f40fca9100bf56d45ead53f29e1f4ea762da25bfe26",
+      "actualSha256": "c156764017bcc1ac60b09f40fca9100bf56d45ead53f29e1f4ea762da25bfe26",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/terrain-land-palette.test.ts",
+      "to": "frontend/src/features/map/materials/terrain-land-palette.test.ts",
+      "expectedSha256": "d25b99313f135e856f6983c0db96baae028cffe25edf56ce0d135080be73760d",
+      "actualSha256": "d25b99313f135e856f6983c0db96baae028cffe25edf56ce0d135080be73760d",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/terrain-land-palette.ts",
+      "to": "frontend/src/features/map/materials/terrain-land-palette.ts",
+      "expectedSha256": "a8a8582daabba3d46b9bd0d15bf93e298322847d048a1e1a3891fc665feb284e",
+      "actualSha256": "a8a8582daabba3d46b9bd0d15bf93e298322847d048a1e1a3891fc665feb284e",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/terrain-paint-reference.test.ts",
+      "to": "frontend/src/features/map/materials/terrain-paint-reference.test.ts",
+      "expectedSha256": "2e0c1ee049c837990f9f8aeb559ddcf72bb58238aaf8f9855894152ab81f98ce",
+      "actualSha256": "2e0c1ee049c837990f9f8aeb559ddcf72bb58238aaf8f9855894152ab81f98ce",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/terrain-paint-reference.ts",
+      "to": "frontend/src/features/map/materials/terrain-paint-reference.ts",
+      "expectedSha256": "2de6615e1fe1549b2af9c3a00e977c8a3ae9d0e10b2ac4b05a0a958d2c46d343",
+      "actualSha256": "2de6615e1fe1549b2af9c3a00e977c8a3ae9d0e10b2ac4b05a0a958d2c46d343",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-geometry.test.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-geometry.test.ts",
+      "expectedSha256": "070ac582a25c4341c85aacca83f8a331535ae911e7bad084f802241f4797cb09",
+      "actualSha256": "070ac582a25c4341c85aacca83f8a331535ae911e7bad084f802241f4797cb09",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-geometry.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-geometry.ts",
+      "expectedSha256": "6463b958285146bf8f925f5ebd7750338cb6f39c27feb7ded281d4cc4f2cd2d1",
+      "actualSha256": "6463b958285146bf8f925f5ebd7750338cb6f39c27feb7ded281d4cc4f2cd2d1",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-layer.test.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-layer.test.ts",
+      "expectedSha256": "eabca91d7062a12967e14a0b3e8b1702475c0731ebc64b8723b4066f811911cf",
+      "actualSha256": "eabca91d7062a12967e14a0b3e8b1702475c0731ebc64b8723b4066f811911cf",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-layer.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-layer.ts",
+      "expectedSha256": "792a9459ea9ec88b189a2c32a6bd9042fbaf90d1904bfa147ae988ee918bcaee",
+      "actualSha256": "792a9459ea9ec88b189a2c32a6bd9042fbaf90d1904bfa147ae988ee918bcaee",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-preparation.test.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-preparation.test.ts",
+      "expectedSha256": "61ff111a83be4ac03890f472c59980071edb2fab054cddac7fc365a6bae8622a",
+      "actualSha256": "61ff111a83be4ac03890f472c59980071edb2fab054cddac7fc365a6bae8622a",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-ground-preparation.ts",
+      "to": "frontend/src/features/map/urban/urban-ground-preparation.ts",
+      "expectedSha256": "39d8500088523c7134bc8018debe2ad09ae71f83d32a87d2e408c93571352139",
+      "actualSha256": "39d8500088523c7134bc8018debe2ad09ae71f83d32a87d2e408c93571352139",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-layout.test.ts",
+      "to": "frontend/src/features/map/urban/urban-layout.test.ts",
+      "expectedSha256": "8334e6d63c4e602879add071ad7992bbb640a7f74b8f3571ce85abb44806ece4",
+      "actualSha256": "8334e6d63c4e602879add071ad7992bbb640a7f74b8f3571ce85abb44806ece4",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-layout.ts",
+      "to": "frontend/src/features/map/urban/urban-layout.ts",
+      "expectedSha256": "0e2fd9e12499ef1912b967306c9d0fb4a84ef1c1bf3f588db31448620d448c1c",
+      "actualSha256": "0e2fd9e12499ef1912b967306c9d0fb4a84ef1c1bf3f588db31448620d448c1c",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-smoke-geometry.test.ts",
+      "to": "frontend/src/features/map/animation/urban-smoke-geometry.test.ts",
+      "expectedSha256": "d7dbe4e0aa846f6a87e812e89ca1ea3ba2ea1d07e18bfa5b9e27967637f19987",
+      "actualSha256": "d7dbe4e0aa846f6a87e812e89ca1ea3ba2ea1d07e18bfa5b9e27967637f19987",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-smoke-geometry.ts",
+      "to": "frontend/src/features/map/animation/urban-smoke-geometry.ts",
+      "expectedSha256": "2670c00f672373a5fe15a433975cbf847586a9d31d1c8d4f627a8e9e99e71463",
+      "actualSha256": "2670c00f672373a5fe15a433975cbf847586a9d31d1c8d4f627a8e9e99e71463",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/urban-smoke-layer.ts",
+      "to": "frontend/src/features/map/animation/urban-smoke-layer.ts",
+      "expectedSha256": "8672fe11b11b16a5943c1b91ae85cc65cce3eb7c7bd71db7d2a0f195945d6950",
+      "actualSha256": "8672fe11b11b16a5943c1b91ae85cc65cce3eb7c7bd71db7d2a0f195945d6950",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/visual-cycle.test.ts",
+      "to": "frontend/src/features/map/presentation/visual-cycle.test.ts",
+      "expectedSha256": "ff47b0441711e8769ad75d819fcda9c8471da4ff2f00c0acfa2bc5a2f5fe25a3",
+      "actualSha256": "ff47b0441711e8769ad75d819fcda9c8471da4ff2f00c0acfa2bc5a2f5fe25a3",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/visual-cycle.ts",
+      "to": "frontend/src/features/map/presentation/visual-cycle.ts",
+      "expectedSha256": "3946f39635cba097e9634e2aa7f9be2dc3d1683f6e4d2a3a9b6ef27ef79f063b",
+      "actualSha256": "3946f39635cba097e9634e2aa7f9be2dc3d1683f6e4d2a3a9b6ef27ef79f063b",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-cloud-geometry.test.ts",
+      "to": "frontend/src/features/map/animation/world-cloud-geometry.test.ts",
+      "expectedSha256": "b82e554c7db4df6e81610c200f19118097122c322079efc3c9cc17a0d620d999",
+      "actualSha256": "b82e554c7db4df6e81610c200f19118097122c322079efc3c9cc17a0d620d999",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-cloud-geometry.ts",
+      "to": "frontend/src/features/map/animation/world-cloud-geometry.ts",
+      "expectedSha256": "e006c771b8ac8df747b7a0c432ae2fc84f232becf9f0e1201f420d8e6e7e0a4b",
+      "actualSha256": "e006c771b8ac8df747b7a0c432ae2fc84f232becf9f0e1201f420d8e6e7e0a4b",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-cloud-layer.test.ts",
+      "to": "frontend/src/features/map/animation/world-cloud-layer.test.ts",
+      "expectedSha256": "9762a46cc204a325b22903dd5f67294b54fa088f2f1ffee8a92a52a6473d68a9",
+      "actualSha256": "9762a46cc204a325b22903dd5f67294b54fa088f2f1ffee8a92a52a6473d68a9",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-cloud-layer.ts",
+      "to": "frontend/src/features/map/animation/world-cloud-layer.ts",
+      "expectedSha256": "d01ca638b1d36975fc137b326e82339f79c7ab6c4ba0851120b236a698018200",
+      "actualSha256": "d01ca638b1d36975fc137b326e82339f79c7ab6c4ba0851120b236a698018200",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-scale-coverage.test.ts",
+      "to": "frontend/src/features/map/rendering/world-scale-coverage.test.ts",
+      "expectedSha256": "6832415729410882eaec6be81fd99ecedb1d038b14d3ffbdcf287b5bd8b8f487",
+      "actualSha256": "6832415729410882eaec6be81fd99ecedb1d038b14d3ffbdcf287b5bd8b8f487",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-scale-coverage.ts",
+      "to": "frontend/src/features/map/rendering/world-scale-coverage.ts",
+      "expectedSha256": "73ee7adc9217b3eb81a6942ae85c811065d872d244d3b0e3bce6f8c2289fb1f4",
+      "actualSha256": "73ee7adc9217b3eb81a6942ae85c811065d872d244d3b0e3bce6f8c2289fb1f4",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-scale-transition.test.ts",
+      "to": "frontend/src/features/map/rendering/world-scale-transition.test.ts",
+      "expectedSha256": "565974d093fbfc8f63bd1d2959d36e05704d9bec4eedc72a33f77c7d91554cf9",
+      "actualSha256": "565974d093fbfc8f63bd1d2959d36e05704d9bec4eedc72a33f77c7d91554cf9",
+      "matches": true
+    },
+    {
+      "from": "frontend/src/world-scale-transition.ts",
+      "to": "frontend/src/features/map/rendering/world-scale-transition.ts",
+      "expectedSha256": "fcab9a3b8555ee69b1ea5554d85673c745057a1478f3d97b90cf20a554f89cec",
+      "actualSha256": "fcab9a3b8555ee69b1ea5554d85673c745057a1478f3d97b90cf20a554f89cec",
+      "matches": true
+    }
+  ]
+}

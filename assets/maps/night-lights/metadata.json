@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "id": "black-marble-2016-grid",
+  "sourceYear": 2016,
+  "sourceRecordedDate": "2026-10-22",
+  "source": {
+    "title": "NASA Earth at Night / Black Marble 2016 Grayscale",
+    "page": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144897/BlackMarble_2016_01deg_gray_geo.tif",
+    "sha256": "35fd04c07eb69605e037ecca8f7ce43442a4a109bcac3a84df713661455c1ec8",
+    "bytes": 856529,
+    "width": 3600,
+    "height": 1800,
+    "rgbChannelsEqual": true,
+    "sampleType": "uint8 display intensity, not calibrated radiance",
+    "crs": "EPSG:4326",
+    "rasterType": "PixelIsArea",
+    "bounds": [
+      -180,
+      -90,
+      180,
+      90
+    ],
+    "pixelScaleDegrees": [
+      0.1,
+      0.1
+    ],
+    "pixelTiepoint": [
+      -180,
+      90
+    ],
+    "nonzeroPixels": 282740
+  },
+  "attribution": "Source material: NASA Earth Observatory, Black Marble 2016; imagery by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC. Atlas of Influence derived grid and presentation; no NASA endorsement.",
+  "rights": {
+    "label": "NASA media usage guidelines",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "reviewedDate": "2026-10-22",
+    "summary": "NASA permits factual educational/informational use subject to its media guidelines and credit. Preserve third-party notices when present. No NASA insignia, logo, endorsement or claim of approval. No separate third-party copyright notice was found for this source."
+  },
+  "derivation": {
+    "method": "Use R after verifying R=G=B; arithmetic mean of non-overlapping 10x10 source pixels; round half up to uint8.",
+    "sourceToGridFactor": [
+      10,
+      10
+    ],
+    "transform": "No gamma, contrast stretch, gain, smoothing, source-value threshold, synthetic city weighting or terrain composite.",
+    "zeroPolicy": "An all-zero source block remains exactly zero. Values below 0.5 round to zero. A zero sample is absence of displayed source intensity, not a missing-observation classification."
+  },
+  "grid": {
+    "width": 360,
+    "height": 180,
+    "bounds": [
+      -180,
+      -90,
+      180,
+      90
+    ],
+    "crs": "EPSG:4326",
+    "rowOrder": "north-to-south",
+    "columnOrder": "west-to-east",
+    "cellSizeDegrees": [
+      1,
+      1
+    ],
+    "firstCellCenter": [
+      -179.5,
+      89.5
+    ],
+    "lastCellCenter": [
+      179.5,
+      -89.5
+    ],
+    "index": "y * 360 + x",
+    "uv": "u=(longitude+180)/360; v=(90-latitude)/180; values[y*360+x] is centered at ((x+0.5)/360,(y+0.5)/180).",
+    "encoding": "one unsigned byte per cell, row-major, no header; JSON values match .bin exactly",
+    "min": 0,
+    "max": 181,
+    "nonzeroCells": 7347,
+    "cellCount": 64800
+  },
+  "files": {
+    "json": {
+      "path": "black-marble-2016-grid.json",
+      "bytes": 131878,
+      "sha256": "441914862759ef54194dbe58cb2aca85196aeef066ef3c2cf84a704b8272d8b4"
+    },
+    "binary": {
+      "path": "black-marble-2016-grid.bin",
+      "bytes": 64800,
+      "sha256": "ffa002d8ebf1c641bc045352ba28a8edd54ea5f508dedc26aa7f51a6689a5a25"
+    }
+  },
+  "probes": [
+    {
+      "name": "New York",
+      "lon": -74.006,
+      "lat": 40.7128,
+      "x": 105,
+      "y": 49,
+      "value": 137
+    },
+    {
+      "name": "Netherlands",
+      "lon": 5.29,
+      "lat": 52.13,
+      "x": 185,
+      "y": 37,
+      "value": 41
+    },
+    {
+      "name": "Sao Paulo",
+      "lon": -46.6333,
+      "lat": -23.5505,
+      "x": 133,
+      "y": 113,
+      "value": 115
+    },
+    {
+      "name": "Tokyo",
+      "lon": 139.6917,
+      "lat": 35.6895,
+      "x": 319,
+      "y": 54,
+      "value": 113
+    },
+    {
+      "name": "Shanghai",
+      "lon": 121.4737,
+      "lat": 31.2304,
+      "x": 301,
+      "y": 58,
+      "value": 116
+    },
+    {
+      "name": "Sahara interior",
+      "lon": 15,
+      "lat": 24,
+      "x": 195,
+      "y": 66,
+      "value": 0
+    },
+    {
+      "name": "Amazon interior",
+      "lon": -65,
+      "lat": -5,
+      "x": 115,
+      "y": 95,
+      "value": 0
+    },
+    {
+      "name": "North Pacific",
+      "lon": -150,
+      "lat": 20,
+      "x": 30,
+      "y": 70,
+      "value": 0
+    },
+    {
+      "name": "South Atlantic",
+      "lon": -20,
+      "lat": -30,
+      "x": 160,
+      "y": 120,
+      "value": 0
+    }
+  ],
+  "runtimeGuidance": [
+    "Use only as historical visual night-light support, never as current wealth, development, population or a game-state metric.",
+    "Apply the existing vector land/water authority after sampling. A coarse coastal cell can contain both land and ocean, and bilinear interpolation can spread light into nearby water.",
+    "Do not add a global brightness floor. Preserve zero support, clamp latitude and wrap longitude at the antimeridian.",
+    "Regional rendering must fade from zoom 16 to exactly zero at zoom 48; local light remains attached to rendered facades/ports.",
+    "Decode/upload once and reuse; no runtime remote network. The original TIFF is authoring provenance only, not a shipped runtime asset."
+  ]
+}

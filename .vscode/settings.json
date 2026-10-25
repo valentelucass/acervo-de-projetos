@@ -1,0 +1,9 @@
+{
+  "files.eol": "\n",
+  "editor.insertSpaces": true,
+  "cmake.configureOnOpen": false,
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.compileCommands": "${env:LOCALAPPDATA}/AtlasOfInfluence/build/atlas-of-influence/desktop-debug/compile_commands.json",
+  "files.exclude": {"**/node_modules": true, "**/.local": true},
+  "search.exclude": {"**/node_modules": true, "**/dist": true, "**/build": true, "assets/maps/source": true}
+}

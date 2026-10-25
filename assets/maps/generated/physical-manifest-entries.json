@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "replacesIds": [
+    "natural-earth-physical-lakes-10m",
+    "atlas-physical-water",
+    "natural-earth-physical-rivers-lake-centerlines-10m",
+    "atlas-physical-rivers"
+  ],
+  "assets": [
+    {
+      "id": "natural-earth-physical-lakes-10m",
+      "path": "maps/source/physical/ne-10m-lakes.geojson",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_lakes.geojson",
+      "bytes": 5043554,
+      "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9",
+      "version": "Natural Earth repository tag v5.1.2",
+      "license": "public-domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth",
+      "transform": "node tools/prepare-physical-geography.mjs",
+      "limitations": [
+        "10m means 1:10,000,000 cartographic scale, not ten-meter ground resolution",
+        "Generalized, incomplete, fixed historical source; not a cadastral or current shoreline survey",
+        "Seasonal extent and small local reservoirs are not inferred beyond the source geometry"
+      ],
+      "status": "incorporated-through-physical-geography-pipeline"
+    },
+    {
+      "id": "atlas-physical-water",
+      "path": "maps/generated/physical-water.json",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_lakes.geojson",
+      "bytes": 3983447,
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3",
+      "version": "Natural Earth repository tag v5.1.2",
+      "license": "public-domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth",
+      "transform": "node tools/prepare-physical-geography.mjs",
+      "limitations": [
+        "10m means 1:10,000,000 cartographic scale, not ten-meter ground resolution",
+        "Generalized, incomplete, fixed historical source; not a cadastral or current shoreline survey",
+        "Seasonal extent and small local reservoirs are not inferred beyond the source geometry"
+      ],
+      "status": "prepared-local-asset",
+      "deployedPath": "frontend/public/maps/physical-water.json"
+    },
+    {
+      "id": "natural-earth-physical-rivers-lake-centerlines-10m",
+      "path": "maps/source/physical/ne-10m-rivers-lake-centerlines.geojson",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "bytes": 7307743,
+      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+      "version": "Natural Earth repository tag v5.1.2",
+      "license": "public-domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth",
+      "transform": "node tools/prepare-physical-geography.mjs",
+      "limitations": [
+        "10m means 1:10,000,000 cartographic scale, not ten-meter ground resolution",
+        "Generalized, incomplete, fixed historical source; not a cadastral or current shoreline survey",
+        "Centerlines have no authoritative physical width and do not classify land as water"
+      ],
+      "status": "incorporated-through-physical-geography-pipeline"
+    },
+    {
+      "id": "atlas-physical-rivers",
+      "path": "maps/generated/physical-rivers.json",
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "bytes": 6050875,
+      "sha256": "fbabf348b20a127a56934d7455c113441fc031f5db8e81e25bdbdca8f55f359d",
+      "version": "Natural Earth repository tag v5.1.2",
+      "license": "public-domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "credit": "Made with Natural Earth",
+      "transform": "node tools/prepare-physical-geography.mjs",
+      "limitations": [
+        "10m means 1:10,000,000 cartographic scale, not ten-meter ground resolution",
+        "Generalized, incomplete, fixed historical source; not a cadastral or current shoreline survey",
+        "Centerlines have no authoritative physical width and do not classify land as water"
+      ],
+      "status": "prepared-local-asset",
+      "deployedPath": "frontend/public/maps/physical-rivers.json"
+    }
+  ]
+}

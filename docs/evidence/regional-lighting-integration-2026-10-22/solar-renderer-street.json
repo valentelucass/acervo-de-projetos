@@ -1,0 +1,714 @@
+{
+  "passed": true,
+  "renderer": {
+    "context": "WebGL2RenderingContext",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "results": [
+    {
+      "name": "Street WebGL applies source opacity once and exact zero removes emission",
+      "passed": true,
+      "details": [
+        {
+          "alpha": 1,
+          "probe": [
+            110,
+            82,
+            48,
+            123
+          ],
+          "pixels": {
+            "positive": 64,
+            "maxAlpha": 123,
+            "sumAlpha": 7872
+          },
+          "oracle": 0.481,
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 1,
+            "materialUpdates": 1,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        },
+        {
+          "alpha": 0.25,
+          "probe": [
+            27,
+            21,
+            12,
+            31
+          ],
+          "pixels": {
+            "positive": 64,
+            "maxAlpha": 31,
+            "sumAlpha": 1984
+          },
+          "oracle": 0.12025,
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 2,
+            "materialUpdates": 1,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        },
+        {
+          "alpha": 0,
+          "probe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pixels": {
+            "positive": 0,
+            "maxAlpha": 0,
+            "sumAlpha": 0
+          },
+          "oracle": 0,
+          "diagnostics": {
+            "selected": 0,
+            "visible": 0,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 3,
+            "materialUpdates": 1,
+            "vertices": 0,
+            "triangles": 0,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Street CPU oracle and fragment agree within one alpha byte",
+      "passed": true,
+      "details": [
+        {
+          "alpha": 1,
+          "probe": [
+            110,
+            82,
+            48,
+            123
+          ],
+          "pixels": {
+            "positive": 64,
+            "maxAlpha": 123,
+            "sumAlpha": 7872
+          },
+          "oracle": 0.481,
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 1,
+            "materialUpdates": 1,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        },
+        {
+          "alpha": 0.25,
+          "probe": [
+            27,
+            21,
+            12,
+            31
+          ],
+          "pixels": {
+            "positive": 64,
+            "maxAlpha": 31,
+            "sumAlpha": 1984
+          },
+          "oracle": 0.12025,
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 2,
+            "materialUpdates": 1,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        },
+        {
+          "alpha": 0,
+          "probe": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pixels": {
+            "positive": 0,
+            "maxAlpha": 0,
+            "sumAlpha": 0
+          },
+          "oracle": 0,
+          "diagnostics": {
+            "selected": 0,
+            "visible": 0,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 3,
+            "materialUpdates": 1,
+            "vertices": 0,
+            "triangles": 0,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 120,
+                "minY": 100,
+                "maxX": 145,
+                "maxY": 112.5
+              },
+              "scale": 32,
+              "zoom": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Street culls before cap and uses one mesh with at most96 quads",
+      "passed": true,
+      "details": {
+        "selected": 96,
+        "visible": 96,
+        "allocated": 96,
+        "maximum": 96,
+        "meshes": 1,
+        "geometryUpdates": 4,
+        "materialUpdates": 1,
+        "vertices": 384,
+        "triangles": 192,
+        "geometryUid": 2,
+        "bufferUids": [
+          3,
+          4,
+          5
+        ],
+        "frame": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.1295277778,
+          "paused": true,
+          "cycleEnabled": true
+        },
+        "view": {
+          "bounds": {
+            "minX": 120,
+            "minY": 100,
+            "maxX": 145,
+            "maxY": 112.5
+          },
+          "scale": 32,
+          "zoom": 8
+        }
+      }
+    },
+    {
+      "name": "Solar ticks change only street uniforms",
+      "passed": true,
+      "details": {
+        "before": {
+          "selected": 1,
+          "visible": 1,
+          "allocated": 96,
+          "maximum": 96,
+          "meshes": 1,
+          "geometryUpdates": 5,
+          "materialUpdates": 1,
+          "vertices": 4,
+          "triangles": 2,
+          "geometryUid": 2,
+          "bufferUids": [
+            3,
+            4,
+            5
+          ],
+          "frame": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.1295277778,
+            "paused": true,
+            "cycleEnabled": true
+          },
+          "view": {
+            "bounds": {
+              "minX": 120,
+              "minY": 100,
+              "maxX": 145,
+              "maxY": 112.5
+            },
+            "scale": 32,
+            "zoom": 8
+          }
+        },
+        "after": {
+          "selected": 1,
+          "visible": 1,
+          "allocated": 96,
+          "maximum": 96,
+          "meshes": 1,
+          "geometryUpdates": 5,
+          "materialUpdates": 100,
+          "vertices": 4,
+          "triangles": 2,
+          "geometryUid": 2,
+          "bufferUids": [
+            3,
+            4,
+            5
+          ],
+          "frame": {
+            "mode": "cidades-ao-anoitecer",
+            "phase01": 0.13051777779999998,
+            "paused": true,
+            "cycleEnabled": true
+          },
+          "view": {
+            "bounds": {
+              "minX": 120,
+              "minY": 100,
+              "maxX": 145,
+              "maxY": 112.5
+            },
+            "scale": 32,
+            "zoom": 8
+          }
+        }
+      }
+    },
+    {
+      "name": "Pan and zoom reuse allocated mesh and buffers",
+      "passed": true,
+      "details": {
+        "selected": 1,
+        "visible": 1,
+        "allocated": 96,
+        "maximum": 96,
+        "meshes": 1,
+        "geometryUpdates": 6,
+        "materialUpdates": 100,
+        "vertices": 4,
+        "triangles": 2,
+        "geometryUid": 2,
+        "bufferUids": [
+          3,
+          4,
+          5
+        ],
+        "frame": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.13051777779999998,
+          "paused": true,
+          "cycleEnabled": true
+        },
+        "view": {
+          "bounds": {
+            "minX": 123.000625,
+            "minY": 102.0003125,
+            "maxX": 143.000625,
+            "maxY": 112.0003125
+          },
+          "scale": 40,
+          "zoom": 10
+        }
+      }
+    },
+    {
+      "name": "Day and Sempre Dia produce no street emission",
+      "passed": true,
+      "details": [
+        {
+          "positive": 0,
+          "maxAlpha": 0,
+          "sumAlpha": 0
+        },
+        {
+          "positive": 0,
+          "maxAlpha": 0,
+          "sumAlpha": 0
+        }
+      ]
+    },
+    {
+      "name": "All three visual modes render streets without camera changes",
+      "passed": true,
+      "details": [
+        {
+          "mode": "atlas-vivo",
+          "probe": [
+            75,
+            55,
+            31,
+            86
+          ],
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 6,
+            "materialUpdates": 104,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "atlas-vivo",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 123.000625,
+                "minY": 102.0003125,
+                "maxX": 143.000625,
+                "maxY": 112.0003125
+              },
+              "scale": 40,
+              "zoom": 10
+            }
+          }
+        },
+        {
+          "mode": "operacoes",
+          "probe": [
+            56,
+            53,
+            44,
+            63
+          ],
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 6,
+            "materialUpdates": 105,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "operacoes",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 123.000625,
+                "minY": 102.0003125,
+                "maxX": 143.000625,
+                "maxY": 112.0003125
+              },
+              "scale": 40,
+              "zoom": 10
+            }
+          }
+        },
+        {
+          "mode": "cidades-ao-anoitecer",
+          "probe": [
+            110,
+            82,
+            48,
+            123
+          ],
+          "diagnostics": {
+            "selected": 1,
+            "visible": 1,
+            "allocated": 96,
+            "maximum": 96,
+            "meshes": 1,
+            "geometryUpdates": 6,
+            "materialUpdates": 106,
+            "vertices": 4,
+            "triangles": 2,
+            "geometryUid": 2,
+            "bufferUids": [
+              3,
+              4,
+              5
+            ],
+            "frame": {
+              "mode": "cidades-ao-anoitecer",
+              "phase01": 0.1295277778,
+              "paused": true,
+              "cycleEnabled": true
+            },
+            "view": {
+              "bounds": {
+                "minX": 123.000625,
+                "minY": 102.0003125,
+                "maxX": 143.000625,
+                "maxY": 112.0003125
+              },
+              "scale": 40,
+              "zoom": 10
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "filename": "solar-renderer-street-night.png",
+      "sha256": "0519bb77daf4e6fc0b2b26205e4fc97fd9a8dd1bdb9f9c8068a9477e3d237ca2",
+      "diagnostics": {
+        "selected": 1,
+        "visible": 1,
+        "allocated": 96,
+        "maximum": 96,
+        "meshes": 1,
+        "geometryUpdates": 6,
+        "materialUpdates": 101,
+        "vertices": 4,
+        "triangles": 2,
+        "geometryUid": 2,
+        "bufferUids": [
+          3,
+          4,
+          5
+        ],
+        "frame": {
+          "mode": "cidades-ao-anoitecer",
+          "phase01": 0.1295277778,
+          "paused": true,
+          "cycleEnabled": true
+        },
+        "view": {
+          "bounds": {
+            "minX": 123.000625,
+            "minY": 102.0003125,
+            "maxX": 143.000625,
+            "maxY": 112.0003125
+          },
+          "scale": 40,
+          "zoom": 10
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Chrome WebGL/ANGLE SwiftShader; no native game or hardware FPS claim.",
+    "Synthetic valid street segments test rendering contract, alpha, culling and cap; real-road source fidelity belongs to the source audit."
+  ],
+  "timestamp": "2026-10-22T19:40:48.028Z",
+  "kind": "street",
+  "errors": [],
+  "warnings": [
+    "[.WebGL-0xa140017ca00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "failed": [],
+  "delivered": {
+    "street.html": {
+      "sha256": "4b1a2ad6b883823c57f7f1c83ad72a8d1dca1fc72b4c64c2729f255c766e14e3",
+      "bytes": 894
+    },
+    "assets/street-mSNtB-Ue.js": {
+      "sha256": "7906b74945f41f26224e651f40005b7843db01628eda7a18a764d1555e8be322",
+      "bytes": 84864
+    },
+    "assets/getTextureBatchBindGroup-BMt4Jz3e.js": {
+      "sha256": "1af1c25cc5adadb7ee8a383a39740d5aa1fcf456255c437cb5e8c0fc24fcec60",
+      "bytes": 1089
+    },
+    "assets/RenderTargetSystem-D8gaqijd.js": {
+      "sha256": "957d1252731111398a33b90d9681befaf785b9bf925cbef1a143619820916a0b",
+      "bytes": 181249
+    },
+    "assets/getTexelRangeRects-lO0b-2xb.js": {
+      "sha256": "b254fdae8cd5af59f63360ad093185cb82345d2fba3d84cb234ae85122d141d4",
+      "bytes": 19233
+    },
+    "assets/canvasUtils-jZ8lI8e4.js": {
+      "sha256": "8355ef9ff9a453bc8cc3d58d21245dd6d610c3ccf17a0e5fe7f71c09b098236e",
+      "bytes": 12905
+    },
+    "assets/WebGLRenderer-aV4aErP4.js": {
+      "sha256": "f17238134a0dc129d2130a34ba9870167d61ed9c3ff241658994233553d5f666",
+      "bytes": 139202
+    },
+    "assets/CanvasPool-CRIAup_o.js": {
+      "sha256": "11c80ab040d7afb1969b92867ed52a3b09856fe2068d75a7a48512a1aecfb0b3",
+      "bytes": 368945
+    },
+    "assets/init-CKWkr6hj.js": {
+      "sha256": "207842d37a26ec4c2b7b1415b96ccf4887d5542857b146ee98cb92e515d8e184",
+      "bytes": 65312
+    },
+    "assets/WebGPURenderer-BodLyoST.js": {
+      "sha256": "ab7723b052999977d5dc95d84415d5334624e7cc59927b14f5ba80d7eb3d62a0",
+      "bytes": 110166
+    },
+    "assets/WebGLRenderer-Ph7ojZkt.js": {
+      "sha256": "206b829778bf3c1c2df6b6bcb02e6b9adea46fd0483e94325fbf434ff460ce3b",
+      "bytes": 66
+    },
+    "assets/init-B9IU1x_5.js": {
+      "sha256": "30df92b77d2f7c9ea59f588c5d9122f6bc6b304a6d2f557ccb8886f4d0156ff0",
+      "bytes": 33203
+    },
+    "assets/browserAll-CLqOg3_B.js": {
+      "sha256": "d84c14fe841c6cce57321214e05b8d65f3ea22860da9cbf2e58910b6c087458e",
+      "bytes": 104519
+    }
+  },
+  "compiledSources": {
+    "map-visual-types.ts": "534aa9295450c217dbe82365495f0f5f06a10a88b7b778ee1a882931fb7b2e92",
+    "map-visual-presets.ts": "a6eaf4fce29dd3aacbdab3dd117fede56e6d391326efc0e93938860880736231",
+    "visual-cycle.ts": "3946f39635cba097e9634e2aa7f9be2dc3d1683f6e4d2a3a9b6ef27ef79f063b",
+    "city-street-light-geometry.ts": "ab9caa5caccbbeae3fa2b78444e5fe7fb851cba1a0c98501b1fb2adaf17c4117",
+    "street-night-layer.ts": "2e6ac53831e991843392a1da2d6d522d6cd410502a25cda1f4183f6465663062"
+  }
+}

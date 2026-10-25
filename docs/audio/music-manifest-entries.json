@@ -1,0 +1,57 @@
+[
+  {
+    "id": "atlas-music-elementary-scott-buckley",
+    "path": "audio/music/elementary-scott-buckley.mp3",
+    "deployedPath": "frontend/public/audio/music/elementary-scott-buckley.mp3",
+    "source": "https://www.scottbuckley.com.au/library/elementary/",
+    "sourceFile": "https://www.scottbuckley.com.au/library/wp-content/uploads/2017/07/sb_elementary.mp3",
+    "version": "Official MP3 and attribution metadata checked 2026-10-22",
+    "bytes": 5472312,
+    "sha256": "4fbdcb27a1412782f6422d1bf6f3544cf88d751c35387daf4b44dff50856cae4",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "'Elementary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "status": "incorporated-source-native-audition-pending",
+    "transform": "None. Byte-identical official MP3; runtime only applies gain and endpoint fades.",
+    "limitations": [
+      "Duration measured from MPEG frame headers, includes codec padding.",
+      "Native WebView2 decoder, listening balance and artistic fit require human audition."
+    ]
+  },
+  {
+    "id": "atlas-music-provenance-json",
+    "path": "audio/music/provenance.json",
+    "deployedPath": "frontend/public/audio/music/provenance.json",
+    "source": "https://www.scottbuckley.com.au/library/elementary/",
+    "version": "Official MP3 and attribution metadata checked 2026-10-22",
+    "bytes": 1446,
+    "sha256": "b3c3823dcdea0646a30bbffb7d7bee5996555bcd19f89ae0a4101616543e0202",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "'Elementary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "status": "incorporated-source-native-audition-pending",
+    "transform": "Project-authored attribution metadata from the primary source",
+    "limitations": [
+      "Duration measured from MPEG frame headers, includes codec padding.",
+      "Native WebView2 decoder, listening balance and artistic fit require human audition."
+    ]
+  },
+  {
+    "id": "atlas-music-credits-txt",
+    "path": "audio/music/credits.txt",
+    "deployedPath": "frontend/public/audio/music/credits.txt",
+    "source": "https://www.scottbuckley.com.au/library/elementary/",
+    "version": "Official MP3 and attribution metadata checked 2026-10-22",
+    "bytes": 405,
+    "sha256": "1dfdb31b755d66823f39429d079f0cb5d82812fdf42af5bb7991af33ef8ac4a1",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "'Elementary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "status": "incorporated-source-native-audition-pending",
+    "transform": "Project-authored attribution metadata from the primary source",
+    "limitations": [
+      "Duration measured from MPEG frame headers, includes codec padding.",
+      "Native WebView2 decoder, listening balance and artistic fit require human audition."
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "id": "atlas-ambient-gull-harbour-henner1964",
+    "path": "audio/gull-harbour-henner1964.mp3",
+    "deployedPath": "frontend/public/audio/gull-harbour-henner1964.mp3",
+    "source": "https://freesound.org/people/henner1964/sounds/699979/",
+    "sourceFile": "https://cdn.freesound.org/previews/699/699979_2337062-hq.mp3",
+    "version": "Public Freesound HQ MP3 delivery copy checked 2026-10-22",
+    "bytes": 336222,
+    "sha256": "c049d03b1b48ad21ac7ecdc9a70fea54e60534efece82685f30e5df9ada64b27",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Seagull — henner1964, Freesound, CC0 1.0. https://freesound.org/people/henner1964/sounds/699979/",
+    "status": "incorporated-in-isolated-audio-module-host-audition-pending",
+    "transform": "None; byte-identical public MP3 copy, original master not acquired",
+    "limitations": [
+      "Artistic ambience; no species or local-fauna accuracy inferred",
+      "Source-reported duration may include codec padding; browser decoder/audition pending"
+    ]
+  },
+  {
+    "id": "atlas-ambient-gull-overhead-alienxxx",
+    "path": "audio/gull-overhead-alienxxx.mp3",
+    "deployedPath": "frontend/public/audio/gull-overhead-alienxxx.mp3",
+    "source": "https://freesound.org/people/AlienXXX/sounds/798340/",
+    "sourceFile": "https://cdn.freesound.org/previews/798/798340_97763-hq.mp3",
+    "version": "Public Freesound HQ MP3 delivery copy checked 2026-10-22",
+    "bytes": 299194,
+    "sha256": "fa88dd19e69712da746d686b9cb6d2c25e1cbc31348a62612dc2db8ef1f81471",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Seagull — AlienXXX, Freesound, CC0 1.0. https://freesound.org/people/AlienXXX/sounds/798340/",
+    "status": "incorporated-in-isolated-audio-module-host-audition-pending",
+    "transform": "None; byte-identical public MP3 copy, original master not acquired",
+    "limitations": [
+      "Artistic ambience; no species or local-fauna accuracy inferred",
+      "Source-reported duration may include codec padding; browser decoder/audition pending"
+    ]
+  },
+  {
+    "id": "atlas-ambient-forest-magnesus",
+    "path": "audio/forest-magnesus.mp3",
+    "deployedPath": "frontend/public/audio/forest-magnesus.mp3",
+    "source": "https://freesound.org/people/Magnesus/sounds/723913/",
+    "sourceFile": "https://cdn.freesound.org/previews/723/723913_2008500-hq.mp3",
+    "version": "Public Freesound HQ MP3 delivery copy checked 2026-10-22",
+    "bytes": 637824,
+    "sha256": "9aebcb869cf37040c4588fc05d72bed197951aaa1beacb6874b379c69e379dbb",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Forest birds - ambient seamless loop — Magnesus, Freesound, CC0 1.0. https://freesound.org/people/Magnesus/sounds/723913/",
+    "status": "incorporated-in-isolated-audio-module-host-audition-pending",
+    "transform": "None; byte-identical public MP3 copy, original master not acquired",
+    "limitations": [
+      "Artistic ambience; no species or local-fauna accuracy inferred",
+      "Source-reported duration may include codec padding; browser decoder/audition pending"
+    ]
+  },
+  {
+    "id": "atlas-ambient-forest-shelbyshark",
+    "path": "audio/forest-shelbyshark.mp3",
+    "deployedPath": "frontend/public/audio/forest-shelbyshark.mp3",
+    "source": "https://freesound.org/people/shelbyshark/sounds/505195/",
+    "sourceFile": "https://cdn.freesound.org/previews/505/505195_8644110-hq.mp3",
+    "version": "Public Freesound HQ MP3 delivery copy checked 2026-10-22",
+    "bytes": 487089,
+    "sha256": "da0831e412ae3b319fbcad2e4311b074778af8e3f3d1cc2961c998113601fda6",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "ForestBirds.wav — shelbyshark, Freesound, CC0 1.0. https://freesound.org/people/shelbyshark/sounds/505195/",
+    "status": "incorporated-in-isolated-audio-module-host-audition-pending",
+    "transform": "None; byte-identical public MP3 copy, original master not acquired",
+    "limitations": [
+      "Artistic ambience; no species or local-fauna accuracy inferred",
+      "Source-reported duration may include codec padding; browser decoder/audition pending"
+    ]
+  },
+  {
+    "id": "atlas-ambient-provenance",
+    "path": "audio/provenance.json",
+    "deployedPath": "frontend/public/audio/provenance.json",
+    "source": "Project-authored source metadata; each recording retains its CC0 source declaration",
+    "version": "v1 2026-10-22",
+    "bytes": 5423,
+    "sha256": "2466a9ab723632cb3cd57e190fdf530b0528b4b0dbe23f8f2ebf93b050f57ec1",
+    "license": "project-authored-metadata",
+    "credit": "See individual Freesound/CC0 recording entries",
+    "status": "prepared-and-hash-verified",
+    "transform": "Metadata assembled from primary source pages; recordings unchanged"
+  }
+]

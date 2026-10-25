@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Atlas: build", "type": "shell", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/build.ps1"], "group": {"kind": "build", "isDefault": true}, "problemMatcher": "$gcc"},
+    {"label": "Atlas: tests", "type": "shell", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/test.ps1"], "group": "test", "problemMatcher": "$gcc"},
+    {"label": "Atlas: run", "type": "shell", "command": "pwsh", "args": ["-NoProfile", "-File", "${workspaceFolder}/scripts/run.ps1"], "problemMatcher": []},
+    {"label": "Atlas: prepare maps", "type": "shell", "command": "node", "args": ["${workspaceFolder}/tools/prepare-maps.mjs"], "problemMatcher": []}
+  ]
+}

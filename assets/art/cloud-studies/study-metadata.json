@@ -1,0 +1,633 @@
+{
+  "date": "2026-10-21",
+  "timezone": "America/Sao_Paulo",
+  "project": "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence",
+  "records": [
+    {
+      "number": 1,
+      "revision": 1,
+      "title": "Cúmulos compactos",
+      "file": "cloud-study-01-compact-cumulus-v1.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-1d69df2b-c3d6-4633-b37b-7cdca0d397bc.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/miniatures/cloud-v1.png"
+      ],
+      "prompt": "Use case: style-transfer. Asset type: original cloud sprite study for Atlas of Influence, variant of the approved existing cloud artwork. Input Image 1: pixel-miniature-cities-v1.png is visual style and palette reference only. Input Image 2: cloud-v1.png is the existing approved cloud, to derive a new separate alternative; do not reproduce its exact silhouette. Preserve the refined miniature world aesthetic, orthographic 2D overhead map view, shallow apparent volume, white/ivory lit planes, cool very light powder blue shadows, daylight from upper left. Medium: crisp hand-painted 32-bit PIXEL ART with clearly deliberate square pixel clusters, stepped contours, discrete color planes; readable at 120-180 pixels wide. Make the pixel pitch consistent throughout the object. Transparent alpha background, truly transparent empty pixels. One complete formation centered alone, occupying a wide landscape canvas with generous 12% transparent margins. No sky, no terrain, no horizon, no cast ground shadow, no text, no labels, no checkerboard painted in, no black/colored background, no frame, no UI, no photorealistic 3D, no cubes, no blur/gradient halo. Keep cloud cores opaque, bounded crisp silhouette, use alpha only for a very narrow contour if necessary. Primary request: reinterpret the supplied cloud as ONE COMPACT CUMULUS GROUP WITH MORE ROUNDED VOLUME. A compact roughly oval footprint, 4-6 organically interlocking pillowy lobes; large bright upper lobes and smaller lower-right lobes that make a sculpted airy miniature. Aspect ratio of the occupied formation about 1.8:1, visibly taller and more compact than the reference's long chain. Limited pale blue shading on lower-right lobes, restrained depth. Look down onto the cloud top, do not draw a side-view skyline. No detached specks or satellite wisps. Distinctive readable silhouette, no rows of identical circles.",
+      "sha256": "85fd6f0eb4aa207c9fd1b152c456670ab0429a6f17ce79878f5dde6c6099c434",
+      "bytes": 705043,
+      "width": 1681,
+      "height": 936,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 977396,
+      "alpha_1_to_254": 594483,
+      "alpha_255": 1537,
+      "alpha_gte_240": 568514,
+      "bbox_alpha_gt_0": [
+        23,
+        23,
+        1665,
+        936
+      ],
+      "bbox_alpha_gte_240": [
+        110,
+        152,
+        1572,
+        823
+      ],
+      "core_coverage_in_bbox": 0.579524,
+      "selected_for_comparison": false,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    },
+    {
+      "number": 2,
+      "revision": 1,
+      "title": "Bancos baixos e alongados",
+      "file": "cloud-study-02-low-banks-v1.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-c3a55c32-0d8b-4faf-92cd-93d7c3b4345c.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/miniatures/cloud-v1.png"
+      ],
+      "prompt": "Use case: style-transfer. Asset type: original cloud sprite study for Atlas of Influence, variant of the approved existing cloud artwork. Input Image 1: pixel-miniature-cities-v1.png is visual style and palette reference only. Input Image 2: cloud-v1.png is the existing approved cloud, to derive a new separate alternative; do not reproduce its exact silhouette. Preserve the refined miniature world aesthetic, orthographic 2D overhead map view, shallow apparent volume, white/ivory lit planes, cool very light powder blue shadows, daylight from upper left. Medium: crisp hand-painted 32-bit PIXEL ART with clearly deliberate square pixel clusters, stepped contours, discrete color planes; readable at 120-180 pixels wide. Make the pixel pitch consistent throughout the object. Transparent alpha background, truly transparent empty pixels. One complete formation centered alone, occupying a wide landscape canvas with generous 12% transparent margins. No sky, no terrain, no horizon, no cast ground shadow, no text, no labels, no checkerboard painted in, no black/colored background, no frame, no UI, no photorealistic 3D, no cubes, no blur/gradient halo. Keep cloud cores opaque, bounded crisp silhouette, use alpha only for a very narrow contour if necessary. Primary request: reinterpret the supplied cloud as ONE LOW ELONGATED CLOUD BANK. A low flat organic footprint about 3.5:1, 5-7 broad shallow billows flowing horizontally into each other, softly scalloped but step-pixel contour; noticeably flatter than cumulus. Mostly luminous ivory with narrow cool blue lateral/lower-right bands, subtle top-down volume. Read as a calm low atmospheric bank, never a side-view horizon, never a tall mountain cloud. A few small open notches may lighten the form, no detached tiny noise. Avoid evenly spaced identical lobes.",
+      "sha256": "c53a03dd87c8e0652213b9d6d9717ce4928b9c8809fd19b63bcee535dc108602",
+      "bytes": 617364,
+      "width": 2098,
+      "height": 749,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 1072657,
+      "alpha_1_to_254": 496724,
+      "alpha_255": 2021,
+      "alpha_gte_240": 467009,
+      "bbox_alpha_gt_0": [
+        0,
+        97,
+        2097,
+        749
+      ],
+      "bbox_alpha_gte_240": [
+        100,
+        197,
+        2000,
+        628
+      ],
+      "core_coverage_in_bbox": 0.570288,
+      "selected_for_comparison": true,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    },
+    {
+      "number": 3,
+      "revision": 1,
+      "title": "Nuvens finas e esparsas",
+      "file": "cloud-study-03-thin-sparse-v1.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-bed5e1b2-3668-4464-960d-abdb2b9f0298.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/miniatures/cloud-v1.png"
+      ],
+      "prompt": "Use case: style-transfer. Asset type: original cloud sprite study for Atlas of Influence, variant of the approved existing cloud artwork. Input Image 1: pixel-miniature-cities-v1.png is visual style and palette reference only. Input Image 2: cloud-v1.png is the existing approved cloud, to derive a new separate alternative; do not reproduce its exact silhouette. Preserve the refined miniature world aesthetic, orthographic 2D overhead map view, shallow apparent volume, white/ivory lit planes, cool very light powder blue shadows, daylight from upper left. Medium: crisp hand-painted 32-bit PIXEL ART with clearly deliberate square pixel clusters, stepped contours, discrete color planes; readable at 120-180 pixels wide. Make the pixel pitch consistent throughout the object. Transparent alpha background, truly transparent empty pixels. One complete formation centered alone, occupying a wide landscape canvas with generous 12% transparent margins. No sky, no terrain, no horizon, no cast ground shadow, no text, no labels, no checkerboard painted in, no black/colored background, no frame, no UI, no photorealistic 3D, no cubes, no blur/gradient halo. Keep cloud cores opaque, bounded crisp silhouette, use alpha only for a very narrow contour if necessary. Primary request: reinterpret the supplied cloud as ONE SPARSE FORMATION OF THIN SMALL CLOUD WISPS. Three or four deliberately separated small delicate flattened cloudlets, diagonal loose arrangement across a wide occupied footprint about 2.8:1; most of the formation bounding box must be genuinely transparent gaps. Each cloudlet has just 2-3 shallow irregular lobes, white/ivory opaque small core with minimal pale blue stepped shading. Thin means low relief, slender shapes and generous gaps, NOT blurred transparency haze and NOT realistic fibrous cirrus. Less than one third of the bounding-box area occupied by clouds. Same square-pixel aesthetic and pitch as the reference. Readable elegant fragments at game scale, no rain, no dust particles, no colored vapor.",
+      "sha256": "42c7a86d917952d862b00554a4e934919d2590170453a4b9bd9fdbfdf38d71c0",
+      "bytes": 376459,
+      "width": 2098,
+      "height": 749,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 1339127,
+      "alpha_1_to_254": 230834,
+      "alpha_255": 1441,
+      "alpha_gte_240": 200608,
+      "bbox_alpha_gt_0": [
+        121,
+        40,
+        2068,
+        749
+      ],
+      "bbox_alpha_gte_240": [
+        193,
+        161,
+        1934,
+        642
+      ],
+      "core_coverage_in_bbox": 0.239555,
+      "selected_for_comparison": false,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    },
+    {
+      "number": 4,
+      "revision": 1,
+      "title": "Formação densa com base sombreada",
+      "file": "cloud-study-04-dense-shadowed-v1.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-4fc31ec9-b031-41d0-8f7e-a879db0da10d.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/miniatures/cloud-v1.png"
+      ],
+      "prompt": "Use case: style-transfer. Asset type: original cloud sprite study for Atlas of Influence, variant of the approved existing cloud artwork. Input Image 1: pixel-miniature-cities-v1.png is visual style and palette reference only. Input Image 2: cloud-v1.png is the existing approved cloud, to derive a new separate alternative; do not reproduce its exact silhouette. Preserve the refined miniature world aesthetic, orthographic 2D overhead map view, shallow apparent volume, white/ivory lit planes, cool very light powder blue shadows, daylight from upper left. Medium: crisp hand-painted 32-bit PIXEL ART with clearly deliberate square pixel clusters, stepped contours, discrete color planes; readable at 120-180 pixels wide. Make the pixel pitch consistent throughout the object. Transparent alpha background, truly transparent empty pixels. One complete formation centered alone, occupying a wide landscape canvas with generous 12% transparent margins. No sky, no terrain, no horizon, no cast ground shadow, no text, no labels, no checkerboard painted in, no black/colored background, no frame, no UI, no photorealistic 3D, no cubes, no blur/gradient halo. Keep cloud cores opaque, bounded crisp silhouette, use alpha only for a very narrow contour if necessary. Primary request: reinterpret the supplied cloud as ONE DENSER BROAD CONNECTED CLOUD MASS WITH A CLEARLY SHADED BASE. Occupied shape about 2.3:1; 8-10 overlapping substantial billows, a broad opaque white upper canopy and a coherent cool blue-gray lower-right underside/base, visible as a stepped supporting band. Stronger volume and weight than the reference, but remain bright daylight decorative cloud, not storm charcoal, not thunderhead and not vertical side-view tower. Restrict darkest shadows to muted dusty medium blue, palette coherent with reference. A single broad organic silhouette; no extra detached cloudlets, no ground shadow, no haze.",
+      "sha256": "cfed9c045a47b43043bd2dd947228250341b6b98393ab9c1632f5db72904dba3",
+      "bytes": 773044,
+      "width": 1902,
+      "height": 827,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 918474,
+      "alpha_1_to_254": 653068,
+      "alpha_255": 1412,
+      "alpha_gte_240": 615686,
+      "bbox_alpha_gt_0": [
+        0,
+        0,
+        1888,
+        827
+      ],
+      "bbox_alpha_gte_240": [
+        88,
+        138,
+        1824,
+        750
+      ],
+      "core_coverage_in_bbox": 0.579506,
+      "selected_for_comparison": true,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    },
+    {
+      "number": 1,
+      "revision": 2,
+      "title": "Cúmulos compactos",
+      "file": "cloud-study-01-compact-cumulus-v2.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-652ac2f3-7a76-40e2-9347-7cbdcc36cd22.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-1d69df2b-c3d6-4633-b37b-7cdca0d397bc.png"
+      ],
+      "prompt": "Use case: style-transfer. Make a new cloud-study revision. Image1 is the approved miniature world style reference; Image2 is the previous cloud attempt, an EDIT TARGET. Preserve Image2's ivory, powder-blue and dusty-blue color palette, illumination from upper left and deliberate visible square pixel clusters. CHANGE THE SILHOUETTE ONLY, strongly: turn its long triangular chain into a single SHORT PLUMP OVAL CUMULUS CLOUD, viewed from ABOVE. Approximately 1.5 times as wide as tall, a compact near-round rosette footprint with just 4 large connected billows and 2 small joining billows. Spread the billows around a central top plane, like a little cloud seen overhead on a game map. No dominant central high peak, no horizontal chain of 7 clouds, no frontal mountain-shaped profile. Bright large opaque top-left planes, short stepped blue shadows on bottom-right lobes. A substantially distinct silhouette from Image2. Crisp classic 32-bit pixel-art sprite; no photorealism, no blurry gradients. Center the complete compact object with at least 15% truly transparent margin on all sides. ACTUAL RGBA ALPHA TRANSPARENT BACKGROUND, no sky, no terrain, no ground shadow, no haze, no paper, no painted checkerboard, no colored pixels outside contour, no labels or text. Keep original reference files unchanged; only output this separate new variant.",
+      "sha256": "945526cf9d0f5d591a3103f2498eb5597a2e11ab255e1e58e13d3f1f9be3c937",
+      "bytes": 1155310,
+      "width": 1536,
+      "height": 1024,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "alpha_0": 1080839,
+      "alpha_1_to_254": 492025,
+      "alpha_255": 0,
+      "alpha_gte_240": 471767,
+      "bbox_alpha_gt_0": [
+        87,
+        54,
+        1490,
+        1024
+      ],
+      "bbox_alpha_gte_240": [
+        273,
+        184,
+        1284,
+        851
+      ],
+      "core_coverage_in_bbox": 0.699601,
+      "selected_for_comparison": true,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    },
+    {
+      "number": 3,
+      "revision": 2,
+      "title": "Nuvens finas e esparsas",
+      "file": "cloud-study-03-thin-sparse-v2.png",
+      "original_path": "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-ab1d4013-fe28-43dd-9ee8-7b30c51a034a.png",
+      "tool": "image_gen.imagegen (integrada)",
+      "transparent_background_requested": true,
+      "references": [
+        "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/concepts/pixel-miniature-cities-v1.png",
+        "C:\\Users\\lucas\\.codex\\generated_images\\01a160da-f79b-7b33-8430-355f46f6b081\\exec-bed5e1b2-3668-4464-960d-abdb2b9f0298.png"
+      ],
+      "prompt": "Use case: style-transfer. Revise the previous SPARSE CLOUDS STUDY. Image1 is miniature world style and palette reference only. Image2 is the edit target; keep its square-pixel medium, ivory and pale powder blue. CHANGE ONLY CLOUD SHAPES: they are currently too puffy. Create FOUR THIN, LONG, LOW-RELIEF CLOUD WISPS, scattered with generous completely transparent gaps. Each small wisp is a narrow irregular tapering strip about 5 to 7 times longer than it is tall, with shallow gently ragged stepped contour and only 1-2 tiny white lobes, NO tall cumulus peaks, NO stacks of round cotton balls. Their four parallel long axes run gently left-to-right and they are loosely staggered diagonally across the canvas, different lengths; total cloud area less than 20% of occupied bounding box. Look down onto cloud tops, orthographic map style. Fine elongated ivory opaque cores, just one narrow pale blue stepped band for shallow volume, NOT semi-transparent mist. Thin means narrow flat SHAPES and negative space, not blur. Refined hand-painted PIXEL ART, clearly crisp square clusters, same pixel pitch as reference. Wide landscape composition. All four full cloudlets inside generous 12% actual transparent margins. ACTUAL TRANSPARENT ALPHA BACKGROUND; empty gaps fully alpha0. No sky, terrain, horizon, ground shadow, colored haze, brushstroke texture, straight geometry bars, checkerboard, text, labels, frame, UI. Output this separate new study; do not alter source artwork.",
+      "sha256": "d970c0c5d745fddc4313b76a6697f204fc7c8c491cfab5f0d0b0c36cdcb57269",
+      "bytes": 343495,
+      "width": 2100,
+      "height": 749,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 1374706,
+      "alpha_1_to_254": 196723,
+      "alpha_255": 1471,
+      "alpha_gte_240": 121472,
+      "bbox_alpha_gt_0": [
+        0,
+        6,
+        2086,
+        749
+      ],
+      "bbox_alpha_gte_240": [
+        125,
+        186,
+        1976,
+        625
+      ],
+      "core_coverage_in_bbox": 0.149488,
+      "selected_for_comparison": true,
+      "transformation": "cópia binária intacta do PNG gerado; nenhuma remoção de fundo, corte ou retoque no asset",
+      "transparent_background_verified": true
+    }
+  ],
+  "references": [
+    {
+      "path": "assets/art/concepts/pixel-miniature-cities-v1.png",
+      "sha256": "524b0939770a56086976b805959abe80947e4c86d835a87cc7d01b720d1c120b",
+      "bytes": 3437842,
+      "width": 1942,
+      "height": 809,
+      "source_mode": "RGB",
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_0": 0,
+      "alpha_1_to_254": 0,
+      "alpha_255": 1571078,
+      "alpha_gte_240": 1571078,
+      "bbox_alpha_gt_0": [
+        0,
+        0,
+        1942,
+        809
+      ],
+      "bbox_alpha_gte_240": [
+        0,
+        0,
+        1942,
+        809
+      ],
+      "core_coverage_in_bbox": 1.0
+    },
+    {
+      "path": "assets/art/miniatures/cloud-v1.png",
+      "sha256": "f09e9e49f35e7e4b87aa6a1c44094ef8bfadfba250d8a2d4d80973db8109e6bb",
+      "bytes": 568441,
+      "width": 1774,
+      "height": 887,
+      "source_mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_0": 1119686,
+      "alpha_1_to_254": 452424,
+      "alpha_255": 1428,
+      "alpha_gte_240": 420545,
+      "bbox_alpha_gt_0": [
+        0,
+        29,
+        1760,
+        887
+      ],
+      "bbox_alpha_gte_240": [
+        163,
+        202,
+        1617,
+        729
+      ],
+      "core_coverage_in_bbox": 0.54883
+    }
+  ],
+  "comparison_source": {
+    "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\santos-mar-revisado.png",
+    "sha256": "df375cfeb43786ddb7272b184241685ae82e441d6c5426ace249b752f6868190",
+    "size": [
+      1280,
+      720
+    ],
+    "crop_box": [
+      100,
+      150,
+      1190,
+      480
+    ],
+    "saved_crop": "comparison-source-santos-crop-v1.png",
+    "saved_crop_sha256": "4b16aaee521bc5a0da4da934d2cbd312e8bac155a27598cafc2c61808ba5ed1a",
+    "note": "Captura de prévia anterior já existente, não capturada nesta tarefa. A composição não comprova runtime nem a revisão atual do ADR 0006."
+  },
+  "previews": {
+    "panel": "panel-comparativo-v1.png",
+    "panel_size": [
+      1800,
+      1560
+    ],
+    "resample": "nearest neighbor",
+    "width_reference": "bbox alpha >= 240; o PNG integral é redimensionado/combinado apenas na apresentação",
+    "alpha_handling": "alpha do original preservado em cada composição; RGB oculto por alpha 0 não é exibido",
+    "cards": [
+      {
+        "number": 1,
+        "selected_file": "cloud-study-01-compact-cumulus-v2.png",
+        "neutral_preview": {
+          "useful_width": 320,
+          "scale": 0.3165182987141444,
+          "full_image_size": [
+            486,
+            324
+          ],
+          "paste_offset": [
+            34,
+            -30
+          ]
+        },
+        "small_preview": {
+          "useful_width": 140,
+          "scale": 0.13847675568743817,
+          "full_image_size": [
+            213,
+            142
+          ],
+          "paste_offset": [
+            572,
+            62
+          ]
+        },
+        "scene_preview": {
+          "useful_width": 220,
+          "scale": 0.2176063303659743,
+          "full_image_size": [
+            334,
+            223
+          ],
+          "paste_offset": [
+            278,
+            -8
+          ]
+        },
+        "resample": "nearest neighbor",
+        "sprite_alpha_modified": false,
+        "card_file": "comparison-01-v1.png"
+      },
+      {
+        "number": 2,
+        "selected_file": "cloud-study-02-low-banks-v1.png",
+        "neutral_preview": {
+          "useful_width": 320,
+          "scale": 0.16842105263157894,
+          "full_image_size": [
+            353,
+            126
+          ],
+          "paste_offset": [
+            103,
+            65
+          ]
+        },
+        "small_preview": {
+          "useful_width": 140,
+          "scale": 0.07368421052631578,
+          "full_image_size": [
+            155,
+            55
+          ],
+          "paste_offset": [
+            603,
+            104
+          ]
+        },
+        "scene_preview": {
+          "useful_width": 220,
+          "scale": 0.11578947368421053,
+          "full_image_size": [
+            243,
+            87
+          ],
+          "paste_offset": [
+            325,
+            57
+          ]
+        },
+        "resample": "nearest neighbor",
+        "sprite_alpha_modified": false,
+        "card_file": "comparison-02-v1.png"
+      },
+      {
+        "number": 3,
+        "selected_file": "cloud-study-03-thin-sparse-v2.png",
+        "neutral_preview": {
+          "useful_width": 320,
+          "scale": 0.1728795245813074,
+          "full_image_size": [
+            363,
+            129
+          ],
+          "paste_offset": [
+            98,
+            64
+          ]
+        },
+        "small_preview": {
+          "useful_width": 140,
+          "scale": 0.075634792004322,
+          "full_image_size": [
+            159,
+            57
+          ],
+          "paste_offset": [
+            601,
+            103
+          ]
+        },
+        "scene_preview": {
+          "useful_width": 220,
+          "scale": 0.11885467314964884,
+          "full_image_size": [
+            250,
+            89
+          ],
+          "paste_offset": [
+            322,
+            57
+          ]
+        },
+        "resample": "nearest neighbor",
+        "sprite_alpha_modified": false,
+        "card_file": "comparison-03-v1.png"
+      },
+      {
+        "number": 4,
+        "selected_file": "cloud-study-04-dense-shadowed-v1.png",
+        "neutral_preview": {
+          "useful_width": 320,
+          "scale": 0.18433179723502305,
+          "full_image_size": [
+            351,
+            152
+          ],
+          "paste_offset": [
+            104,
+            52
+          ]
+        },
+        "small_preview": {
+          "useful_width": 140,
+          "scale": 0.08064516129032258,
+          "full_image_size": [
+            153,
+            67
+          ],
+          "paste_offset": [
+            603,
+            98
+          ]
+        },
+        "scene_preview": {
+          "useful_width": 220,
+          "scale": 0.12672811059907835,
+          "full_image_size": [
+            241,
+            105
+          ],
+          "paste_offset": [
+            326,
+            49
+          ]
+        },
+        "resample": "nearest neighbor",
+        "sprite_alpha_modified": false,
+        "card_file": "comparison-04-v1.png"
+      }
+    ]
+  },
+  "status": {
+    "implemented": "Quatro estilos integrados no código/assets, com vento comum contínuo para leste; originais e proveniência preservados.",
+    "validated": "15 testes alvo, lint/typecheck estritos e714 arquivos verificados; medidas geométricas e revisão independente.",
+    "pending": "Build/QA visual integrado pelo central; percepção por tempo real, transições e legibilidade no host.",
+    "runtime_changes": true
+  },
+  "validation": {
+    "date": "2026-10-21",
+    "authorization": "Lucas pediu aplicar os quatro estilos e mesmo sentido de vento para todos.",
+    "implemented": true,
+    "visual_runtime_qa": false,
+    "runtime_index": "assets/art/cloud-studies/cloud-styles-v1.json",
+    "runtime_index_sha256": "5f5bee1bb2b56d828632ca825c7fa078ebe17dff4ca68ea4cf0cd0b72c7f9078",
+    "published_directory": "frontend/public/art/clouds",
+    "variants": 4,
+    "shared_textures": 4,
+    "total_sprite_limit_including_seam_copies": 24,
+    "wind_direction": "leste (+x), latitude fixa",
+    "degrees_per_visual_second": {
+      "macro": 0.15,
+      "regional": 0.03,
+      "local": 0.006
+    },
+    "cloud_v1_preserved": true,
+    "global_manifest_changed": false,
+    "new_art_generated": false,
+    "tests": {
+      "targeted": 15,
+      "files": 2,
+      "lint": "passed",
+      "strict_target_typecheck": "passed"
+    },
+    "assets": {
+      "verified_files": 714,
+      "verified_entries": 303,
+      "deployed_copies": 266,
+      "provenance_only": 2
+    },
+    "evidence": "docs/evidence/cloud-motion-revision.md",
+    "limits": [
+      "QA visual/host/build integral não executados nesta revisão",
+      "segundos visuais podem avançar abaixo do relógio real sob baixa cadência",
+      "quatro estilos no campo não garantem todos em cada viewport"
+    ]
+  },
+  "original_study_status": {
+    "implemented": "Quatro alternativas selecionadas no painel; seis gerações brutas preservadas; proveniência e medições locais.",
+    "validated": "Dimensões, RGBA, alpha real, hashes idênticos origem/cópia e inspeção estática do painel.",
+    "pending": "Escolha por Lucas, integração pelo central e QA no host/zoom/vento/LOD.",
+    "runtime_changes": false
+  },
+  "original_study_validation": {
+    "date": "2026-10-21",
+    "timezone": "America/Sao_Paulo",
+    "local_study": {
+      "original_png_count": 6,
+      "selected_png_count": 4,
+      "byte_identical_to_generator": true,
+      "decoded_RGBA_and_true_alpha": true,
+      "visual_static_review": "painel inspecionado pelo autor e por uma revisão independente somente leitura; quatro opções distinguíveis a 140 px; sem retângulo/quadriculado/halo amplo perceptível no fundo usado"
+    },
+    "project_asset_verifier": {
+      "command": "node tools/verify-assets.mjs",
+      "exit_code": 0,
+      "verifiedFiles": 704,
+      "verifiedAssets": 298,
+      "deployedCopies": 261,
+      "provenanceOnlyEntries": 2,
+      "scope": "confere assets já registrados no manifesto; os novos estudos não foram registrados nem publicados, e tiveram verificação local separada"
+    },
+    "protected_references": {
+      "concept_sha256": "524b0939770a56086976b805959abe80947e4c86d835a87cc7d01b720d1c120b",
+      "active_cloud_sha256": "f09e9e49f35e7e4b87aa6a1c44094ef8bfadfba250d8a2d4d80973db8109e6bb",
+      "match_preexisting_documented_hashes": true
+    },
+    "not_performed": [
+      "integração/runtime",
+      "abertura da janela nativa",
+      "smoke desktop",
+      "zoom, vento, LOD ou antimeridiano com as alternativas",
+      "benchmark de tempo de quadro, FPS, RAM ou VRAM",
+      "build/CTest/Vitest/lint: sem mudança em código/interface nesta entrega"
+    ]
+  },
+  "integration": {
+    "date": "2026-10-21",
+    "authorization": "Lucas pediu aplicar os quatro estilos e mesmo sentido de vento para todos.",
+    "implemented": true,
+    "visual_runtime_qa": false,
+    "runtime_index": "assets/art/cloud-studies/cloud-styles-v1.json",
+    "runtime_index_sha256": "5f5bee1bb2b56d828632ca825c7fa078ebe17dff4ca68ea4cf0cd0b72c7f9078",
+    "published_directory": "frontend/public/art/clouds",
+    "variants": 4,
+    "shared_textures": 4,
+    "total_sprite_limit_including_seam_copies": 24,
+    "wind_direction": "leste (+x), latitude fixa",
+    "degrees_per_visual_second": {
+      "macro": 0.15,
+      "regional": 0.03,
+      "local": 0.006
+    },
+    "cloud_v1_preserved": true,
+    "global_manifest_changed": false,
+    "new_art_generated": false,
+    "tests": {
+      "targeted": 15,
+      "files": 2,
+      "lint": "passed",
+      "strict_target_typecheck": "passed"
+    },
+    "assets": {
+      "verified_files": 714,
+      "verified_entries": 303,
+      "deployed_copies": 266,
+      "provenance_only": 2
+    },
+    "evidence": "docs/evidence/cloud-motion-revision.md",
+    "limits": [
+      "QA visual/host/build integral não executados nesta revisão",
+      "segundos visuais podem avançar abaixo do relógio real sob baixa cadência",
+      "quatro estilos no campo não garantem todos em cada viewport"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-22",
+  "timezone": "America/Sao_Paulo",
+  "styleId": "thin-sparse",
+  "revision": 3,
+  "purpose": "Nivelar o eixo e as extremidades das quatro faixas para leitura natural com espelhamento horizontal.",
+  "selected": {
+    "source": "C:/Users/lucas/.codex/generated_images/01a160da-f79b-7b33-8430-355f46f6b081/exec-6e95079f-74a1-4396-aff8-b2f91ecdc087.png",
+    "projectFile": "assets/art/cloud-studies/cloud-study-03-thin-sparse-v3.png",
+    "deployedFile": "frontend/public/art/clouds/cloud-study-03-thin-sparse-v3.png",
+    "width": 2100,
+    "height": 749,
+    "mode": "RGBA",
+    "format": "PNG",
+    "bytes": 426658,
+    "sha256": "976f66b59c6bf92aa4efd781b61c874209f337e07e5937454085b016631127f8",
+    "transformation": "Cópia binária intacta da saída image_gen. Sem recorte, remoção de fundo, pintura, redimensionamento ou outra alteração dos pixels.",
+    "alpha": {
+      "minimum": 0,
+      "maximum": 255,
+      "alpha0": 1313479,
+      "alpha1to254": 257476,
+      "alpha255": 1945,
+      "alphaGte240": 209971,
+      "bboxAlphaGt0": [
+        65,
+        0,
+        2050,
+        749
+      ],
+      "bboxAlphaGt127": [
+        73,
+        205,
+        2042,
+        649
+      ],
+      "bboxAlphaGte240": [
+        74,
+        205,
+        2042,
+        649
+      ],
+      "bboxConvention": "[esquerda,topo,direita,baixo], direita e baixo exclusivos"
+    }
+  },
+  "previous": {
+    "projectFile": "assets/art/cloud-studies/cloud-study-03-thin-sparse-v2.png",
+    "deployedFile": "frontend/public/art/clouds/cloud-study-03-thin-sparse-v2.png",
+    "sha256": "d970c0c5d745fddc4313b76a6697f204fc7c8c491cfab5f0d0b0c36cdcb57269",
+    "preserved": true
+  },
+  "generationTranscript": {
+    "originalRecord": "C:/Users/lucas/Documents/Codex/2026-10-21/atlas-of-influence-nuvens-arte/work/thin-sparse-v3-prompts.json",
+    "originalRecordSha256": "29486e554002b4ac9fa0da474f36775589990ee8b70c27202dec4e387ba0a538",
+    "content": {
+      "date": "2026-10-22",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in edit",
+      "transparent_background": true,
+      "attempts": [
+        {
+          "selected": false,
+          "inputs": [
+            "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/assets/art/cloud-studies/cloud-study-03-thin-sparse-v2.png",
+            "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/work/user-cloud-reference/raised-tips-mirrored-clouds-2026-10-22.png"
+          ],
+          "output": "C:/Users/lucas/.codex/generated_images/01a160da-f79b-7b33-8430-355f46f6b081/exec-4a7c58fc-d751-43d2-8266-39bad5b316d0.png",
+          "reason": "The first correction still showed diagonal ends; refined again before publication.",
+          "prompt": "Use case: precise-object-edit. Asset type: transparent pixel-art game cloud sprite, focal revision of the FIRST image. Image 1 is the edit target: preserve its four separate long, thin, sparse white-and-pale-blue cloud ribbons and their large transparent gaps. Image 2 is context only, showing why mirrored raised tips look unnatural; do not reproduce the map or text. Primary request: correct only the contour/attitude of the cloud ribbons so they look natural both in the original and when horizontally mirrored. Each ribbon must rest on a nearly level horizontal axis with a soft, low, rounded, horizontally tapering termination at BOTH ends. Remove upward-curving, raised, hooked, horn-like or diagonally lifted tips. Remove the one-sided diagonal tilt of each ribbon; keep their overall staggered layout and relative centers in the sheet. Preserve very thin sparse cloud type, approximate width and thickness of each ribbon, the original stepped pixel-art texture, pale white highlights on TOP and cool pale-blue shadows BELOW. No vertical flips, rotation, cast shadows, glow, cyan fringes, detached pixel debris, extra clouds, dramatic new masses or outlines. Real transparent background and transparent space between four ribbons, no sky, checkerboard, black matte, ground, labels, text or border. Preserve the wide canvas framing and approximately the original 2100 x 749 pixel canvas/aspect ratio, with all four complete ribbons comfortably inside and no clipping. Edit non-destructively: this is a new version, not a replacement of the reference file."
+        },
+        {
+          "selected": true,
+          "inputs": [
+            "C:/Users/lucas/.codex/generated_images/01a160da-f79b-7b33-8430-355f46f6b081/exec-4a7c58fc-d751-43d2-8266-39bad5b316d0.png"
+          ],
+          "output": "C:/Users/lucas/.codex/generated_images/01a160da-f79b-7b33-8430-355f46f6b081/exec-6e95079f-74a1-4396-aff8-b2f91ecdc087.png",
+          "prompt": "Precise correction of this transparent four-cloud pixel-art sprite sheet. The previous edit still leaves the LEFT ends raised compared with the RIGHT ends, especially the upper-left and lower-left cloud ribbons. Fix that specific problem decisively. For EACH of the FOUR separate ribbons independently, redraw its contour so its leftmost terminal tip and rightmost terminal tip lie on the SAME horizontal centerline, and its lower silhouette has a low, approximately level cloud base. The four ribbons occupy staggered positions in the sheet, but each individual ribbon must be horizontal, never diagonal, swooping, angled or boomerang-shaped. Both ends should taper gently and almost symmetrically horizontally into transparency at the center-height of that individual ribbon. No raised/hooked tips, tails sticking up, separate end pellets or descending one-sided wisps. Preserve the four ribbons' length, thin sparse appearance, placement, pixelated style and pale white-on-top / pale-blue-below shading. Keep large transparent gaps. Clear all isolated cyan/blue pixel specks and glow around the ribbons: only the clean stepped cloud edges and true transparent pixels outside. No black background, no checkerboard, no scene, no labels. Keep wide approximately 2100x749 canvas and do not clip any cloud. This is a refinement of the provided asset, not a new cloud family."
+        }
+      ]
+    },
+    "generatedOutputHashes": [
+      {
+        "file": "exec-4a7c58fc-d751-43d2-8266-39bad5b316d0.png",
+        "selected": false,
+        "sha256": "9a7c3eb13440d60cfc334697814ab3f42e97fdaeeeaabf3f6b6c4e2c7c4849a6",
+        "distribution": "Não publicado; original mantido no cache, no caminho registrado na tentativa."
+      },
+      {
+        "file": "exec-6e95079f-74a1-4396-aff8-b2f91ecdc087.png",
+        "selected": true,
+        "sha256": "976f66b59c6bf92aa4efd781b61c874209f337e07e5937454085b016631127f8"
+      }
+    ],
+    "modelAndSeed": "Não expostos pela ferramenta integrada; nenhum valor inferido."
+  },
+  "reference": {
+    "file": "work/user-cloud-reference/raised-tips-mirrored-clouds-2026-10-22.png",
+    "sha256": "5c95d99b17665c6b3971cf170ded71551b81439f0345268ade76d79277aa9770"
+  },
+  "runtime": {
+    "sourceIndex": "assets/art/cloud-studies/cloud-styles-v1.json",
+    "deployedIndex": "frontend/public/art/clouds/cloud-styles-v1.json",
+    "previousIndexSha256": "5f5bee1bb2b56d828632ca825c7fa078ebe17dff4ca68ea4cf0cd0b72c7f9078",
+    "indexSha256": "43eff3e74f6fc77d0ffa355ea6b86534ceaa82696fb6443cb63c9581c7256198",
+    "changedEntry": "Somente thin-sparse: image, bytes e sha256. Dimensões e id mantidos.",
+    "unrelatedEntryBytesPreserved": true,
+    "sourcePinLocation": "tools/verify-assets.mjs: cloudStyleIndexSha256",
+    "rendererOrGeometryChanged": false
+  },
+  "validation": {
+    "alphaReadWith": "Pillow 12.3.0, decodificação do PNG",
+    "visualReview": "Saída selecionada inspecionada com view_image antes da publicação. Quatro faixas estreitas, eixos e extremidades agora aproximadamente nivelados, mantendo branco superior e sombra azul inferior. Esta revisão não alega perfeição geométrica nem aprovação final no host.",
+    "originalAndCopiesByteIdentical": true,
+    "preservedChecksumRecords": 13,
+    "preserved": "PNGs anteriores v1/v2, demais estilos, cloud-v1 e painéis/cartões históricos conferidos pelos hashes existentes. As demais entradas do índice foram comprovadas byte a byte ao reconstruir a versão anterior a partir somente dos três campos alterados e recuperar seu SHA-256 anterior.",
+    "commands": [
+      {
+        "command": "node tools/prepare-maps.mjs --clouds-only",
+        "exitCode": 0,
+        "result": "Quatro entradas do catálogo publicadas; somente thin-sparse aponta para um PNG novo."
+      },
+      {
+        "command": "node tools/verify-assets.mjs",
+        "exitCode": 0,
+        "result": {
+          "verifiedFiles": 726,
+          "verifiedAssets": 312,
+          "deployedCopies": 269,
+          "provenanceOnlyEntries": 2
+        }
+      }
+    ],
+    "noDesktopBuildOrGameOperation": true
+  },
+  "limitations": [
+    "Permanece alpha parcial muito baixo fora do corpo principal; bbox alpha>0 encosta nas bordas superior/inferior. Esses pixels foram preservados, sem remoção silenciosa.",
+    "O prompt pediu limpeza de resíduos, mas intenção do prompt não substitui medição: o resultado conserva os resíduos documentados acima.",
+    "A versão é publicada em frontend/public; nenhum dist/build desktop foi executado nesta subtarefa.",
+    "Movimento, densidade, pan/zoom, variante espelhada no jogo e desempenho dependem do QA integrado do central. Nenhum FPS, memória ou tempo de quadro medido aqui.",
+    "Os painéis comparativos e registros anteriores continuam representando as revisões históricas indicadas neles."
+  ]
+}

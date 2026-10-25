@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "six-currencies",
+  "provider": "SIX Financial Information — ISO 4217 Maintenance Agency",
+  "dataset": "ISO 4217 List One — Current Currency & Funds",
+  "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+  "documentationUrl": "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html",
+  "version": "2026-09-17",
+  "versionMeaning": "Atributo Pblshd do elemento ISO_4217 no XML; publicação da lista, não ano de referência de indicadores estatísticos.",
+  "publishedDate": "2026-09-17",
+  "dataReferenceYear": null,
+  "retrievedAt": "2026-10-22T01:49:00.252Z",
+  "retrievedLocalDate": "2026-10-21",
+  "retrievedTimezone": "America/Sao_Paulo",
+  "artifact": {
+    "file": "six-list-one.xml",
+    "bytes": 47491,
+    "sha256": "33139b438657d1cee116ba737807ea71d19d6de4b90f799a09c56f0cc6a1b0ff",
+    "contentType": "application/xml",
+    "httpStatus": 200,
+    "httpDate": "Thu, 22 Oct 2026 01:48:59 GMT",
+    "httpLastModified": "Wed, 21 Oct 2026 15:37:27 GMT",
+    "httpEtag": "\"b983-65e5b863deb3a-gzip\"",
+    "transformations": [],
+    "note": "Bytes do corpo HTTP decodificado de transporte; o Content-Length comprimido não corresponde ao tamanho do XML salvo."
+  },
+  "coverage": {
+    "entries": 280,
+    "uniqueCodes": 178,
+    "ibgeCountriesMatched": 193,
+    "explicitCountryAliases": 26,
+    "overrideEntries": 12
+  },
+  "license": {
+    "id": null,
+    "status": "free-online-access-specific-redistribution-license-not-confirmed-general-terms-restrictive",
+    "noticeFile": "license-six.md",
+    "termsUrl": "https://www.six-group.com/en/services/legal/terms-and-conditions/terms-of-use.html",
+    "attribution": "SIX Financial Information — ISO 4217 Maintenance Agency, List One publicada em 17/09/2026; snapshot recuperado em 21/10/2026, America/Sao_Paulo.",
+    "notes": [
+      "A página do serviço anuncia acesso online gratuito às listas.",
+      "O XML não contém declaração de licença. Termos gerais do site reservam direitos e restringem reprodução/reutilização e uso comercial de conteúdo; não foi identificada licença específica permissiva para redistribuir o XML.",
+      "Coleta local para auditoria; não declarar redistribuição comercial aprovada ou aplicar CC/ODC/SPDX sem evidência específica."
+    ]
+  },
+  "derivedFiles": [
+    "six-currency-audit.json",
+    "currency-overrides.json"
+  ]
+}

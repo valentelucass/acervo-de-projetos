@@ -1,0 +1,35 @@
+# Native build products and local configuration
+/build/
+/.local/
+/CMakeUserPresets.json
+/compile_commands.json
+/.cache/
+/.tools/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.ilk
+*.dmp
+# Personal saves and temporary databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+/saves/
+/models/
+# Generated research/download material
+/work/
+/graphify-out/
+.DS_Store
+Thumbs.db
+**/node_modules/
+**/dist/
+**/coverage/
+/frontend/test-results/
+/frontend/playwright-report/
+*.tsbuildinfo

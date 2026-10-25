@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-10-22T00:05:45.3761353-03:00",
+  "timezone": "America/Sao_Paulo",
+  "buildTimestamp": "2026-10-21T23:37:14-03:00",
+  "checks": {
+    "desktopDebugBuildExit": 0,
+    "ctestPassed": 5,
+    "ibgePassed": 7,
+    "vitestPassed": 223,
+    "vitestFiles": 22,
+    "lintExit": 0,
+    "nativeSmokeExit": 0,
+    "frozenMapSourcesUnchanged": 24,
+    "comparedPublicDistCopies": 8
+  },
+  "assets": {
+    "manifestFiles": 726,
+    "manifestEntries": 312,
+    "deployedCopies": 269,
+    "catalogUnits": 258,
+    "identifiedFlags": 246,
+    "explainedMarkers": 12,
+    "brandingRuntimeAssets": 11
+  },
+  "nativeQa": {
+    "isolatedPerProcessProfile": true,
+    "personalSaveUnchanged": true,
+    "qaFinishedAt": "2026-10-21T23:58:47.8389376-03:00",
+    "policyMonthBefore": "0",
+    "policyMonthAfter": "1",
+    "treasuryBefore": 36,
+    "treasuryAfter": 32,
+    "workforceAfter": [
+      0.598,
+      0.251,
+      0.151
+    ],
+    "saveLoadInProcess": "passed",
+    "saveLoadAfterReopen": "passed",
+    "normalWindowId": 49417260,
+    "normalWindowTitle": "Atlas of Influence",
+    "normalWindowMonth": "0",
+    "normalProfilePoliciesOrSave": false,
+    "reducedWindowCapture": [
+      994,
+      633
+    ],
+    "scenes": [
+      "Santos prepared",
+      "Santos cached return",
+      "Sao Paulo",
+      "Taubate",
+      "Intermediate pan",
+      "Belem",
+      "Sahara"
+    ],
+    "hostFpsMeasured": false,
+    "hostLatencyMeasured": false
+  },
+  "artifacts": [
+    {
+      "file": "frontend/dist/index.html",
+      "bytes": 958,
+      "sha256": "6c0fac446177b77dfaf65da15335fd4c5e429cff395e76b7ba5dda2276e8d443"
+    },
+    {
+      "file": "frontend/dist/assets/map-view-2VZwaFsb.js",
+      "bytes": 393996,
+      "sha256": "8c3593f3d41e0d3a7ddb3b3a4835d00971e8f52330ecb5e3b244df12c038d87c"
+    },
+    {
+      "file": "frontend/dist/country-catalog/catalog.json",
+      "bytes": 258711,
+      "sha256": "18d754a2d73d628078343e89d075bcd4beb3b09b6c19f06d05f3baddb5e46cd0"
+    },
+    {
+      "file": "frontend/dist/branding/branding-v1.json",
+      "bytes": 3786,
+      "sha256": "8eb51b43f4abc3ed7c470d2009d8400eb421837a6a80bc7787108a63ff94de68"
+    }
+  ],
+  "nativeExecutableSha256": "36de0a7e2026a46c70aacee8b16cdbcb5657c26e515a7cb62ab0d684f6c98c0b",
+  "screenshots": [
+    {
+      "file": "politica-aplicada-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\politica-aplicada-desktop.png",
+      "bytes": 252479,
+      "sha256": "161373e062465b046f0c136673e1fc42f1d75fe99c9e5611218c40db5b663986"
+    },
+    {
+      "file": "save-restaurado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\save-restaurado-desktop.png",
+      "bytes": 239499,
+      "sha256": "70e66d50bf11f42f1ccf249952239afe6bb3d24a21b45b630c2f0354b992cb15"
+    },
+    {
+      "file": "catalogo-mexico-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\catalogo-mexico-desktop.png",
+      "bytes": 235241,
+      "sha256": "1be07a806d75610f4444cc02675764739cba9c9cbf5d105695bd13c3c86e6118"
+    },
+    {
+      "file": "interface-janela-reduzida-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\interface-janela-reduzida-desktop.png",
+      "bytes": 119401,
+      "sha256": "f660fea180f8b3dc67df9d55370e16316427b6371a89a54ea5ef0989385e8934"
+    },
+    {
+      "file": "catalogo-janela-reduzida-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\catalogo-janela-reduzida-desktop.png",
+      "bytes": 103062,
+      "sha256": "d424b0f0835645f4772a0df19094e59281d1786915489aef936ce8a3e1dfd8ca"
+    },
+    {
+      "file": "santos-integrado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\santos-integrado-desktop.png",
+      "bytes": 286247,
+      "sha256": "73e8386c48dfcab0fa5f644ecefd890afe2307c56d74d7cb96263057c01bd1dc"
+    },
+    {
+      "file": "santos-retorno-cache-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\santos-retorno-cache-desktop.png",
+      "bytes": 287540,
+      "sha256": "a32fdb47cf82b5a1926640a0437792c9b522714723e68ac2a8e2cff0926c3cd4"
+    },
+    {
+      "file": "sao-paulo-integrado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\sao-paulo-integrado-desktop.png",
+      "bytes": 330833,
+      "sha256": "804808985120eec29e33c34b6f80bb9c72576c1f628749c951a2776b9249009c"
+    },
+    {
+      "file": "taubate-integrado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\taubate-integrado-desktop.png",
+      "bytes": 197325,
+      "sha256": "0e1abc08d7f644201a71703d10967ab08c6871af0ba22d7ed4d752cb4830d692"
+    },
+    {
+      "file": "pan-intermediario-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\pan-intermediario-desktop.png",
+      "bytes": 275514,
+      "sha256": "d538f24234b65987143a4daaea5393f75cd66bd3248b71f0d31df45c36dd0129"
+    },
+    {
+      "file": "belem-integrado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\belem-integrado-desktop.png",
+      "bytes": 172192,
+      "sha256": "deb2693fd2ab95619e48909c074f04ce2710238ee931316e5cfabdd7c2f1b2a6"
+    },
+    {
+      "file": "saara-integrado-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\saara-integrado-desktop.png",
+      "bytes": 76421,
+      "sha256": "72e152de80e0b025ab13feb363d527cceb963d03e35f45f7eaf5363be28dd13d"
+    },
+    {
+      "file": "mundo-interface-integrada-desktop.png",
+      "path": "C:\\Users\\lucas\\Documents\\Codex\\2026-10-21\\files-mentioned-by-the-user-codex\\outputs\\mundo-interface-integrada-desktop.png",
+      "bytes": 277534,
+      "sha256": "e74e393df9d6d15f4890852bac2a477ab88a7b69c143f90d4cb067024708ca24"
+    }
+  ]
+}

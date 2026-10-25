@@ -1,0 +1,25 @@
+{
+  "capturedAtUtc": "2026-10-22T20:07:08.6258505Z",
+  "scope": "Authorized solid black national border style after source organization",
+  "status": "source and isolated affected QA passed; native package owned by Central",
+  "helperTests": "4/4",
+  "webglChecks": "7/7",
+  "proofSha256": "4672405a6e57f68fa469ed8765d9c5b7e50c9517bf7894fd8a64d6e2ad84d478",
+  "files": [
+    {
+      "path": "frontend/src/features/map/map-view.tsx",
+      "bytes": 57081,
+      "sha256": "8cefecd67324c305cf4283adc03033f1b8b8b4c21bc00156e7be9b51d3da1025"
+    },
+    {
+      "path": "frontend/src/features/map/rendering/selected-country-border.ts",
+      "bytes": 2826,
+      "sha256": "a12283eeb995582e03fb0b53c7835417b1ed3b0e22896ed7c291f50916899bb9"
+    },
+    {
+      "path": "frontend/src/features/map/rendering/selected-country-border.test.ts",
+      "bytes": 3028,
+      "sha256": "d2bfd1659c60d05202480b5137254c458083339e245a43868dad2053150bbb0c"
+    }
+  ]
+}

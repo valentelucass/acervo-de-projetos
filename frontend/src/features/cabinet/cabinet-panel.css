@@ -1,0 +1,40 @@
+.cabinet-panel { padding: 18px 20px; color: #dce0ce; font-size: 13px; line-height: 1.5; }
+.cabinet-panel h3, .cabinet-panel h4 { color: #f0e8d3; font-family: Georgia, serif; font-weight: 400; }
+.cabinet-panel h3 { font-size: 23px; }
+.cabinet-panel h4 { font-size: 18px; }
+.cabinet-panel h5 { margin: 12px 0 5px; font-size: 12px; color: #d9c896; }
+.cabinet-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cabinet-heading > span { padding: 3px 7px; border: 1px solid #777052; color: #d8c99b; font-size: 10px; }
+.cabinet-intro { margin-top: 9px; color: #bac3ad; }
+.cabinet-status { margin-top: 10px; padding: 9px; background: #343e2e; border-left: 2px solid #b6a679; }
+.cabinet-total { margin-top: 12px; padding: 9px 10px; border: 1px solid #535d45; }
+.cabinet-total summary { cursor: pointer; color: #d8d9bc; }
+.cabinet-ministry-select { display: grid; gap: 5px; margin: 17px 0 10px; color: #c6cdb6; font-size: 12px; }
+.cabinet-ministry-select select { width: 100%; min-width: 0; padding: 9px; border: 1px solid #7c8360; border-radius: 3px; background: #1f281e; color: #eee9d4; font: inherit; font-size: 14px; }
+.cabinet-ministry-select select:focus-visible { outline: 2px solid #d8c98b; outline-offset: 2px; }
+.cabinet-incumbent, .cabinet-candidate { padding: 13px; border: 1px solid #566148; border-radius: 3px; background: #20271e; }
+.cabinet-profile { display: flex; align-items: center; gap: 11px; margin-bottom: 9px; }
+.cabinet-profile > div { min-width: 0; }
+.cabinet-profile h4 { overflow-wrap: anywhere; }
+.cabinet-profile p, .cabinet-kicker { color: #bfc6a9; font-size: 11px; }
+.cabinet-portrait { position: relative; display: grid; place-items: center; width: 64px; height: 64px; flex-shrink: 0; overflow: hidden; border: 1px solid #72785a; background: #3a4530; color: #b7b28b; font-size: 20px; }
+.cabinet-portrait-atlas { position: absolute; inset: 0; background-repeat: no-repeat; image-rendering: pixelated; }
+.cabinet-tenure { margin-bottom: 8px; color: #c3c7ae; font-size: 11px; }
+.cabinet-tradeoff { margin-top: 7px; color: #c6b997; }
+.cabinet-muted { color: #aebba2; font-size: 12px; }
+.cabinet-effects { display: grid; gap: 3px; margin: 6px 0; font-size: 11px; }
+.cabinet-effects > div { display: flex; justify-content: space-between; gap: 12px; }
+.cabinet-effects dt { color: #b9c6ab; }
+.cabinet-effects dd { margin: 0; flex-shrink: 0; color: #e1d8b7; font-variant-numeric: tabular-nums; }
+.cabinet-action-effects > strong { font-size: 12px; font-weight: 500; color: #e2d5ac; }
+.cabinet-action-effects .cabinet-muted { margin-top: 5px; }
+.cabinet-panel button { width: 100%; margin-top: 10px; padding: 9px; border: 1px solid #839166; border-radius: 3px; color: #f1ebd3; background: #435437; text-align: left; font-size: 12px; }
+.cabinet-panel button:hover:enabled { background: #586b46; }
+.cabinet-panel .cabinet-dismiss { background: #514734; border-color: #8d7d59; }
+.cabinet-panel .cabinet-dismiss:hover:enabled { background: #66583e; }
+.cabinet-candidates-title { margin: 18px 0 9px; }
+.cabinet-candidates { display: grid; gap: 12px; }
+.cabinet-problem { margin-top: 8px; padding: 9px; border-left: 2px solid #b29a63; background: #34372a; }
+.cabinet-problem.serious { border-color: #c5836d; }
+.cabinet-problem > strong { font-size: 12px; }
+.cabinet-problem > p { margin-top: 4px; color: #c7cbb7; }

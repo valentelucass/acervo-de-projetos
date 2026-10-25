@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "publisher": "Instituto Brasileiro de Geografia e Estatistica (IBGE)",
+  "collectionDate": "2026-10-21",
+  "meshReferencePeriod": null,
+  "meshVersion": "IBGE API de Malhas v3, latest unversioned snapshot; not asserted as 2024/2025",
+  "documentationUrl": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+  "catalogDocumentationUrl": "https://servicodados.ibge.gov.br/api/docs/localidades",
+  "apiMetadataCaveat": "IBGE documentation states metadata refer to original meshes, not the simplified geometry. Only official centroid coordinates are used for label anchors.",
+  "referenceArchive": {
+    "path": "br-uf-2025.zip",
+    "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_UF_2025.zip",
+    "referenceYear": 2025,
+    "collectedAt": "2026-10-21T22:17:22.000Z",
+    "lastModified": "2026-02-26T20:02:50.000Z",
+    "bytes": 14814182,
+    "sha256": "cdbbf05f79153802cbfa74d0c29814cd76a9c0b925aea910c9f04dffc28e6167",
+    "purpose": "Original annual official reference retained; NOT the geometry used by the runtime derivative.",
+    "crs": "SIRGAS 2000 (EPSG:4674)",
+    "encoding": "UTF-8"
+  },
+  "snapshots": [
+    {
+      "path": "br-uf-api-snapshot-2026-10-21.geojson",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo+json&qualidade=maxima&intrarregiao=UF",
+      "collectedAt": "2026-10-21T22:18:10.118Z",
+      "bytes": 1001279,
+      "sha256": "4435b2e0e62de6d68f5c5387e01efc31655242948ae9434b78a3b5b05582e497",
+      "contentType": "application/vnd.geo+json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-catalog-2026-10-21.json",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados?orderBy=id",
+      "collectedAt": "2026-10-21T22:18:10.088Z",
+      "bytes": 2446,
+      "sha256": "7ca1368dea3af83cba1af84ae8a7e88f1173c97586831d086cc8b3c1ba9c6596",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/11.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/11/metadados",
+      "collectedAt": "2026-10-21T22:18:10.149Z",
+      "bytes": 317,
+      "sha256": "81ec158f697a7e71bf329f6247f77154a40cf641b596ee45bfa3ecd60a139c53",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/12.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/12/metadados",
+      "collectedAt": "2026-10-21T22:18:10.193Z",
+      "bytes": 317,
+      "sha256": "95dfe99609fb3b714e6fda1c3c0621eeccba0ee5e2141c00e4e9c88004bc01fd",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/13.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/13/metadados",
+      "collectedAt": "2026-10-21T22:18:10.193Z",
+      "bytes": 315,
+      "sha256": "74d2c46923d869230b5402d07ee3795407344906e2563350965ccd519fd83c8b",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/14.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/14/metadados",
+      "collectedAt": "2026-10-21T22:18:10.218Z",
+      "bytes": 313,
+      "sha256": "e04325ad2800b52921c017c5ed7b07e4a4d0d5aa436f54069d1ff2a294500fb9",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/15.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/15/metadados",
+      "collectedAt": "2026-10-21T22:18:10.224Z",
+      "bytes": 314,
+      "sha256": "4f01ebcd77488514053a0da9fd8608370f6857d47f97f179377b4fcb3bac0ad0",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/16.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/16/metadados",
+      "collectedAt": "2026-10-21T22:18:10.218Z",
+      "bytes": 314,
+      "sha256": "1f2c2c5cdfc9022cb555db3bfeaf9fb3d30c2d6e573ea69c4efbe72ca32d9fd2",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/17.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/17/metadados",
+      "collectedAt": "2026-10-21T22:18:10.248Z",
+      "bytes": 318,
+      "sha256": "f24b1de57a8396eef4e79005b99ac16372807ff998d9f53f31d27dc09af8faf6",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/21.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/21/metadados",
+      "collectedAt": "2026-10-21T22:18:10.256Z",
+      "bytes": 317,
+      "sha256": "4d6cc74622e1edb4e8ea9e1ab983bf7a425c7c3e172a94d298d57e28e24f6d5b",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/22.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/22/metadados",
+      "collectedAt": "2026-10-21T22:18:10.249Z",
+      "bytes": 317,
+      "sha256": "c6d67e9cc04e8c362cc65f937559fda57cf7f966697f553f6b358166ccaabfec",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/23.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/23/metadados",
+      "collectedAt": "2026-10-21T22:18:10.278Z",
+      "bytes": 316,
+      "sha256": "b77f125edc83e5bcbea8540d673b44257868e1102d55151ada69efb51932532a",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/24.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/24/metadados",
+      "collectedAt": "2026-10-21T22:18:10.285Z",
+      "bytes": 315,
+      "sha256": "46129b525f2c77bb4bd0b41fedbc0d20960be03a8900bee04c664f452226f3eb",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/25.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/25/metadados",
+      "collectedAt": "2026-10-21T22:18:10.278Z",
+      "bytes": 314,
+      "sha256": "cc41c9cfe03835576e52b27c8b35a6cdbf4a4886c89abaa18ef532e6a13a6b0b",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/26.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/26/metadados",
+      "collectedAt": "2026-10-21T22:18:10.308Z",
+      "bytes": 315,
+      "sha256": "6c3a1dae42dd7022a97c0fcb82bc8710ae6524cb1bc3dfdd0eef28e7ec4937a2",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/27.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/27/metadados",
+      "collectedAt": "2026-10-21T22:18:10.314Z",
+      "bytes": 316,
+      "sha256": "7145d03ddb282cc173564691c7928259827d2ef4fa24e856babfe33d416f0c10",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/28.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/28/metadados",
+      "collectedAt": "2026-10-21T22:18:10.309Z",
+      "bytes": 315,
+      "sha256": "6df34ea451a9ea52c5455f9312ec48876b53916f36b19503360ce33890738c03",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/29.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/29/metadados",
+      "collectedAt": "2026-10-21T22:18:10.338Z",
+      "bytes": 318,
+      "sha256": "96dd82135fcf7449c9e757903e1e91317d239624f149ef90e5e4612c637a92bd",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/31.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/31/metadados",
+      "collectedAt": "2026-10-21T22:18:10.405Z",
+      "bytes": 319,
+      "sha256": "cd0c7eea5d37718c2b4712391722178ca209b088518339a9bf7d34341f799608",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/32.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/32/metadados",
+      "collectedAt": "2026-10-21T22:18:10.338Z",
+      "bytes": 318,
+      "sha256": "40edade5970fb6ae76921cf8f58b38f2e22137bb2a8889a014b5544a0460ad1a",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/33.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/33/metadados",
+      "collectedAt": "2026-10-21T22:18:10.426Z",
+      "bytes": 318,
+      "sha256": "7654f1694498a8c542a35e7c8acf52fbc2e9c3f546c35d38b929fb70bf0be41f",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/35.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/35/metadados",
+      "collectedAt": "2026-10-21T22:18:10.431Z",
+      "bytes": 317,
+      "sha256": "6834c279a96df491aedfa0dd1b0acfa9e63c538b3f713c8e5bcfc8d665669333",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/41.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/41/metadados",
+      "collectedAt": "2026-10-21T22:18:10.426Z",
+      "bytes": 319,
+      "sha256": "b7ae8c48c44d98ab9adbcd1b920701c429a6e31d90c2fabd204206dd74d63328",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/42.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/42/metadados",
+      "collectedAt": "2026-10-21T22:18:10.451Z",
+      "bytes": 317,
+      "sha256": "6f48db90e271c18d48a16fb7edab02e86574706f2d1b71eed62475d26be9b302",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/43.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/43/metadados",
+      "collectedAt": "2026-10-21T22:18:10.458Z",
+      "bytes": 319,
+      "sha256": "06156873ae9c5463d7f9e798825d6cc5bb4d72addf3912284a078c1f8454b4d0",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/50.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/50/metadados",
+      "collectedAt": "2026-10-21T22:18:10.451Z",
+      "bytes": 319,
+      "sha256": "0d7603086aecab6cfaa921bfa06930a8f7634a28aca31c52c1a069f20c1fece5",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/51.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/51/metadados",
+      "collectedAt": "2026-10-21T22:18:10.480Z",
+      "bytes": 316,
+      "sha256": "e4f44a289530b83699050b6b2087b6db63905caf7f096e28644d003e2b6d573e",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/52.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/52/metadados",
+      "collectedAt": "2026-10-21T22:18:10.485Z",
+      "bytes": 318,
+      "sha256": "471aa759a99b354ace9a5ab3df148c6f38c3bb3d957f54df92a866a3a9119696",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "path": "uf-metadata/53.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/53/metadados",
+      "collectedAt": "2026-10-21T22:18:10.480Z",
+      "bytes": 315,
+      "sha256": "fb3436f5036671c9491233abaa24cc240e1f50152227e5b8cd222c0aae98baf5",
+      "contentType": "application/json; charset=utf-8",
+      "lastModified": null
+    }
+  ]
+}

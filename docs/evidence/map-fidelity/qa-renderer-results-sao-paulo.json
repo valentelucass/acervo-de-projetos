@@ -1,0 +1,2357 @@
+{
+  "note": "Chrome headless final WebGL renderer, software ANGLE/SwiftShader; no native host/server. Reduced motion keeps cloud/ship phases fixed for cold/warm comparison. Color samples are diagnostics, not geometric truth; dark green shadows are excluded from visible-blue detection.",
+  "renderer": {
+    "context": "WebGL2RenderingContext",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "vendor": "WebKit",
+    "draws": 730,
+    "dataset": {
+      "cameraZoom": "1.0000",
+      "cameraScale": "4.000000",
+      "cameraX": "0.000",
+      "cameraY": "20.000",
+      "terrainTiles": "0",
+      "mapDetail": "coarse",
+      "exploredCountry": "",
+      "selectedCountry": "",
+      "regions": "unloaded",
+      "regionCount": "0",
+      "regionCachedCountries": "0",
+      "cachedLabels": "0",
+      "miniatureSprites": "0",
+      "miniatureCities": "0",
+      "miniatureAtlas": "unloaded",
+      "clouds": "22",
+      "cloudAnimation": "paused",
+      "cloudSpace": "world",
+      "cloudAllocated": "23",
+      "firstCloud": "{\"id\":\"macro:3:0:0\",\"groupId\":\"macro:3:0\",\"renderId\":\"macro:3:0:0:0\",\"style\":\"dense-shadowed\",\"x\":208.28695536046612,\"y\":16.978378216676912,\"width\":9.817515278262382,\"screenWidth\":39.27006111304953}",
+      "urbanAllocated": "0",
+      "urbanMetropolis": "0",
+      "urbanCapitals": "0",
+      "urbanSmokeEmitters": "0",
+      "urbanSmokePuffs": "0",
+      "urbanSmokeAllocated": "0",
+      "coastalScene": "inactive",
+      "coastalOpacity": "0",
+      "coastalSprites": "0",
+      "coastalAllocated": "0",
+      "coastalGeography": "unprepared",
+      "coastalPreparing": "false",
+      "coastalReady": "false",
+      "coastalPrepareMs": "0.00",
+      "urbanGround": "loading",
+      "urbanGroundChunks": "0",
+      "urbanGroundPending": "0",
+      "urbanGroundTrees": "0",
+      "urbanGroundPrepareMs": "0.00",
+      "urbanBiomeReady": "true",
+      "urbanGroundGeography": "ADM0-coast",
+      "physicalGeography": "loading",
+      "physicalRiverLines": "0"
+    }
+  },
+  "finalDrawCalls": 1951,
+  "viewport": {
+    "width": 1440,
+    "height": 720
+  },
+  "errors": [],
+  "warnings": [],
+  "failed": [],
+  "focusEvents": [
+    {
+      "focusReady": {
+        "countryCode": "BRA",
+        "longitude": -46.626966,
+        "latitude": -23.556734,
+        "zoom": 192,
+        "elapsedMs": 12528
+      },
+      "data": {
+        "cameraZoom": "192.0000",
+        "cameraScale": "768.000000",
+        "cameraX": "-101710.490",
+        "cameraY": "-83011.572",
+        "terrainTiles": "1",
+        "mapDetail": "fine",
+        "exploredCountry": "BRA",
+        "selectedCountry": "BRA",
+        "regions": "visible",
+        "regionCount": "27",
+        "regionCachedCountries": "1",
+        "cachedLabels": "6",
+        "miniatureSprites": "125",
+        "miniatureCities": "16",
+        "miniatureAtlas": "ready",
+        "clouds": "24",
+        "cloudAnimation": "paused",
+        "cloudSpace": "world",
+        "cloudAllocated": "24",
+        "firstCloud": "{\"id\":\"local:276:237:0\",\"groupId\":\"local:276:237\",\"renderId\":\"local:276:237:0:0\",\"style\":\"thin-sparse\",\"x\":132.64002142933222,\"y\":108.9746359933418,\"width\":0.07618323615462434,\"screenWidth\":58.50872536675149}",
+        "urbanAllocated": "299",
+        "urbanMetropolis": "0",
+        "urbanCapitals": "0",
+        "urbanSmokeEmitters": "0",
+        "urbanSmokePuffs": "0",
+        "urbanSmokeAllocated": "18",
+        "coastalScene": "active",
+        "coastalOpacity": "1",
+        "coastalSprites": "4133",
+        "coastalAllocated": "4133",
+        "coastalGeography": "Natural-Earth-ADM0",
+        "coastalPreparing": "false",
+        "coastalReady": "true",
+        "coastalPrepareMs": "1407.00",
+        "urbanGround": "ready",
+        "urbanGroundChunks": "6",
+        "urbanGroundPending": "0",
+        "urbanGroundTrees": "136",
+        "urbanGroundPrepareMs": "173.50",
+        "urbanBiomeReady": "true",
+        "urbanGroundGeography": "ADM0-and-vector-lakes",
+        "physicalGeography": "ADM0-10m-and-vector-lakes",
+        "physicalRiverLines": "2442"
+      }
+    }
+  ],
+  "warningEvents": [],
+  "delivered": {
+    "index.html": {
+      "sha256": "c22a9df9096d39f9ffe0a4e9f4c4270ce62dd7cbe51edab6f81ba73a68273471",
+      "bytes": 958
+    },
+    "assets/index-Dl1lgDsH.js": {
+      "sha256": "a7cf0c9be77a5df2e94117ec46828daa7ec515c9d05e2e520ce4894fe9a41854",
+      "bytes": 636064
+    },
+    "assets/rolldown-runtime-CO0Nlsmt.js": {
+      "sha256": "06d0ca74a36acf0cd424580b87536771e52fa6b7446cb0dc731e599131e54384",
+      "bytes": 1173
+    },
+    "assets/index-EQW4kqoW.css": {
+      "sha256": "7736ec4d96b7bc46607fc3c023ad14d8b4f9c2efeb24bc42c06b8692ed79561a",
+      "bytes": 25089
+    },
+    "assets/canvasUtils-zBTPw1Tv.js": {
+      "sha256": "bc6c6b2ad9d798d708430904bf732801ccbbc60af080ea75ef04df68bd0594e0",
+      "bytes": 12724
+    },
+    "assets/getTextureBatchBindGroup-JW-bpELV.js": {
+      "sha256": "32cc35fdf772f3b99d39bffaba02a34276e9dfd251530bbc85778e87f94c488b",
+      "bytes": 1027
+    },
+    "assets/getTexelRangeRects-Bfc39BRQ.js": {
+      "sha256": "922e94437a4f1484f2f166397b0e1681a43c20148574744c35aa81d004f80fc8",
+      "bytes": 18629
+    },
+    "assets/RenderTargetSystem-Bfebag99.js": {
+      "sha256": "e1ecff8631bc67f9517f561c25618f1ff5b0fec52b0148042f363df18b609493",
+      "bytes": 177039
+    },
+    "assets/Geometry-B-SY3TbX.js": {
+      "sha256": "31a5065ed90c365e46e4c84cd2e07c6146f78144c8543d06b712e4f291190967",
+      "bytes": 362371
+    },
+    "assets/map-view-DursuBUV.js": {
+      "sha256": "6fe1a4818dd4f77916a1e11a4485cb960416ae9c9b84d40d73317395fb4c4060",
+      "bytes": 907884
+    },
+    "branding/atlas-logo-v1.png": {
+      "sha256": "5286a49c2556ae22b4a9b159f7781f0bc13404ee5f87b5e3505c99a8c86b7e8d",
+      "bytes": 558335
+    },
+    "branding/favicon-v1.png": {
+      "sha256": "e4e453611653a95a056617ff6b82e8ec2d070802955911767215206236fa99ed",
+      "bytes": 1950
+    },
+    "country-catalog/catalog.json": {
+      "sha256": "18d754a2d73d628078343e89d075bcd4beb3b09b6c19f06d05f3baddb5e46cd0",
+      "bytes": 258711
+    },
+    "maps/terrain/terrain.json": {
+      "sha256": "9a180bcd9d7bf50a8e31adfbdbaca95f83c9966f3ebd85611a05a58c19536fdd",
+      "bytes": 15494
+    },
+    "maps/world.json": {
+      "sha256": "372a797b0f48c025c3e7204a3d36fd0501c6a4cb1110c5226d0f3998b47e24e1",
+      "bytes": 2320177
+    },
+    "assets/WebGLRenderer-Fqxbu1PQ.js": {
+      "sha256": "c5eaf64ff8dbc3f42d17b326f55aef2150c5f0b483e33d8ad601899a75db7a3f",
+      "bytes": 61
+    },
+    "assets/init-2Ti7D37g.js": {
+      "sha256": "4787d700e88383e09a8e8a116bf43dd98a7d3f9b1606d6cfd467b3cc4999f1e2",
+      "bytes": 31833
+    },
+    "assets/browserAll-DRZbo4M5.js": {
+      "sha256": "a7b618f6b941dd11871a32c49a26a7c11af8bfb66e5069c531f492c1b0027a6e",
+      "bytes": 103502
+    },
+    "maps/terrain/pixel-base-map.png": {
+      "sha256": "26cb60f7108def51405fb953d0618d8c14f7da35d0db533af8c89f2a24d07cb1",
+      "bytes": 3007325
+    },
+    "art/clouds/cloud-styles-v1.json": {
+      "sha256": "5f5bee1bb2b56d828632ca825c7fa078ebe17dff4ca68ea4cf0cd0b72c7f9078",
+      "bytes": 1015
+    },
+    "art/clouds/cloud-study-03-thin-sparse-v2.png": {
+      "sha256": "d970c0c5d745fddc4313b76a6697f204fc7c8c491cfab5f0d0b0c36cdcb57269",
+      "bytes": 343495
+    },
+    "art/clouds/cloud-study-02-low-banks-v1.png": {
+      "sha256": "c53a03dd87c8e0652213b9d6d9717ce4928b9c8809fd19b63bcee535dc108602",
+      "bytes": 617364
+    },
+    "art/clouds/cloud-study-04-dense-shadowed-v1.png": {
+      "sha256": "cfed9c045a47b43043bd2dd947228250341b6b98393ab9c1632f5db72904dba3",
+      "bytes": 773044
+    },
+    "art/clouds/cloud-study-01-compact-cumulus-v2.png": {
+      "sha256": "945526cf9d0f5d591a3103f2498eb5597a2e11ab255e1e58e13d3f1f9be3c937",
+      "bytes": 1155310
+    },
+    "country-catalog/flags/gb.svg": {
+      "sha256": "c8be1e7208798a4ae692ee1e937065d498bb29e741943f6172b29118b8ed8066",
+      "bytes": 504
+    },
+    "country-catalog/flags/ax.svg": {
+      "sha256": "1f2bddd37b8663637561e785b3dd0286a9dd6b9966d2a7955ff5d3bfb87654a4",
+      "bytes": 556
+    },
+    "country-catalog/flags/de.svg": {
+      "sha256": "efd480af5a154a7651f29da23ee0d09dbc892410fb4041898ddf8face336c575",
+      "bytes": 221
+    },
+    "country-catalog/flags/afghanistan-emirate.svg": {
+      "sha256": "fc326ebb964d9a50e31984495d1cf94f810a8af2ecaac5615001358404a389be",
+      "bytes": 37065
+    },
+    "country-catalog/flags/za.svg": {
+      "sha256": "1755a5e16f1c9f5120e4871e8454bdee663beb4fb4827012bcd02cb9044249c2",
+      "bytes": 860
+    },
+    "country-catalog/flags/al.svg": {
+      "sha256": "4ae4d2950f6a08528639700e48d19930b964478a2548cb9bf41b898c2b757b11",
+      "bytes": 3126
+    },
+    "country-catalog/flags/ad.svg": {
+      "sha256": "1914f0d751b810056fdde2fa27d5c255082b4eeaa5942f8ac27e48dca3a377ed",
+      "bytes": 30510
+    },
+    "country-catalog/flags/dz.svg": {
+      "sha256": "9ea0cf93222ab7b5e7b77b9576afcad80dad1eff33827e8e58dbfbb42aeb8213",
+      "bytes": 294
+    },
+    "country-catalog/flags/ao.svg": {
+      "sha256": "3a4b1f9b0c95729b128ed86c7446ce82733f29ad9f6387e7a2ca951fa488e763",
+      "bytes": 1602
+    },
+    "country-catalog/flags/ag.svg": {
+      "sha256": "131282135f0f5cfca72efa3a6dc6a3392b5999b5b15e1cbd0f3f73253c24080d",
+      "bytes": 743
+    },
+    "country-catalog/flags/ai.svg": {
+      "sha256": "974c6af4adba3aed291f00a7eddaa8940853f8a7ca9be0c17ff8064714f27c51",
+      "bytes": 2304
+    },
+    "country-catalog/flags/am.svg": {
+      "sha256": "efb6cdaad5658ae5024c86b099a96c4e3769028894240f4015cbc090a0e90e0f",
+      "bytes": 228
+    },
+    "country-catalog/flags/ar.svg": {
+      "sha256": "da39bfbe83fd35fae781f605c4a297b632f03ccf72d4cb0499e86dac8370663d",
+      "bytes": 3461
+    },
+    "country-catalog/flags/au.svg": {
+      "sha256": "cbb2206c5e59a25d79228306af973666a191e163f0ae337681f447977e6edb18",
+      "bytes": 1296
+    },
+    "country-catalog/flags/aw.svg": {
+      "sha256": "6cabd9394138d55a421da65a8a5b7aebd612c5df48d97fd23790ebfbd59bd1ac",
+      "bytes": 9003
+    },
+    "country-catalog/flags/at.svg": {
+      "sha256": "c0e5cb3c1d59fd002afd6e2b0dd03787677ca3c9e7b2321f4af6d9e28256ebcd",
+      "bytes": 195
+    },
+    "country-catalog/flags/az.svg": {
+      "sha256": "33ad245b2125c36fbf0f863b0edd5c85cbef37587900e101db3a615870504502",
+      "bytes": 501
+    },
+    "country-catalog/flags/sa.svg": {
+      "sha256": "5738c8cfca5fea63587cbcf69237996c8ce6283f8016853150686f37311b620e",
+      "bytes": 9968
+    },
+    "country-catalog/flags/bb.svg": {
+      "sha256": "46cfd88ab5ea96e75627e044d008462586fbd04a346205dfd258984a46ffc27a",
+      "bytes": 628
+    },
+    "country-catalog/flags/bd.svg": {
+      "sha256": "1aabb4a772651fb9a673660233d5bc6f3d78dfc71df09d567769bc97b9eb554f",
+      "bytes": 187
+    },
+    "country-catalog/flags/bh.svg": {
+      "sha256": "7a519f58c9007731d70a975a48cc81fcf516ab52ab972f9739eace370431e0c2",
+      "bytes": 252
+    },
+    "country-catalog/flags/bs.svg": {
+      "sha256": "1f179c39f296e5e3e062114d62fea394ff0ea487bd29cdffbe3837b7238d46dc",
+      "bytes": 557
+    },
+    "country-catalog/flags/cg.svg": {
+      "sha256": "628dcfc7f00ab09cc9074b837863c31fe4472c7c3e17c30e233332d94c37585b",
+      "bytes": 470
+    },
+    "country-catalog/flags/sk.svg": {
+      "sha256": "578d0693bc95214334248b47c5719dd01cfc9839bd909a726df045d499fabbb6",
+      "bytes": 1182
+    },
+    "country-catalog/flags/br.svg": {
+      "sha256": "b0a912826c3ffd7287435ebed66e18fe058e992309c00dc10b430dd41a29ba91",
+      "bytes": 7140
+    },
+    "country-catalog/flags/gi.svg": {
+      "sha256": "483f5768d4c360c28a751dd121872ed9a2f6568fc358816a95378284526e1d0b",
+      "bytes": 2889
+    },
+    "maps/physical-water-regional.json": {
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d",
+      "bytes": 1491791
+    },
+    "maps/terrain/tiles/r3-c4.png": {
+      "sha256": "e088ecc173971a7732f0376c9160221cb6aa1c4c2bf44363702de111531ae901",
+      "bytes": 831577
+    },
+    "maps/world-regions.json": {
+      "sha256": "7cbb460d7393d854f58a3c76b611266c51daee93db89937842b0e3944385644b",
+      "bytes": 15553
+    },
+    "maps/physical-water.json": {
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3",
+      "bytes": 3983447
+    },
+    "maps/world-places.json": {
+      "sha256": "955d0c02afe1cb51a39cd8ba8b3be6559d33fdcbf66be88205f28ead1222c16f",
+      "bytes": 2220804
+    },
+    "art/miniature-world-v2.json": {
+      "sha256": "7be6920e95573e3ddc724ae6f5303645bd47c2ce9d14fbf2c56cfb0bbc6a43e4",
+      "bytes": 1893
+    },
+    "maps/physical-rivers.json": {
+      "sha256": "fbabf348b20a127a56934d7455c113441fc031f5db8e81e25bdbdca8f55f359d",
+      "bytes": 6050875
+    },
+    "maps/regions/BRA.json": {
+      "sha256": "4c9f120f1db70658253c771ec575c9eb98c80e6d44945d5a41b75a187017bf3c",
+      "bytes": 1007721
+    },
+    "maps/world-detail.json": {
+      "sha256": "1c9887bc528d0cb4a663bfe82f0d507a1d18d737d71c73efb2fbe935fc458e98",
+      "bytes": 12443634
+    },
+    "art/miniature-world-v2.png": {
+      "sha256": "23b17ed4ecce5451685f441b31575c4b7af79a523250146a8c6778db70da962a",
+      "bytes": 2070247
+    },
+    "art/ocean-water-v1.png": {
+      "sha256": "24a8394cd8773854d5fe0328819f2fd98f6af5b5d39bda36495e7f36dfdad775",
+      "bytes": 1802498
+    }
+  },
+  "results": [
+    {
+      "name": "sao-paulo-192-final",
+      "filename": "qa-palette-sao-paulo-192-final.png",
+      "sha256": "be1827e52bfcbe716ea5821d54aebfa4debf685dea5d1040ecc77b59567ffbc0",
+      "width": 1440,
+      "height": 720,
+      "data": {
+        "cameraZoom": "192.0000",
+        "cameraScale": "768.000000",
+        "cameraX": "-101710.490",
+        "cameraY": "-83011.572",
+        "terrainTiles": "1",
+        "mapDetail": "fine",
+        "exploredCountry": "BRA",
+        "selectedCountry": "BRA",
+        "regions": "visible",
+        "regionCount": "27",
+        "regionCachedCountries": "1",
+        "cachedLabels": "6",
+        "miniatureSprites": "125",
+        "miniatureCities": "16",
+        "miniatureAtlas": "ready",
+        "clouds": "24",
+        "cloudAnimation": "paused",
+        "cloudSpace": "world",
+        "cloudAllocated": "24",
+        "firstCloud": "{\"id\":\"local:276:237:0\",\"groupId\":\"local:276:237\",\"renderId\":\"local:276:237:0:0\",\"style\":\"thin-sparse\",\"x\":132.64002142933222,\"y\":108.9746359933418,\"width\":0.07618323615462434,\"screenWidth\":58.50872536675149}",
+        "urbanAllocated": "299",
+        "urbanMetropolis": "0",
+        "urbanCapitals": "0",
+        "urbanSmokeEmitters": "0",
+        "urbanSmokePuffs": "0",
+        "urbanSmokeAllocated": "18",
+        "coastalScene": "active",
+        "coastalOpacity": "1",
+        "coastalSprites": "4133",
+        "coastalAllocated": "4133",
+        "coastalGeography": "Natural-Earth-ADM0",
+        "coastalPreparing": "false",
+        "coastalReady": "true",
+        "coastalPrepareMs": "1407.00",
+        "urbanGround": "ready",
+        "urbanGroundChunks": "6",
+        "urbanGroundPending": "0",
+        "urbanGroundTrees": "136",
+        "urbanGroundPrepareMs": "173.50",
+        "urbanBiomeReady": "true",
+        "urbanGroundGeography": "ADM0-and-vector-lakes",
+        "physicalGeography": "ADM0-10m-and-vector-lakes",
+        "physicalRiverLines": "2442"
+      },
+      "samples": [
+        {
+          "point": [
+            -47.51238281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.140067708333333
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            127,
+            152,
+            83,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.140067708333333
+          ],
+          "rgba": [
+            117,
+            145,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            110,
+            140,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            113,
+            141,
+            73,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.140067708333333
+          ],
+          "rgba": [
+            107,
+            138,
+            73,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            117,
+            147,
+            64,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            104,
+            134,
+            63,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.140067708333333
+          ],
+          "rgba": [
+            50,
+            92,
+            48,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            109,
+            137,
+            70,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            113,
+            139,
+            71,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.140067708333333
+          ],
+          "rgba": [
+            114,
+            140,
+            71,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.140067708333333
+          ],
+          "rgba": [
+            119,
+            144,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.140067708333333
+          ],
+          "rgba": [
+            116,
+            141,
+            72,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.244234375000005
+          ],
+          "rgba": [
+            94,
+            116,
+            143,
+            255
+          ],
+          "blue": true,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            126,
+            151,
+            82,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.244234375000005
+          ],
+          "rgba": [
+            105,
+            137,
+            73,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            93,
+            129,
+            68,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            105,
+            144,
+            11,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.244234375000005
+          ],
+          "rgba": [
+            75,
+            117,
+            59,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            112,
+            138,
+            72,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            74,
+            112,
+            14,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.244234375000005
+          ],
+          "rgba": [
+            127,
+            160,
+            9,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            111,
+            140,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            125,
+            150,
+            81,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.244234375000005
+          ],
+          "rgba": [
+            36,
+            83,
+            17,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.244234375000005
+          ],
+          "rgba": [
+            115,
+            143,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.244234375000005
+          ],
+          "rgba": [
+            109,
+            140,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            125,
+            150,
+            81,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.348401041666662
+          ],
+          "rgba": [
+            125,
+            150,
+            81,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.348401041666662
+          ],
+          "rgba": [
+            94,
+            128,
+            64,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            129,
+            166,
+            16,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            121,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.348401041666662
+          ],
+          "rgba": [
+            110,
+            140,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            69,
+            110,
+            8,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.348401041666662
+          ],
+          "rgba": [
+            75,
+            119,
+            8,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            114,
+            146,
+            11,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            12,
+            55,
+            17,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.348401041666662
+          ],
+          "rgba": [
+            0,
+            22,
+            22,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.348401041666662
+          ],
+          "rgba": [
+            120,
+            153,
+            10,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.348401041666662
+          ],
+          "rgba": [
+            46,
+            93,
+            14,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            119,
+            144,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            119,
+            144,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.452567708333333
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            62,
+            111,
+            58,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.452567708333333
+          ],
+          "rgba": [
+            60,
+            101,
+            16,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            69,
+            113,
+            55,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.452567708333333
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.452567708333333
+          ],
+          "rgba": [
+            1,
+            29,
+            28,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            3,
+            42,
+            32,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            42,
+            96,
+            46,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.452567708333333
+          ],
+          "rgba": [
+            3,
+            49,
+            30,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.452567708333333
+          ],
+          "rgba": [
+            52,
+            92,
+            11,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.452567708333333
+          ],
+          "rgba": [
+            0,
+            21,
+            20,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            126,
+            151,
+            82,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            126,
+            151,
+            82,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.556734375000005
+          ],
+          "rgba": [
+            128,
+            153,
+            84,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            105,
+            147,
+            13,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            103,
+            136,
+            73,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.556734375000005
+          ],
+          "rgba": [
+            119,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            125,
+            150,
+            81,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.556734375000005
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            93,
+            135,
+            11,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.556734375000005
+          ],
+          "rgba": [
+            79,
+            120,
+            61,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            65,
+            110,
+            10,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            18,
+            60,
+            20,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.556734375000005
+          ],
+          "rgba": [
+            123,
+            148,
+            79,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.556734375000005
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.556734375000005
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            126,
+            151,
+            82,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.660901041666662
+          ],
+          "rgba": [
+            97,
+            132,
+            70,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            78,
+            121,
+            63,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.660901041666662
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            49,
+            86,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            118,
+            143,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.660901041666662
+          ],
+          "rgba": [
+            124,
+            149,
+            80,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            107,
+            136,
+            70,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.660901041666662
+          ],
+          "rgba": [
+            41,
+            78,
+            13,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            105,
+            135,
+            71,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            24,
+            71,
+            36,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.660901041666662
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.660901041666662
+          ],
+          "rgba": [
+            119,
+            144,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.660901041666662
+          ],
+          "rgba": [
+            70,
+            113,
+            56,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            105,
+            135,
+            70,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            94,
+            130,
+            68,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.765067708333333
+          ],
+          "rgba": [
+            62,
+            96,
+            5,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            106,
+            137,
+            72,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            120,
+            145,
+            76,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.765067708333333
+          ],
+          "rgba": [
+            122,
+            147,
+            78,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            22,
+            61,
+            16,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            111,
+            156,
+            12,
+            255
+          ],
+          "blue": false,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.765067708333333
+          ],
+          "rgba": [
+            3,
+            42,
+            26,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            2,
+            31,
+            26,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            2,
+            40,
+            28,
+            255
+          ],
+          "blue": false,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.765067708333333
+          ],
+          "rgba": [
+            69,
+            111,
+            9,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            119,
+            144,
+            75,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.765067708333333
+          ],
+          "rgba": [
+            12,
+            61,
+            23,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.765067708333333
+          ],
+          "rgba": [
+            97,
+            130,
+            66,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.765067708333333
+          ],
+          "rgba": [
+            19,
+            105,
+            133,
+            255
+          ],
+          "blue": true,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -47.51238281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            118,
+            143,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.408216145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            99,
+            132,
+            67,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.30404947916665,
+            -23.869234375000005
+          ],
+          "rgba": [
+            74,
+            117,
+            60,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.19988281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            109,
+            139,
+            74,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -47.095716145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            92,
+            128,
+            66,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.99154947916665,
+            -23.869234375000005
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.88738281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            19,
+            57,
+            16,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.783216145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            29,
+            80,
+            21,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.67904947916665,
+            -23.869234375000005
+          ],
+          "rgba": [
+            121,
+            146,
+            77,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.57488281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            26,
+            76,
+            12,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.470716145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            205,
+            78,
+            35,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.36654947916665,
+            -23.869234375000005
+          ],
+          "rgba": [
+            97,
+            130,
+            65,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.26238281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            19,
+            61,
+            25,
+            255
+          ],
+          "blue": false,
+          "expectedWater": false
+        },
+        {
+          "point": [
+            -46.158216145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            58,
+            92,
+            92,
+            255
+          ],
+          "blue": false,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -46.05404947916665,
+            -23.869234375000005
+          ],
+          "rgba": [
+            9,
+            75,
+            121,
+            255
+          ],
+          "blue": true,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -45.94988281249999,
+            -23.869234375000005
+          ],
+          "rgba": [
+            9,
+            78,
+            124,
+            255
+          ],
+          "blue": true,
+          "expectedWater": true
+        },
+        {
+          "point": [
+            -45.845716145833336,
+            -23.869234375000005
+          ],
+          "rgba": [
+            7,
+            70,
+            116,
+            255
+          ],
+          "blue": true,
+          "expectedWater": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "central-land",
+          "point": [
+            -46.626966,
+            -23.556734
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            255,
+            228,
+            162,
+            255
+          ]
+        }
+      ],
+      "mapAttribution": [
+        {
+          "text": "© OpenStreetMap contributors · ODbL",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "x": 1231.84375,
+          "y": 704,
+          "width": 198.15625,
+          "height": 16
+        }
+      ],
+      "blueOnVectorLand": 1,
+      "nonBlueOnVectorWater": 3
+    }
+  ]
+}

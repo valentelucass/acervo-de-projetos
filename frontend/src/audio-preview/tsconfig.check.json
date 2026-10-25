@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.test.json",
+  "compilerOptions": { "noEmit": true },
+  "include": ["../audio/**/*.ts", "../audio/**/*.tsx", "./index.ts"],
+  "exclude": []
+}

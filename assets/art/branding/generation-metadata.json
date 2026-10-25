@@ -1,0 +1,135 @@
+{
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "date": "2026-10-21",
+  "prompts": [
+    {
+      "id": "mark-original-v1",
+      "role": "New logo-brand emblem",
+      "text": "Use case: logo-brand.\nAsset type: original pixel-art emblem for Atlas of Influence, a modern civilian geopolitical strategy and development game; square master for app icon, 32px/48px toolbar mark and favicon.\nPrimary request: a compact, memorable globe-and-compass emblem in deliberate crisp PIXEL ART, on a genuinely transparent alpha background.\nSubject: a deep navy round globe medallion with a few simple emerald/olive land shapes, enclosed by a clean warm ivory and muted brass compass ring. A single clear north-pointing compass needle makes an unmistakable silhouette. The continents are symbolic logo shapes, not a claim to a precise geographic map. Keep the design compact and balanced, no lettering anywhere.\nStyle/medium: polished retro strategy-game pixel art drawn on an approximately 48x48 logical pixel grid and enlarged with hard nearest-neighbor square pixel clusters. Carefully limited colors, stepped contours, broad readable planes, little shallow sprite depth; not smooth vector geometry, not 3D.\nColor palette: ocean navy, restrained coastal teal and emerald green, warm ivory, muted antique gold highlights, darker blue outlines. Compatible with a dark charcoal-and-olive game HUD.\nComposition: one complete emblem centered in a square canvas, occupying about 82% of its width and height, generous fully transparent margins, strong readable silhouette at 16px. Prioritize clean bold masses and very few internal details. No surrounding badge panel.\nConstraints: actual transparency, no background color, no checkerboard drawing, no text, no title, no letters, no numbers, no watermarks. No glow, blur, gradients, soft broad shadows, tiny decorative scratches, flags, crown, weapons, military symbols, generic glossy app icon or rounded-square tile. Create a new original brand mark, not a stock clip-art compass.",
+      "cachePath": "C:/Users/lucas/.codex/generated_images/01a16149-a976-7cb3-8849-9d257247b99a/exec-eb5a4bfa-1658-48d2-bd19-d65e9eddea19.png",
+      "file": "atlas-mark-original-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "5f1a9621979d162e702473e8c66b2509cb135fdd4c8bba0e402fd9135c26a19c",
+      "bytes": 908875,
+      "alpha0": 875428,
+      "alpha255": 1895,
+      "alphaAtLeast240": 672537,
+      "alphaBoxNonZero": [
+        0,
+        25,
+        1244,
+        1254
+      ],
+      "alphaBoxAtLeast8": [
+        65,
+        59,
+        1187,
+        1195
+      ]
+    },
+    {
+      "id": "logo-original-v1",
+      "role": "First horizontal logo, retained as authoring iteration",
+      "text": "Use case: compositing.\nAsset type: horizontal PIXEL ART logo lockup for the dark toolbar and title screens of Atlas of Influence.\nEdit target: the attached square globe-and-compass emblem. Preserve its complete silhouette, compass geometry, gold/ivory ring, navy ocean, green symbolic land shapes, pixel-art style and colors. Do not redesign the emblem.\nPrimary request: turn this into a polished very wide horizontal logo: emblem on the left, exact title on its right, with a genuinely transparent alpha background. The useful artwork should form an approximately 5.5:1 horizontal lockup, with tight balanced spacing and generous transparent outer margins.\nText (verbatim, exactly): \"ATLAS OF INFLUENCE\".\nTypography: all three words in one continuous horizontal line, custom crisp squared PIXEL ART capitals with subtle classic atlas-book character, ivory lit faces with restrained muted brass shadow below and dark navy keyline for contrast. ATLAS and INFLUENCE equal cap height; OF may be slightly smaller, aligned on the same visual center. Keep the whole title readable at about 280px useful width. No extra words, subtitle, slogan, date or decorative text.\nComposition: emblem height about twice the capital height, title to its right, no box, no plaque, no rectangular background. Keep the emblem complete and isolated; do not put the title across the globe.\nConstraints: true transparent background, preserve existing transparency. Hard stepped pixel clusters, no smooth vector type, no blurry glow, no antialias halo, no neon, no gradients, no photorealistic metal, no added symbols or flags. Exact spelling A T L A S / O F / I N F L U E N C E. No other text.",
+      "cachePath": "C:/Users/lucas/.codex/generated_images/01a16149-a976-7cb3-8849-9d257247b99a/exec-5723a903-562a-43d8-be94-5ec0435796a3.png",
+      "file": "atlas-logo-original-v1.png",
+      "width": 2079,
+      "height": 756,
+      "mode": "RGBA",
+      "sha256": "534d000fe799e534f6d1a75bc8d7eca631fcf8e9f52b2e3482cb18ea9952b88d",
+      "bytes": 697925,
+      "alpha0": 1141307,
+      "alpha255": 3934,
+      "alphaAtLeast240": 387118,
+      "alphaBoxNonZero": [
+        29,
+        83,
+        2049,
+        700
+      ],
+      "alphaBoxAtLeast8": [
+        32,
+        110,
+        2046,
+        661
+      ]
+    },
+    {
+      "id": "logo-original-v2",
+      "role": "Selected horizontal logo, relative layout refinement",
+      "text": "Use case: precise-object-edit.\nEdit target: the attached Atlas of Influence pixel-art logo.\nChange ONLY the relative layout/scale: shrink the globe-and-compass emblem on the left to about 55% of its current height, keep the wordmark at its present height and design, move the wordmark closer to the smaller emblem, and vertically center them. The emblem's overall height INCLUDING every compass point should be about 1.4 times the capital height of ATLAS and INFLUENCE, rather than the current oversized emblem.\nPreserve the exact title \"ATLAS OF INFLUENCE\", all spelling, letterforms, hard pixel-art treatment, ivory/gold/navy/green palette and the recognizable globe-compass design. Keep all text on one line. Do not redraw, crop off or distort any compass point.\nComposition goal: a tight useful horizontal lockup approximately 6:1, practical for a game toolbar 250px wide by 40px tall. Transparent padding around complete artwork. No background, no box, no glow, no new art or text. Preserve actual transparent alpha outside the logo.",
+      "cachePath": "C:/Users/lucas/.codex/generated_images/01a16149-a976-7cb3-8849-9d257247b99a/exec-63e3ea47-120f-4a80-aaef-38efc0d477eb.png",
+      "file": "atlas-logo-original-v2.png",
+      "width": 2079,
+      "height": 756,
+      "mode": "RGBA",
+      "sha256": "aedf51712c040f54149e3fd4d3c9c8b5d37bebbeddd95e1a3f6437a213822a8f",
+      "bytes": 573846,
+      "alpha0": 1246485,
+      "alpha255": 1472,
+      "alphaAtLeast240": 288212,
+      "alphaBoxNonZero": [
+        0,
+        107,
+        1935,
+        716
+      ],
+      "alphaBoxAtLeast8": [
+        161,
+        184,
+        1933,
+        568
+      ]
+    }
+  ],
+  "selectedMark": "atlas-mark-original-v1.png",
+  "selectedLogo": "atlas-logo-original-v2.png",
+  "transformations": {
+    "mark": {
+      "cropBox": [
+        34,
+        35,
+        1218,
+        1219
+      ],
+      "boundingBoxThreshold": 8,
+      "squareOutput": [
+        512,
+        512
+      ],
+      "resize": "nearest-neighbor"
+    },
+    "logo": {
+      "cropBox": [
+        145,
+        168,
+        1949,
+        584
+      ],
+      "boundingBoxThreshold": 8,
+      "paddingPixels": 16,
+      "output": [
+        1804,
+        416
+      ],
+      "resize": "none"
+    },
+    "icons": {
+      "sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "resize": "nearest-neighbor from atlas-mark-v1.png",
+      "icoPackaging": "ICO directory with seven unchanged RGBA PNG payloads"
+    },
+    "alpha": "No pixel-alpha thresholding or painting; threshold only chooses crop bounds, original PNGs are byte-identical copies."
+  }
+}

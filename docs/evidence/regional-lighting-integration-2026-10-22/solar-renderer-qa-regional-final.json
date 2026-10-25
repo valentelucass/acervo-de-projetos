@@ -1,0 +1,260 @@
+{
+  "title": "QA independente final — luz regional, geografia física e Sempre Dia",
+  "revision": "Regional-final",
+  "timestamp": "2026-10-22T19:58:59.088Z",
+  "passed": true,
+  "checks": 43,
+  "passedChecks": 43,
+  "rawEvidence": [
+    {
+      "filename": "solar-renderer-mask-browser.json",
+      "sha256": "c57e4aa4df1e958e61fa8514b7d31bd9695b8f17bbf5591ce934f19cb6715110",
+      "checks": 16,
+      "passed": 16
+    },
+    {
+      "filename": "solar-renderer-regional.json",
+      "sha256": "ece3f2afb98982f856f77914b8df79463e2555b3b3a8210edd44fafaf38655c8",
+      "checks": 13,
+      "passed": 13
+    },
+    {
+      "filename": "solar-renderer-street.json",
+      "sha256": "59ba7f3253bb4f6d503944be9e8066db30983c947ff8c71f80da9d13c0c9eb60",
+      "checks": 7,
+      "passed": 7
+    },
+    {
+      "filename": "solar-renderer-integration-regional-final.json",
+      "sha256": "522d8a79de4c8ce674a61762f98671ca08f349044efabeb30242aef09cc9a1be",
+      "checks": 7,
+      "passed": 7
+    }
+  ],
+  "sourceVerification": {
+    "map-view.tsx": {
+      "compiled": "a8a7b99b11614d6db08e11a0df96cf142ca1f69c7035c28daeffb5ad6d92fa31",
+      "currentAfterAuthorizedImportOnlyMove": "962e570424375d30a8531ae1c3311da04710d311e09ca5a93704775445ff969c",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\map-view.tsx",
+      "exactMatchAfterMove": false,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    },
+    "physical-light-mask.ts": {
+      "compiled": "28f8700b9eb43bcc98a95e26aef798d13cd6848e9a50b1168aa5c91f2ce3e292",
+      "currentAfterAuthorizedImportOnlyMove": "b191816c8bd94ed8a8c69dc577be28b8bd19048bbac33e5efc83ae570e609e93",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\lighting\\physical-light-mask.ts",
+      "exactMatchAfterMove": false,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    },
+    "regional-light-layer.ts": {
+      "compiled": "81bdc829009c3267c953919bfcf9b8d6919fc8c83f138062119be828c465bae9",
+      "currentAfterAuthorizedImportOnlyMove": "d8043785b66fc0132e65bb23aef14c336ba7fed217b262e6a70535cfc1c1f3c5",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\lighting\\regional-light-layer.ts",
+      "exactMatchAfterMove": false,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    },
+    "regional-night-light-source.ts": {
+      "compiled": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07",
+      "currentAfterAuthorizedImportOnlyMove": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\lighting\\regional-night-light-source.ts",
+      "exactMatchAfterMove": true,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    },
+    "street-night-layer.ts": {
+      "compiled": "2e6ac53831e991843392a1da2d6d522d6cd410502a25cda1f4183f6465663062",
+      "currentAfterAuthorizedImportOnlyMove": "c156764017bcc1ac60b09f40fca9100bf56d45ead53f29e1f4ea762da25bfe26",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\lighting\\street-night-layer.ts",
+      "exactMatchAfterMove": false,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    },
+    "city-street-light-geometry.ts": {
+      "compiled": "ab9caa5caccbbeae3fa2b78444e5fe7fb851cba1a0c98501b1fb2adaf17c4117",
+      "currentAfterAuthorizedImportOnlyMove": "ad15e7600dabde959af324f554c65a9e0e17137a5f39ea110b1f4ba4b75b6437",
+      "currentPath": "C:\\Users\\lucas\\OneDrive\\Documentos\\projetos\\atlas-of-influence\\frontend\\src\\features\\map\\lighting\\city-street-light-geometry.ts",
+      "exactMatchAfterMove": false,
+      "status": "Tested bundle predates the authorized source move. Parent owns post-move TS/lint/Vitest and import-only audit."
+    }
+  },
+  "testedBundles": {
+    "assets/getTexelRangeRects-CIM1WuC0.js": {
+      "sha256": "e22602e53199d792d64df6742cd2ce5269956822d2e02ce8f52a0fe80aeda6d0",
+      "bytes": 19233
+    },
+    "assets/RenderTargetSystem-CnjVzBYA.js": {
+      "sha256": "ee90b35e2bebed395c825c421b96c8d3e919fd685478c12b2a26ac9c91cc133e",
+      "bytes": 181272
+    },
+    "assets/CanvasPool-CJpKmWYV.js": {
+      "sha256": "6041e0b89720d1748b66409b7a77267a898bec410a6e02f082e0046803c4656d",
+      "bytes": 369310
+    },
+    "assets/integration-regional-final-CDNlL_nV.js": {
+      "sha256": "56ffaea054ff4952df45dc93e56e7967ef35a1ea3c7f70e98d940c643f3a390e",
+      "bytes": 1648766
+    },
+    "assets/browserAll-DDy6kCMr.js": {
+      "sha256": "14bbd270b3b3860af99873abfeebea6f62a6feae5f4eb194c0d9163ff19f876a",
+      "bytes": 104541
+    },
+    "assets/init-CZ2LI2hM.js": {
+      "sha256": "491d1aad5d362b68da2ef63c8a32c7de7561f1b6ec1189b25e910e978a5b0e77",
+      "bytes": 31553
+    }
+  },
+  "snapshots": [
+    {
+      "filename": "solar-renderer-regional-final-brazil-night-wide.png",
+      "sha256": "da20aa128d07b1460cc80cba99f8da8daefc4843b4c938aa9947f3f95529d1b6",
+      "phase": "0.144694444",
+      "mode": "cidades-ao-anoitecer",
+      "camera": {
+        "scale": "16.000000",
+        "x": "-1328.000",
+        "y": "-1192.000"
+      },
+      "quad": 1,
+      "ambientNight": 1
+    },
+    {
+      "filename": "solar-renderer-regional-final-brazil-renda-uf-night.png",
+      "sha256": "ca4c8ae59fd40c45f3411fe74f40551103a0111332b898c3a5285de17297b574",
+      "phase": "0.144694444",
+      "mode": "cidades-ao-anoitecer",
+      "camera": {
+        "scale": "16.000000",
+        "x": "-1328.000",
+        "y": "-1192.000"
+      },
+      "quad": 1,
+      "ambientNight": 1
+    },
+    {
+      "filename": "solar-renderer-regional-final-brazil-sempre-dia-uf.png",
+      "sha256": "c42e3fc1d4bbabb281c7c36785f000aae687fa50a95306975fc6459acf6b3100",
+      "phase": "0.144694444",
+      "mode": "cidades-ao-anoitecer",
+      "camera": {
+        "scale": "16.000000",
+        "x": "-1328.000",
+        "y": "-1192.000"
+      },
+      "quad": 0,
+      "ambientNight": 0
+    },
+    {
+      "filename": "solar-renderer-regional-final-brazil-night-restored.png",
+      "sha256": "9aa18a8c81c89932b39d1930329601a7449563d9e390188cadc86f780f79b036",
+      "phase": "0.144694444",
+      "mode": "cidades-ao-anoitecer",
+      "camera": {
+        "scale": "16.000000",
+        "x": "-1328.000",
+        "y": "-1192.000"
+      },
+      "quad": 1,
+      "ambientNight": 1
+    },
+    {
+      "filename": "solar-renderer-regional-final-brazil-local-zero.png",
+      "sha256": "169be124a091c27f227759ba54659d03a9f0a77f2db377bd2987da985bb2123e",
+      "phase": "0.144694444",
+      "mode": "cidades-ao-anoitecer",
+      "camera": {
+        "scale": "192.000000",
+        "x": "-23856.000",
+        "y": "-18264.000"
+      },
+      "quad": 0,
+      "ambientNight": 1
+    }
+  ],
+  "visualReview": {
+    "passed": true,
+    "files": [
+      "solar-renderer-regional-final-brazil-night-wide.png",
+      "solar-renderer-regional-final-brazil-renda-uf-night.png",
+      "solar-renderer-regional-final-brazil-sempre-dia-uf.png",
+      "solar-renderer-regional-final-brazil-night-restored.png",
+      "solar-renderer-regional-final-brazil-local-zero.png"
+    ],
+    "observations": [
+      "Captura integrada normal revisada: aglomerações observadas presentes além de fachadas; cortes radiais removidos.",
+      "27 fills reais de UFs, cinco classes de renda, alpha .94.",
+      "Mesma câmera ampla e fase .144694444 nas capturas de noite, UF, Sempre Dia e ciclo restaurado.",
+      "Detalhe local sem seleção: quad regional zero; fachadas e ruas existentes podem permanecer."
+    ]
+  },
+  "physicalReview": {
+    "canvasCases": 16,
+    "includes": [
+      "fronteira terrestre fracionária",
+      "fronteira real EUA/Canadá seca",
+      "união de ADM0 sobrepostos",
+      "hole com orientação igual e ilha de outro país",
+      "lago com ilha",
+      "Santos",
+      "Belém",
+      "represas de São Paulo",
+      "Fiji e cópias ±360",
+      "vazio e fora do mundo"
+    ],
+    "pixelScan": [
+      {
+        "zoom": 4,
+        "positive": 241866,
+        "waterPositive": 0,
+        "sumAlpha": 10004519,
+        "maxAlpha": 188,
+        "samples": []
+      },
+      {
+        "zoom": 16,
+        "positive": 815042,
+        "waterPositive": 0,
+        "sumAlpha": 23328371,
+        "maxAlpha": 140,
+        "samples": []
+      },
+      {
+        "zoom": 32,
+        "positive": 885260,
+        "waterPositive": 0,
+        "sumAlpha": 9736675,
+        "maxAlpha": 46,
+        "samples": []
+      },
+      {
+        "zoom": 47,
+        "positive": 0,
+        "waterPositive": 0,
+        "sumAlpha": 0,
+        "maxAlpha": 0,
+        "samples": []
+      },
+      {
+        "zoom": 48,
+        "positive": 0,
+        "waterPositive": 0,
+        "sumAlpha": 0,
+        "maxAlpha": 0,
+        "samples": []
+      },
+      {
+        "zoom": 64,
+        "positive": 0,
+        "waterPositive": 0,
+        "sumAlpha": 0,
+        "maxAlpha": 0,
+        "samples": []
+      }
+    ]
+  },
+  "limitations": [
+    "Chrome headless WebGL2/ANGLE SwiftShader. Sem comprovação de WebView2 nativo, GPU física ou FPS.",
+    "RAF determinístico; hidden foi sintetizado com evento de visibilidade. Nenhuma partida/save foi operada.",
+    "Medição histórica observada NASA 2016, com curva artística de exibição e resolução1grau; não representa situação atual.",
+    "Há um aviso de driver provocado pelas leituras ReadPixels nos ensaios isolados; integração final teve zero erros, warnings e assets ausentes.",
+    "Capturas e relatórios anteriores ao helper28f8700 são históricos/intermediários e não compõem o gate final.",
+    "Após a compilação testada houve movimento autorizado de fontes para features/map, com ajustes somente de imports auditados pelo Revisor. Este gate vale para o bundle e hashes embutidos listados; o Central responde pelas verificações da organização posterior. Auditoria: C:/Users/lucas/Documents/Codex/2026-10-21/atlas-of-influence-revisor/outputs/source-organization/phase2/source-move-map.json."
+  ]
+}

@@ -1,0 +1,20 @@
+QA mínimo — divisas pretas
+Resultado: APROVADO —7/7 checks e6 capturas revisadas.
+MapView compilado: 
+8cefecd67324c305cf4283adc03033f1b8b8b4c21bc00156e7be9b51d3da1025
+Helper compilado: 
+a12283eeb995582e03fb0b53c7835417b1ed3b0e22896ed7c291f50916899bb9
+Mundo1x; Brasil4x foco−52/−12; China4x foco103/35.
+Cada par sem/com seleção mantém câmera, fase0.5 e SempreDia.
+Contorno selecionado:1Graphics,cor0x000000,alpha1;semhalo/tracejado.
+Material normal1.5px;selecionado2pxmacro→1.8pxperto;3modos validados.
+Erros0;warnings0;assetsausentes0.
+Apenas previewisoladoChrome/SwiftShader;semFPS/GPUfísica/partida/dist.
+Gate regional43/43preservado e não repetido.
+Capturas:
+solar-renderer-black-borders-world-day-unselected.png | SHA256 0be36a80b399e9a0562544588e147b21dd7307d2cdd22549011b742cd8a22583
+solar-renderer-black-borders-world-day-selected.png | SHA256 834cf250464e606162a5b45c176373834738484420c40e8807dee8b11df18f61
+solar-renderer-black-borders-brazil-day-unselected.png | SHA256 ab7e53c2f020e813d55b41291441d05f27061377ca6267118e08b374f880ac07
+solar-renderer-black-borders-brazil-day-selected.png | SHA256 799d68ae506a8206876ac2d7ced6cde3b50ad2bd74f7446214c2b9fc1a3cc702
+solar-renderer-black-borders-china-day-unselected.png | SHA256 b718907aa6b6bbe515676e5c33e097b6857615651400cb4f0af32d68636c5839
+solar-renderer-black-borders-china-day-selected.png | SHA256 6f0ae1fa0b8b4064c90f7c073bd3891f0c000afd3fc2e4841e13be2700cd44b4

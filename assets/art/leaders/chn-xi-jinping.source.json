@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CHN",
+  "consultedOn": "2026-10-22",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3AMark+Carney+portrait+May+2025.jpg%7CFile%3AMiguel+D%C3%ADaz-Canel+2025.jpg%7CFile%3AXi+Jinping+-+2026+%2855063342986%29+%28cropped%29.jpg&iiprop=url%7Csize%7Cmime%7Csha1%7Cextmetadata",
+  "title": "File:Xi Jinping - 2026 (55063342986) (cropped).jpg",
+  "pageId": 182523927,
+  "file": "assets/art/leaders/chn-xi-jinping.jpg",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Xi_Jinping_-_2026_%2855063342986%29_%28cropped%29.jpg",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_-_2026_(55063342986)_(cropped).jpg",
+  "width": 755,
+  "height": 1042,
+  "mimeType": "image/jpeg",
+  "commonsImageInfo": {
+    "size": 278455,
+    "width": 755,
+    "height": 1042,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Xi_Jinping_-_2026_%2855063342986%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_-_2026_(55063342986)_(cropped).jpg",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=182523927",
+    "sha1": "b2148bda54d1334bee531674f228ff14b941a786",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2026-01-27 10:04:25",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Xi Jinping - 2026 (55063342986) (cropped)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Extracted images|Files from FinnishGovernment Flickr stream|Xi Jinping in January 2026|Taken with Hasselblad X2D II 100C|Portraits of Xi Jinping in 2026",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Xi Jinping, the General Secretary of the Chinese Communist Party since 2012",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/finnishgovernment/55063342986/\">Pääministeri Orpo Kiinassa 25–28.1.2026</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/62216677@N07\">FinnishGovernment</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "mime": "image/jpeg"
+  },
+  "transformation": "Arquivo original do Wikimedia Commons; recortes preexistentes da fonte documentados no título e metadados. Nenhuma edição local.",
+  "sha256": "03af1ed0f0fd2c17dd95f4fe0762a58d8b01cb0ca15e7696ebc1662f7ed9d8f9",
+  "sha1": "b2148bda54d1334bee531674f228ff14b941a786",
+  "byteLength": 278455
+}

@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "AFG": {
+      "status": "available",
+      "note": "Bandeira branca do Emirado Islâmico/do Talibã, restabelecida em 2021, usada pelas autoridades de facto no Afeganistão. A tricolor da República Islâmica é outra versão, com uso diplomático documentado em Canberra em 2025 e preservada como alternativa identificada. Mostrar esta versão não constitui decisão de reconhecimento diplomático.",
+      "sourceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/af.svg",
+        "https://www.afghanembassy.au/events/commemoration-of-the-106th-anniversary-of-afghanistans-restoration-of-independence-in-canberra/",
+        "https://dppa.un.org/en/press-releases/note-to-correspondents-under-secretary-general-for-political-and-peacebuilding"
+      ],
+      "flagCode": "afghanistan-emirate",
+      "alt": "Bandeira branca das autoridades de facto do Afeganistão — versão restabelecida em 2021",
+      "assetFile": "afghanistan-emirate.svg",
+      "sourceId": "commons-afg"
+    },
+    "ATA": {
+      "status": "not-applicable",
+      "note": "Unidade continental antártica do catálogo, não um país com bandeira nacional única. O SVG aq azul com silhueta branca é uma proposta gráfica; não é promovido a bandeira oficial nem substituído por emblema de um reclamante ou do Tratado.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/aq.svg",
+        "https://www.ats.aq/e/antarctictreaty.html",
+        "https://fiav.org/wp-content/uploads/2021/06/ICV20-20-Kaye-E-.pdf"
+      ]
+    },
+    "ATC": {
+      "flagCode": "au",
+      "status": "available",
+      "note": "Ilhas Ashmore e Cartier: bandeira nacional australiana como símbolo oficial do território, conforme Australian Symbols; não há emblema territorial separado indicado nessa fonte. Não apresentar au como desenho de uma bandeira local própria.",
+      "sourceUrls": [
+        "https://www.pmc.gov.au/resources/australian-symbols-booklet/state-and-territory-symbols/symbols-other-territories-australia",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/au.svg"
+      ]
+    },
+    "BJN": {
+      "status": "not-applicable",
+      "note": "Bajo Nuevo: unidade insular especial, sem código EH. A CIJ decidiu em 2012 sobre soberania entre Colômbia e Nicarágua; isso não cria bandeira territorial própria nem código ISO. O catálogo mantém marcador neutro, sem atribuição automática de bandeira a um banco insular.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://icj-cij.org/case/124"
+      ]
+    },
+    "BLM": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Saint-Barthélemy: bandeira nacional francesa; sem imputar bandeira local oficial. A escolha usa o emblema nacional constitucional, não brasão, logotipo institucional ou desenho regional apresentado como bandeira nacional.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://www.insee.fr/fr/information/7929495",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "BRI": {
+      "status": "not-applicable",
+      "note": "Ilha Brasileira: unidade insular especial do catálogo, classificada Indeterminate, com BR apenas no campo EH. Esse vínculo não cria bandeira própria nem resolve a questão territorial; marcador neutro evita apresentar a bandeira brasileira como símbolo consensual da unidade.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "BRT": {
+      "status": "not-applicable",
+      "note": "Bir Tawil: área geográfica especial com ISO_A2_EH=-99 na fonte. Política do catálogo: marcador neutro para esta unidade, sem bandeira nacional inventada ou inferida de um reclamante. Este status descreve o uso da bandeira na interface, não uma decisão sobre soberania.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "CLP": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Clipperton: bandeira nacional francesa como representação explícita da ilha; sem imputar bandeira local oficial. FR no campo EH é compatível com essa escolha, não um país autônomo criado pelo catálogo.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://www.defense.gouv.fr/sites/default/files/cesm/BM_276_Clipperton.pdf",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "CNM": {
+      "status": "not-applicable",
+      "note": "Zona tampão de Chipre administrada pela UNFICYP: área especial, não país com bandeira nacional própria. Não usar emblema da ONU como bandeira territorial nem escolher automaticamente uma parte do conflito.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://unficyp.unmissions.org/en/about-buffer-zone"
+      ]
+    },
+    "CSI": {
+      "flagCode": "au",
+      "status": "available",
+      "note": "Ilhas do Mar de Coral: bandeira nacional australiana como símbolo oficial do território, conforme Australian Symbols; não há emblema territorial separado indicado nessa fonte. Não apresentar au como desenho de uma bandeira local própria.",
+      "sourceUrls": [
+        "https://www.pmc.gov.au/resources/australian-symbols-booklet/state-and-territory-symbols/symbols-other-territories-australia",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/au.svg"
+      ]
+    },
+    "CYN": {
+      "flagCode": "cy-north",
+      "status": "available",
+      "assetFile": "cy-north.svg",
+      "sourceId": "commons-cyn",
+      "alt": "Bandeira do Norte de Chipre — versão branca com faixas vermelhas, crescente e estrela; símbolo identificado sem declaração de reconhecimento.",
+      "note": "Bandeira usada pela entidade do Norte de Chipre, branca com faixas vermelhas, crescente e estrela. SVG original em domínio público coletado do Commons. Identificação visual não resolve reconhecimento, fronteiras ou a posição expressa nas resoluções 541 e 550 da ONU.",
+      "sourceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg",
+        "https://kktcb.org/tr/cumhurbaskanligi/resmisemboller/kktcbayragi",
+        "https://docs.un.org/S/RES/550"
+      ]
+    },
+    "ESB": {
+      "flagCode": "gb",
+      "status": "available",
+      "note": "Dhekelia: Union Flag britânica usada como representação da área de base soberana, não como uma bandeira territorial própria. Escolha explícita, apoiada na administração e nas regras de pavoisement das bases; não é fallback automático de SOV_A3.",
+      "sourceUrls": [
+        "https://www.gov.uk/government/publications/permanent-joint-operating-bases-pjobs/fd",
+        "https://assets.publishing.service.gov.uk/media/65560debd03a8d001207fa68/FOI2023-06300_.pdf",
+        "https://www.gov.uk/csv-preview/6aa9384ff1f8d2a39605f801/FCDO_UK_Overseas_Territories_-_11_Sep_2026.csv"
+      ]
+    },
+    "FRA": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Usar FR de ISO_A2_EH apesar de ISO_A2=-99. Bandeira nacional francesa; a unidade cartográfica inclui mais que a França metropolitana e não exige inventar código alternativo.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "HMD": {
+      "flagCode": "au",
+      "status": "available",
+      "note": "Ilhas Heard e McDonald: bandeira nacional australiana como símbolo oficial do território, conforme Australian Symbols; não há emblema territorial separado indicado nessa fonte. Não apresentar au como desenho de uma bandeira local própria.",
+      "sourceUrls": [
+        "https://www.pmc.gov.au/resources/australian-symbols-booklet/state-and-territory-symbols/symbols-other-territories-australia",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/au.svg"
+      ]
+    },
+    "IOA": {
+      "flagCode": "au",
+      "status": "available",
+      "note": "Indian Ocean Territories é unidade agregada para Christmas e Cocos (Keeling) na cartografia. Usa-se bandeira nacional australiana como representação administrativa explícita; cada ilha tem bandeira local própria. Não escolher apenas cx ou cc para representar toda a unidade.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://www.wa.gov.au/government/document-collections/indian-ocean-territories-regional-planning",
+        "https://www.pmc.gov.au/resources/australian-symbols-booklet/state-and-territory-symbols/symbols-other-territories-australia",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/au.svg"
+      ]
+    },
+    "IOT": {
+      "flagCode": "io",
+      "status": "available",
+      "note": "Bandeira territorial da administração BIOT conforme io.svg, usada como representação do catálogo e não como endosso de soberania. Em 08/10/2026 o Parlamento britânico registrava que o tratado de 2025 com Maurício ainda não entrara em vigor; não antecipar a troca por mu.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/io.svg",
+        "https://commonslibrary.parliament.uk/research-briefings/cbp-10512/"
+      ]
+    },
+    "KAB": {
+      "status": "not-applicable",
+      "note": "Baikonur: unidade de arrendamento do catálogo. O complexo está no Cazaquistão e é arrendado à Rússia; KZ no campo EH não é evidência de bandeira própria da unidade. Usar marcador neutro em vez de inventar bandeira nacional de Baikonur.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://www.gov.kz/org/kazcosmos/activities/801?lang=ru&parentId=5"
+      ]
+    },
+    "KAS": {
+      "status": "not-applicable",
+      "note": "Geleira de Siachen: área geográfica especial com ISO_A2_EH=-99 na fonte. Política do catálogo: marcador neutro para esta unidade, sem bandeira nacional inventada ou inferida de um reclamante. Este status descreve o uso da bandeira na interface, não uma decisão sobre soberania.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "KOS": {
+      "flagCode": "xk",
+      "status": "available",
+      "note": "XK é código de uso atribuído pelo utilizador para Kosovo, não código ISO 3166-1 oficialmente atribuído. O SVG xk representa sua bandeira; exibição geográfica não constitui declaração de reconhecimento.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/xk.svg",
+        "https://op.europa.eu/da/web/eu-vocabularies/countries-and-territories"
+      ]
+    },
+    "MAF": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Saint-Martin: bandeira nacional francesa; sem imputar bandeira local oficial. A escolha usa o emblema nacional constitucional, não brasão, logotipo institucional ou desenho regional apresentado como bandeira nacional.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://www.insee.fr/fr/information/7929495",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "NCL": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Bandeira nacional francesa; sem imputar bandeira local oficial. O SVG nc da coleção é o desenho kanak/FLNKS. A resposta ministerial de 29/04/2025 distingue seu uso ao lado do tricolor de adoção como signo identitário legal; a escolha fr é editorial explícita.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://questions.assemblee-nationale.fr/q17/17-3732QE.htm",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/nc.svg",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "NOR": {
+      "flagCode": "no",
+      "status": "available",
+      "note": "Usar NO de ISO_A2_EH apesar de ISO_A2=-99. Não derivar código nor nem confundir ausência no campo legado com ausência de bandeira.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/no.svg"
+      ]
+    },
+    "PGA": {
+      "status": "not-applicable",
+      "note": "Ilhas Spratly: área geográfica especial com ISO_A2_EH=-99 na fonte. Política do catálogo: marcador neutro para esta unidade, sem bandeira nacional inventada ou inferida de um reclamante. Este status descreve o uso da bandeira na interface, não uma decisão sobre soberania.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "PSX": {
+      "flagCode": "ps",
+      "status": "available",
+      "note": "Palestina usa PS na fonte, independentemente do SOV_A3 associado pela cartografia. Bandeira palestina; não substituir por il nem interpretar a exibição como decisão sobre fronteiras ou reconhecimento.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://op.europa.eu/da/web/eu-vocabularies/countries-and-territories",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/ps.svg"
+      ]
+    },
+    "SAH": {
+      "status": "available",
+      "note": "Bandeira da República Árabe Saaraui Democrática (RASD), identificada como tal no catálogo do Saara Ocidental. Símbolo não consensual entre todas as partes; a imagem não constitui posição sobre reconhecimento, soberania ou fronteiras e não é substituída pela bandeira de Marrocos.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/eh.svg",
+        "https://www.un.org/dppa/decolonization/en/nsgt/western-sahara",
+        "https://auunmission.au.int/docroot/index.php/en/member-states"
+      ],
+      "flagCode": "eh",
+      "alt": "Bandeira da República Árabe Saaraui Democrática — símbolo identificado para o Saara Ocidental; sem declaração de reconhecimento."
+    },
+    "SCR": {
+      "status": "not-applicable",
+      "note": "Recife de Scarborough: área geográfica especial com ISO_A2_EH=-99 na fonte. Política do catálogo: marcador neutro para esta unidade, sem bandeira nacional inventada ou inferida de um reclamante. Este status descreve o uso da bandeira na interface, não uma decisão sobre soberania.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "SER": {
+      "status": "not-applicable",
+      "note": "Serranilla: unidade insular especial, sem código EH. A CIJ decidiu em 2012 sobre soberania entre Colômbia e Nicarágua; isso não cria bandeira territorial própria nem código ISO. O catálogo mantém marcador neutro, sem atribuição automática de bandeira a um banco insular.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://icj-cij.org/case/124"
+      ]
+    },
+    "SHN": {
+      "flagCode": "sh",
+      "status": "available",
+      "note": "Bandeira territorial de Santa Helena, conforme o nome da unidade Natural Earth. O código SH agrupa Santa Helena, Ascensão e Tristão da Cunha, cujas partes possuem símbolos distintos; não chamar este desenho de bandeira única oficial de todas as ilhas.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/sh.svg",
+        "https://msi.nga.mil/api/publications/download?key=16694492%2FSFH00000%2FPub160bk.pdf&type=view",
+        "https://www.gov.uk/csv-preview/6aa9384ff1f8d2a39605f801/FCDO_UK_Overseas_Territories_-_11_Sep_2026.csv"
+      ]
+    },
+    "SOL": {
+      "flagCode": "somaliland",
+      "status": "available",
+      "assetFile": "somaliland.svg",
+      "sourceId": "commons-sol",
+      "alt": "Bandeira do Somaliland — versão verde, branca e vermelha descrita na Constituição; símbolo identificado sem declaração de reconhecimento.",
+      "note": "Bandeira do Somaliland, com inscrição na faixa verde e estrela preta central, conforme Constituição, artigo 7. SVG original em domínio público coletado do Commons; identificar o símbolo não equivale a reconhecer soberania ou substituir pela bandeira da Somália.",
+      "sourceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Flag_of_Somaliland.svg",
+        "https://media.unesco.org/sites/default/files/webform/r2e002/ce893bd10051255cb75937a2d5da02daef0728fc.pdf"
+      ]
+    },
+    "SPI": {
+      "status": "not-applicable",
+      "note": "Campo de Gelo Patagônico Sul: área geográfica especial com ISO_A2_EH=-99 na fonte. Política do catálogo: marcador neutro para esta unidade, sem bandeira nacional inventada ou inferida de um reclamante. Este status descreve o uso da bandeira na interface, não uma decisão sobre soberania.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    "SPM": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Saint-Pierre-et-Miquelon: bandeira nacional francesa; sem imputar bandeira local oficial. A escolha usa o emblema nacional constitucional, não brasão, logotipo institucional ou desenho regional apresentado como bandeira nacional.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://www.insee.fr/fr/information/7929495",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "SYR": {
+      "flagCode": "sy",
+      "status": "available",
+      "note": "Bandeira verde, branca e preta com três estrelas vermelhas; desenho presente no SVG sy pinado e compatível com a nova bandeira hasteada na ONU em 25/04/2025. Não usar a antiga versão vermelha com duas estrelas verdes.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/sy.svg",
+        "https://www.un.org/sg/en/content/highlight/2025-04-24.html",
+        "https://webtv.un.org/en/asset/k1w/k1wk7g2zfp"
+      ]
+    },
+    "TWN": {
+      "flagCode": "tw",
+      "status": "available",
+      "note": "Usar TW de ISO_A2_EH; o valor CN-TW de ISO_A2 não é um código de bandeira de duas letras. Exibição representativa de Taiwan conforme a unidade do catálogo, sem resolver seu estatuto político.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/tw.svg"
+      ]
+    },
+    "UMI": {
+      "flagCode": "us",
+      "status": "available",
+      "note": "Ilhas Menores Distantes dos EUA: unidade agregada do catálogo. Usa-se a bandeira nacional dos EUA, também reproduzida em um.svg, como representação explícita; não existe aqui alegação de bandeira territorial própria para o conjunto.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/um.svg",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/us.svg"
+      ]
+    },
+    "USG": {
+      "status": "not-applicable",
+      "note": "Estação naval de Guantánamo: unidade de base arrendada do catálogo, não país com bandeira nacional própria. Marcador neutro evita confundir a jurisdição dos EUA com a soberania de Cuba; não escolher us ou cu automaticamente.",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "https://cnrse.cnic.navy.mil/Installations/NS-Guantanamo-Bay/"
+      ]
+    },
+    "WLF": {
+      "flagCode": "fr",
+      "status": "available",
+      "note": "Wallis e Futuna: bandeira nacional francesa; sem imputar bandeira local oficial. A escolha usa o emblema nacional constitucional, não brasão, logotipo institucional ou desenho regional apresentado como bandeira nacional.",
+      "sourceUrls": [
+        "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html",
+        "https://www.insee.fr/fr/information/7929495",
+        "https://raw.githubusercontent.com/lipis/flag-icons/7aa5b2bdddd570ece62c812c0cb588ccdc099e2e/flags/4x3/fr.svg"
+      ]
+    },
+    "WSB": {
+      "flagCode": "gb",
+      "status": "available",
+      "note": "Akrotiri: Union Flag britânica usada como representação da área de base soberana, não como uma bandeira territorial própria. Escolha explícita, apoiada na administração e nas regras de pavoisement das bases; não é fallback automático de SOV_A3.",
+      "sourceUrls": [
+        "https://www.gov.uk/government/publications/permanent-joint-operating-bases-pjobs/fd",
+        "https://assets.publishing.service.gov.uk/media/65560debd03a8d001207fa68/FOI2023-06300_.pdf",
+        "https://www.gov.uk/csv-preview/6aa9384ff1f8d2a39605f801/FCDO_UK_Overseas_Territories_-_11_Sep_2026.csv"
+      ]
+    }
+  }
+}

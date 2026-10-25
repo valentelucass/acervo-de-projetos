@@ -1,0 +1,82 @@
+{
+  "completedAt": "2026-10-22T14:22:58.2986808-03:00",
+  "frontend": {
+    "lint": "passed",
+    "tests": 229,
+    "indexSha256": "5f1bdcfa5749166d3ab84d3f3c9a66481df543e92cf1c5402e093f81e5486aed",
+    "typescript": "passed",
+    "files": 22,
+    "bundle": "map-view-Cm1NKxs5.js",
+    "build": "isolated-package"
+  },
+  "assets": {
+    "activeCloudStyles": 3,
+    "deployedCopies": 269,
+    "entries": 312,
+    "files": 726,
+    "thinSparseV3Sha256": "976f66b59c6bf92aa4efd781b61c874209f337e07e5937454085b016631127f8",
+    "cloudIndexSha256": "43eff3e74f6fc77d0ffa355ea6b86534ceaa82696fb6443cb63c9581c7256198"
+  },
+  "nativeQa": {
+    "month": 0,
+    "memoryMeasured": false,
+    "smokeExit": 0,
+    "executableSha256": "ad61a1129f9e0cf1cfcc87e50a64fdecb91f460c4969acafeb5f2aaba8549cc8",
+    "personalProfileUsed": false,
+    "interactiveClosed": true,
+    "scenes": [
+      "world",
+      "santos-ready",
+      "pan",
+      "zoom"
+    ],
+    "interactivePid": 54660,
+    "frameRateMeasured": false
+  },
+  "sharedDeployment": {
+    "reason": "Personal game running; exact-executable build guard worked before assets",
+    "personalPidObserved": 18984,
+    "nextUpdate": "Normal launcher after current session is closed",
+    "distWrittenByThisIntegration": false
+  },
+  "launcher": {
+    "launcherChecks": 76,
+    "fullPipeline": "Stopped by running-executable guard before build; not reported as fully passed",
+    "toolchainChecks": 13,
+    "reviewerEvidence": "launcher-path-repair.md",
+    "externalCases": 7
+  },
+  "territoryProposals": {
+    "runtimeImplemented": false,
+    "threadId": "01a1648d-e8b0-7f92-9b38-83ebdc69e449",
+    "alternatives": 3,
+    "stages": [
+      0,
+      3,
+      7,
+      12
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "nuvens-revisadas-mundo-qa.png",
+      "bytes": 280058,
+      "sha256": "cd3835b9e8672798c0fde8b3c7fcb0607ad5d1990086a7e58553d661db9d14a2"
+    },
+    {
+      "file": "nuvens-revisadas-santos-qa.png",
+      "bytes": 291142,
+      "sha256": "18f1b7438f914d36977d2e39f134a0f6fdda81a3d8e563e6df7e129838cc1400"
+    },
+    {
+      "file": "nuvens-revisadas-pan-qa.png",
+      "bytes": 299532,
+      "sha256": "e67b104ccbd98288878bc1139b66fd653cf4556602b4d7015b0ae8c5464a874a"
+    },
+    {
+      "file": "nuvens-revisadas-zoom-qa.png",
+      "bytes": 296017,
+      "sha256": "e70934b425e7a5a5bf9b237b4e142f16f9fcb3d28a649319f28a7a0c5f8b60e6"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+name: quality
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  headless:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Configure headless with sanitizers
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DATLAS_BUILD_DESKTOP=OFF -DATLAS_ENABLE_SANITIZERS=ON -DBUILD_TESTING=ON
+      - name: Build
+        run: cmake --build build --parallel 2
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+  frontend:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm --prefix frontend ci
+      - run: node tools/prepare-maps.mjs
+      - run: node tools/prepare-country-catalog.mjs
+      - run: node tools/prepare-branding.mjs
+      - name: Verify pinned official Brazil geography
+        run: node --test tools/prepare-brazil-regions.test.mjs
+      - name: Verify source and deployed assets
+        run: node tools/verify-assets.mjs
+      - run: npm --prefix frontend run build
+      - run: npm --prefix frontend run test
+      - run: npm --prefix frontend run lint

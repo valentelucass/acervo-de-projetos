@@ -1,0 +1,50 @@
+ATLAS OF INFLUENCE — RETRATOS FICTÍCIOS E REFERÊNCIAS REAIS
+Consulta e entrega: 22/10/2026, America/Sao_Paulo. Arte/dados entregues à Central antes de 17h.
+
+ENTREGA
+16 retratos fictícios em atlas 4x4, mais 12 lideranças reais com fotografias autênticas e metadados de licença/fonte.
+A arte é uma imagem original gerada com a ferramenta integrada image_gen; os arquivos de fotos reais são cópias de originais ou miniaturas fornecidas pelo Wikimedia Commons, sem edição local.
+A frente de arte não implementou nomeação, permanência, remoção ou consequências do gabinete. Essas regras pertencem ao domínio/UI. Lideranças reais são referências factuais separadas e marcadas referenceOnly:true.
+
+ATLAS FICTÍCIO
+assets/art/ministers/minister-portraits-v1.png — 1254x1254, RGB, 2426679bytes.
+SHA-256 a34bbb21fd5c62eb2046e71bcd174d3c9b765c753e14f39b9730b457e089cc90
+16 chaves minister-01..minister-16, row-major, centros e escala coerentes. JSON minister-portraits-v1.json define frames, UVs e posições CSS; prompt e provenance em arquivos irmãos.
+A dimensão retornada pelo gerador exige células exatas de313.5px. Foram preservados retângulos fracionários e CSS400%400%, sem recortar, repintar ou redimensionar bitmap. Destino público combinado: art/ministers/minister-portraits-v1.png.
+Conferência real em navegador das16 miniaturas64x64: todas enquadradas, legíveis e distintas; sem erros/avisos no console. Não é QA da tela integrada do gabinete.
+
+REFERÊNCIAS REAIS
+assets/data/leadership-reference.json — schemaVersion1,12entries,12photos,missing:[].
+22566bytes; SHA-256 e8194dedf590e463c77b7273a30a1a42eb08aadee1186193aace0acb64c3c801.
+verificationSources contém title/url de fontes oficiais; photo.file é caminho relativo ao repositório assets/art/leaders/..., com autoria, licença, atribuição, SHA-256, dimensões, mimeType e bytes. Fotos totalizam10745755bytes.
+Cada consulta está datada2026-10-22. A data da fotografia não comprova mandato; o cargo é verificado separadamente. Nenhum retrato gerado foi usado para uma pessoa real.
+
+BRA: Luiz Inácio Lula da Silva — Presidente da República Federativa do Brasil. CC-BY-2.0. https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(ombros).jpg
+USA: Donald J. Trump — Presidente dos Estados Unidos da América. LicenseRef-PD-author. https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg
+CAN: Mark Carney — Primeiro-ministro do Canadá. LicenseRef-PD-USGov-POTUS. https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_May_2025.jpg
+CUB: Miguel Díaz-Canel Bermúdez — Presidente da República de Cuba. CC-BY-4.0. https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2025.jpg
+CHN: Xi Jinping — Presidente da República Popular da China. CC-BY-4.0. https://commons.wikimedia.org/wiki/File:Xi_Jinping_-_2026_(55063342986)_(cropped).jpg
+ARG: Javier Milei — Presidente da Nação Argentina. CC-BY-4.0. https://commons.wikimedia.org/wiki/File:Retrato_oficial_del_Presidente_Javier_(cropped).jpeg
+FRA: Emmanuel Macron — Presidente da República Francesa. CC-BY-SA-2.0. https://commons.wikimedia.org/wiki/File:Emmanuel_Macron,_September_2024.jpg
+GBR: Andy Burnham — Primeiro-ministro do Reino Unido. CC-BY-3.0. https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP.jpg
+JPN: Sanae Takaichi — Primeira-ministra do Japão. CC-BY-4.0. https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg
+DEU: Friedrich Merz — Chanceler federal da Alemanha. CC-BY-SA-3.0. https://commons.wikimedia.org/wiki/File:Friedrich_Merz.jpg
+RUS: Vladimir Putin — Presidente da Federação Russa. CC-BY-4.0. https://commons.wikimedia.org/wiki/File:Vladimir_Putin_portrait_(2024-02-23).png
+IND: Narendra Modi — Primeiro-ministro da Índia. GODL-India. https://commons.wikimedia.org/wiki/File:Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png
+
+FONTES E LIMITAÇÕES
+Créditos legíveis e todas as fontes: assets/art/leaders/credits-2026-10-22.txt. Metadados primários brutos: os5 arquivos *.source.json. Complementares: secondary-commons-provenance-2026-10-22.json, consulta repetida explicitamente às16:42:59.
+Cuba: a Presidência respondeu403; a confirmação foi corroborada por perfil governamental do Ministério chinês das Relações Exteriores e publicação oficial no Granma. A limitação da consulta doméstica está preservada no JSON.
+Alemanha: retrato genuíno de Friedrich Merz de2016, declarado nos metadados; o cargo foi conferido em fonte governamental atual.
+Brasil: divergência da data de fotografia nos campos Commons preservada na proveniência. Não foi usada como evidência do cargo.
+Canadá/Reino Unido/Índia usam primeiro-ministro, Japão primeira-ministra e Alemanha chanceler; não foram rotulados genericamente como presidentes.
+
+VALIDAÇÃO E INTEGRAÇÃO
+12 fotos decodificadas/inspecionadas pelos autores; dimensões e hashes conferidos. Hashes de todos os arquivos do inventário revalidados pela frente principal. A galeria com12 imagens, cargos e licenças também foi inspecionada em navegador, console limpo.
+Inventário final em outputs/portraits-manifest-entries.json: 24 registros com hashes/bytes/fontes/licenças e destinos públicos para os assets consumidos. O manifesto global e a cópia public pertencem à Central.
+Capturas: outputs/minister-portraits-64px-check.png e outputs/leadership-portraits-check.png. Galerias HTML e cópias dos assets de entrega estão em outputs desta frente.
+O verificador geral que os autores executaram passou, mas sua contagem anterior não comprova a inclusão dos novos arquivos no manifesto; a Central deve validar a distribuição que publicar.
+Nenhuma janela pessoal, save ou dist do jogo foi operado nesta frente. Códigos da nuvem permaneceram congelados durante a nova tarefa; a organização de fontes pertence a outra frente.
+
+PROMPT E PROCEDÊNCIA
+O prompt integral final está em minister-portraits-v1-prompt.txt. A geração usou a ferramenta integrada image_gen, não CLI/API alternativa. O arquivo original da geração foi preservado no cache e a cópia de projeto é idêntica por SHA-256.

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "styles": [
+    {
+      "id": "compact-cumulus",
+      "image": "cloud-study-01-compact-cumulus-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1155310,
+      "sha256": "945526cf9d0f5d591a3103f2498eb5597a2e11ab255e1e58e13d3f1f9be3c937"
+    },
+    {
+      "id": "low-banks",
+      "image": "cloud-study-02-low-banks-v1.png",
+      "width": 2098,
+      "height": 749,
+      "bytes": 617364,
+      "sha256": "c53a03dd87c8e0652213b9d6d9717ce4928b9c8809fd19b63bcee535dc108602"
+    },
+    {
+      "id": "thin-sparse",
+      "image": "cloud-study-03-thin-sparse-v3.png",
+      "width": 2100,
+      "height": 749,
+      "bytes": 426658,
+      "sha256": "976f66b59c6bf92aa4efd781b61c874209f337e07e5937454085b016631127f8"
+    },
+    {
+      "id": "dense-shadowed",
+      "image": "cloud-study-04-dense-shadowed-v1.png",
+      "width": 1902,
+      "height": 827,
+      "bytes": 773044,
+      "sha256": "cfed9c045a47b43043bd2dd947228250341b6b98393ab9c1632f5db72904dba3"
+    }
+  ]
+}

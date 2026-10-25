@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CUB",
+  "consultedOn": "2026-10-22",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3AMark+Carney+portrait+May+2025.jpg%7CFile%3AMiguel+D%C3%ADaz-Canel+2025.jpg%7CFile%3AXi+Jinping+-+2026+%2855063342986%29+%28cropped%29.jpg&iiprop=url%7Csize%7Cmime%7Csha1%7Cextmetadata",
+  "title": "File:Miguel Díaz-Canel 2025.jpg",
+  "pageId": 164906141,
+  "file": "assets/art/leaders/cub-miguel-diaz-canel.jpg",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Miguel_D%C3%ADaz-Canel_2025.jpg",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2025.jpg",
+  "width": 442,
+  "height": 608,
+  "mimeType": "image/jpeg",
+  "commonsImageInfo": {
+    "size": 57526,
+    "width": 442,
+    "height": 608,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Miguel_D%C3%ADaz-Canel_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2025.jpg",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=164906141",
+    "sha1": "867d2124305a44e70b0b28209325f459aa42aaef",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2025-05-08 01:19:59",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Miguel Díaz-Canel 2025",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Extracted images|Miguel Díaz-Canel in 2025",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Vladimir Putin met with the First Secretary of the Communist Party of Cuba, Miguel Díaz-Canel Bermúdez, who arrived in Russia to take part in the celebrations marking the 80th anniversary of Victory in the Great Patriotic War.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2025-05-07",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.kremlin.ru/events/president/news/76863\">http://www.kremlin.ru/events/president/news/76863</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Kremlin.ru",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "mime": "image/jpeg"
+  },
+  "transformation": "Arquivo original do Wikimedia Commons; recortes preexistentes da fonte documentados no título e metadados. Nenhuma edição local.",
+  "sha256": "5520adaccdb32305d82a93ce5e430a7767ef362887d02a7a8b72bebcd8780886",
+  "sha1": "867d2124305a44e70b0b28209325f459aa42aaef",
+  "byteLength": 57526
+}

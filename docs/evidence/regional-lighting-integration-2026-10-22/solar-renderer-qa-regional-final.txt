@@ -1,0 +1,27 @@
+QA independente final — luz regional, geografia física e Sempre Dia
+Resultado: APROVADO — 43/43 verificações (16 Canvas,13 GL regional/ruas,7 GL estrito ruas,7 integração).
+
+MapView compilado: a8a7b99b11614d6db08e11a0df96cf142ca1f69c7035c28daeffb5ad6d92fa31
+Helper físico compilado: 28f8700b9eb43bcc98a95e26aef798d13cd6848e9a50b1168aa5c91f2ce3e292
+Fontes movidas para features/map após a compilação; auditoria de imports e checks posteriores pertencem ao Revisor/Central.
+
+A varredura WebGL integral em zoom4/16/32/47/48/64 encontrou zero pixel emissor classificado como água.
+No detalhe48 e64 a emissão regional é exatamente zero, sem seleção/fachadas.
+150 ticks solares, pan/zoom/resize reutilizam atlas, quad e buffers. Rua aplica fonte alpha uma vez e cabe em96 quads/1mesh.
+Sempre Dia: primeiro callback de ambiente night0; ciclo retém fase e restaura noite sem rebuild.
+UF7:27 fills reais,5 classes de renda alpha.94.
+
+Capturas definitivas:
+solar-renderer-regional-final-brazil-night-wide.png | phase=0.144694444 | quad=1 | ambientNight=1
+solar-renderer-regional-final-brazil-renda-uf-night.png | phase=0.144694444 | quad=1 | ambientNight=1
+solar-renderer-regional-final-brazil-sempre-dia-uf.png | phase=0.144694444 | quad=0 | ambientNight=0
+solar-renderer-regional-final-brazil-night-restored.png | phase=0.144694444 | quad=1 | ambientNight=1
+solar-renderer-regional-final-brazil-local-zero.png | phase=0.144694444 | quad=0 | ambientNight=1
+
+Limitações:
+Chrome headless WebGL2/ANGLE SwiftShader. Sem comprovação de WebView2 nativo, GPU física ou FPS.
+RAF determinístico; hidden foi sintetizado com evento de visibilidade. Nenhuma partida/save foi operada.
+Medição histórica observada NASA 2016, com curva artística de exibição e resolução1grau; não representa situação atual.
+Há um aviso de driver provocado pelas leituras ReadPixels nos ensaios isolados; integração final teve zero erros, warnings e assets ausentes.
+Capturas e relatórios anteriores ao helper28f8700 são históricos/intermediários e não compõem o gate final.
+Após a compilação testada houve movimento autorizado de fontes para features/map, com ajustes somente de imports auditados pelo Revisor. Este gate vale para o bundle e hashes embutidos listados; o Central responde pelas verificações da organização posterior. Auditoria: C:/Users/lucas/Documents/Codex/2026-10-21/atlas-of-influence-revisor/outputs/source-organization/phase2/source-move-map.json.

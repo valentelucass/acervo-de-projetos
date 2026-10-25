@@ -1,0 +1,21 @@
+.aoi-country-flag {
+  display: inline-block;
+  width: 1.8em;
+  height: 1.35em;
+  flex: 0 0 auto;
+  object-fit: contain;
+  vertical-align: -.2em;
+  border-radius: 2px;
+}
+
+.aoi-country-flag--fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid currentColor;
+  font: 600 .65em/1 system-ui, sans-serif;
+  width: 2.77em;
+  height: 2.08em;
+  opacity: .8;
+  letter-spacing: .02em;
+}

@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "minister-portraits-v1",
+  "image": "minister-portraits-v1.png",
+  "imageWidth": 1254,
+  "imageHeight": 1254,
+  "bytes": 2426679,
+  "sha256": "a34bbb21fd5c62eb2046e71bcd174d3c9b765c753e14f39b9730b457e089cc90",
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 16,
+  "frameOrder": "row-major",
+  "fictional": true,
+  "label": "Personagens fictícios",
+  "intendedDisplaySize": {
+    "width": 64,
+    "height": 64
+  },
+  "usage": "Use this single atlas through CSS background-size/background-position or fractional Pixi Texture frames. Do not split or rewrite the original PNG.",
+  "note": "The generated image is 1254x1254, so exact equal-cell frame coordinates are fractional (313.5px). CSS positions use the same exact quarters.",
+  "frames": [
+    {
+      "key": "minister-01",
+      "row": 0,
+      "column": 0,
+      "x": 0,
+      "y": 0,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0,
+        "y": 0,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "0% 0%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-02",
+      "row": 0,
+      "column": 1,
+      "x": 313.5,
+      "y": 0,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.25,
+        "y": 0,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "33.33333333333333% 0%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-03",
+      "row": 0,
+      "column": 2,
+      "x": 627,
+      "y": 0,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.5,
+        "y": 0,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "66.66666666666666% 0%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-04",
+      "row": 0,
+      "column": 3,
+      "x": 940.5,
+      "y": 0,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.75,
+        "y": 0,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "100% 0%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-05",
+      "row": 1,
+      "column": 0,
+      "x": 0,
+      "y": 313.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0,
+        "y": 0.25,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "0% 33.33333333333333%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-06",
+      "row": 1,
+      "column": 1,
+      "x": 313.5,
+      "y": 313.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.25,
+        "y": 0.25,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "33.33333333333333% 33.33333333333333%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-07",
+      "row": 1,
+      "column": 2,
+      "x": 627,
+      "y": 313.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.5,
+        "y": 0.25,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "66.66666666666666% 33.33333333333333%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-08",
+      "row": 1,
+      "column": 3,
+      "x": 940.5,
+      "y": 313.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.75,
+        "y": 0.25,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "100% 33.33333333333333%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-09",
+      "row": 2,
+      "column": 0,
+      "x": 0,
+      "y": 627,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0,
+        "y": 0.5,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "0% 66.66666666666666%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-10",
+      "row": 2,
+      "column": 1,
+      "x": 313.5,
+      "y": 627,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.25,
+        "y": 0.5,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "33.33333333333333% 66.66666666666666%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-11",
+      "row": 2,
+      "column": 2,
+      "x": 627,
+      "y": 627,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.5,
+        "y": 0.5,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "66.66666666666666% 66.66666666666666%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-12",
+      "row": 2,
+      "column": 3,
+      "x": 940.5,
+      "y": 627,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.75,
+        "y": 0.5,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "100% 66.66666666666666%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-13",
+      "row": 3,
+      "column": 0,
+      "x": 0,
+      "y": 940.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0,
+        "y": 0.75,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "0% 100%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-14",
+      "row": 3,
+      "column": 1,
+      "x": 313.5,
+      "y": 940.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.25,
+        "y": 0.75,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "33.33333333333333% 100%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-15",
+      "row": 3,
+      "column": 2,
+      "x": 627,
+      "y": 940.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.5,
+        "y": 0.75,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "66.66666666666666% 100%"
+      },
+      "fictional": true
+    },
+    {
+      "key": "minister-16",
+      "row": 3,
+      "column": 3,
+      "x": 940.5,
+      "y": 940.5,
+      "width": 313.5,
+      "height": 313.5,
+      "uv": {
+        "x": 0.75,
+        "y": 0.75,
+        "width": 0.25,
+        "height": 0.25
+      },
+      "css": {
+        "backgroundSize": "400% 400%",
+        "backgroundPosition": "100% 100%"
+      },
+      "fictional": true
+    }
+  ]
+}

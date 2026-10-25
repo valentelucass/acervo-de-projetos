@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ibge-countries",
+  "provider": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+  "dataset": "API Países — perfis dos países",
+  "version": "1.0.0",
+  "versionMeaning": "Versão da API declarada na documentação; não é versão nem ano de referência dos fatos.",
+  "url": "https://servicodados.ibge.gov.br/api/v1/paises/all",
+  "documentationUrl": "https://servicodados.ibge.gov.br/api/docs/paises",
+  "retrievedAt": "2026-10-22T01:47:12.729Z",
+  "retrievedLocalDate": "2026-10-21",
+  "retrievedTimezone": "America/Sao_Paulo",
+  "dataReferenceYear": null,
+  "dataReferencePeriod": null,
+  "artifact": {
+    "file": "ibge-countries.json",
+    "bytes": 415286,
+    "sha256": "8c77fb7e3c005f3afee1486fd7b02ca7ac990c54add14ed3526cc96d0e96b220",
+    "contentType": "application/json; charset=utf-8",
+    "httpStatus": 200,
+    "httpDate": "Thu, 22 Oct 2026 01:47:12 GMT",
+    "httpLastModified": null,
+    "httpEtag": null,
+    "transformations": [],
+    "note": "Corpo da resposta HTTP preservado em bytes, após descompressão de transporte normal do cliente; sem reserialização ou normalização."
+  },
+  "coverage": {
+    "records": 193,
+    "uniqueIso2": 193,
+    "uniqueIso3": 193,
+    "documentationScope": "193 países-membros da ONU; não inclui automaticamente territórios/dependências do catálogo Natural Earth.",
+    "comparedMapFile": "frontend/public/maps/world.json",
+    "comparedMapSha256": "372a797b0f48c025c3e7204a3d36fd0501c6a4cb1110c5226d0f3998b47e24e1",
+    "mapRecords": 258,
+    "exactIso3Matches": 192,
+    "explicitCodeAliases": [
+      {
+        "mapCode": "SDS",
+        "ibgeIso3": "SSD",
+        "name": "Sudão do Sul",
+        "reason": "Código ADM0 do mapa preparado versus ISO 3166-1 alpha-3 presente no perfil IBGE."
+      }
+    ],
+    "matchesWithExplicitAliases": 193,
+    "unmatchedMapRecords": 65,
+    "unmatchedMapAreas": [
+      {
+        "code": "ABW",
+        "name": "Aruba"
+      },
+      {
+        "code": "AIA",
+        "name": "Anguilla"
+      },
+      {
+        "code": "ALD",
+        "name": "Aland"
+      },
+      {
+        "code": "ASM",
+        "name": "American Samoa"
+      },
+      {
+        "code": "ATA",
+        "name": "Antarctica"
+      },
+      {
+        "code": "ATC",
+        "name": "Ashmore and Cartier Islands"
+      },
+      {
+        "code": "ATF",
+        "name": "French Southern and Antarctic Lands"
+      },
+      {
+        "code": "BJN",
+        "name": "Bajo Nuevo Bank (Petrel Is.)"
+      },
+      {
+        "code": "BLM",
+        "name": "Saint Barthelemy"
+      },
+      {
+        "code": "BMU",
+        "name": "Bermuda"
+      },
+      {
+        "code": "BRI",
+        "name": "Brazilian Island"
+      },
+      {
+        "code": "BRT",
+        "name": "Bir Tawil"
+      },
+      {
+        "code": "CLP",
+        "name": "Clipperton Island"
+      },
+      {
+        "code": "CNM",
+        "name": "Cyprus No Mans Area"
+      },
+      {
+        "code": "COK",
+        "name": "Cook Islands"
+      },
+      {
+        "code": "CSI",
+        "name": "Coral Sea Islands"
+      },
+      {
+        "code": "CUW",
+        "name": "Curaçao"
+      },
+      {
+        "code": "CYM",
+        "name": "Cayman Islands"
+      },
+      {
+        "code": "CYN",
+        "name": "Northern Cyprus"
+      },
+      {
+        "code": "ESB",
+        "name": "Dhekelia Sovereign Base Area"
+      },
+      {
+        "code": "FLK",
+        "name": "Falkland Islands"
+      },
+      {
+        "code": "FRO",
+        "name": "Faroe Islands"
+      },
+      {
+        "code": "GGY",
+        "name": "Guernsey"
+      },
+      {
+        "code": "GIB",
+        "name": "Gibraltar"
+      },
+      {
+        "code": "GRL",
+        "name": "Greenland"
+      },
+      {
+        "code": "GUM",
+        "name": "Guam"
+      },
+      {
+        "code": "HKG",
+        "name": "Hong Kong S.A.R."
+      },
+      {
+        "code": "HMD",
+        "name": "Heard Island and McDonald Islands"
+      },
+      {
+        "code": "IMN",
+        "name": "Isle of Man"
+      },
+      {
+        "code": "IOA",
+        "name": "Indian Ocean Territories"
+      },
+      {
+        "code": "IOT",
+        "name": "British Indian Ocean Territory"
+      },
+      {
+        "code": "JEY",
+        "name": "Jersey"
+      },
+      {
+        "code": "KAB",
+        "name": "Baykonur Cosmodrome"
+      },
+      {
+        "code": "KAS",
+        "name": "Siachen Glacier"
+      },
+      {
+        "code": "KOS",
+        "name": "Kosovo"
+      },
+      {
+        "code": "MAC",
+        "name": "Macao S.A.R"
+      },
+      {
+        "code": "MAF",
+        "name": "Saint Martin"
+      },
+      {
+        "code": "MNP",
+        "name": "Northern Mariana Islands"
+      },
+      {
+        "code": "MSR",
+        "name": "Montserrat"
+      },
+      {
+        "code": "NCL",
+        "name": "New Caledonia"
+      },
+      {
+        "code": "NFK",
+        "name": "Norfolk Island"
+      },
+      {
+        "code": "NIU",
+        "name": "Niue"
+      },
+      {
+        "code": "PCN",
+        "name": "Pitcairn Islands"
+      },
+      {
+        "code": "PGA",
+        "name": "Spratly Islands"
+      },
+      {
+        "code": "PRI",
+        "name": "Puerto Rico"
+      },
+      {
+        "code": "PSX",
+        "name": "Palestine"
+      },
+      {
+        "code": "PYF",
+        "name": "French Polynesia"
+      },
+      {
+        "code": "SAH",
+        "name": "Western Sahara"
+      },
+      {
+        "code": "SCR",
+        "name": "Scarborough Reef"
+      },
+      {
+        "code": "SER",
+        "name": "Serranilla Bank"
+      },
+      {
+        "code": "SGS",
+        "name": "South Georgia and the Islands"
+      },
+      {
+        "code": "SHN",
+        "name": "Saint Helena"
+      },
+      {
+        "code": "SOL",
+        "name": "Somaliland"
+      },
+      {
+        "code": "SPI",
+        "name": "Southern Patagonian Ice Field"
+      },
+      {
+        "code": "SPM",
+        "name": "Saint Pierre and Miquelon"
+      },
+      {
+        "code": "SXM",
+        "name": "Sint Maarten"
+      },
+      {
+        "code": "TCA",
+        "name": "Turks and Caicos Islands"
+      },
+      {
+        "code": "TWN",
+        "name": "Taiwan"
+      },
+      {
+        "code": "UMI",
+        "name": "United States Minor Outlying Islands"
+      },
+      {
+        "code": "USG",
+        "name": "US Naval Base Guantanamo Bay"
+      },
+      {
+        "code": "VAT",
+        "name": "Vatican"
+      },
+      {
+        "code": "VGB",
+        "name": "British Virgin Islands"
+      },
+      {
+        "code": "VIR",
+        "name": "United States Virgin Islands"
+      },
+      {
+        "code": "WLF",
+        "name": "Wallis and Futuna"
+      },
+      {
+        "code": "WSB",
+        "name": "Akrotiri Sovereign Base Area"
+      }
+    ]
+  },
+  "observedStructure": {
+    "topLevel": "array",
+    "keys": [
+      "id",
+      "nome",
+      "area",
+      "localizacao",
+      "linguas",
+      "governo",
+      "unidades-monetarias",
+      "historico"
+    ],
+    "capital": "governo.capital.nome: string; uma capital informada pela fonte, não coordenadas nem inventário completo de sedes.",
+    "languages": "linguas: array de {id,nome}; a fonte não marca cada idioma como oficial.",
+    "currencies": "unidades-monetarias: array de {id,nome}; códigos numéricos são strings, preservando zeros.",
+    "area": "area.total: string; vírgula decimal em 3 perfis; unidade km2, multiplicador 1. Nenhum ano de referência de área declarado.",
+    "region": "localizacao: regiao, sub-regiao, regiao-intermediaria; agrupamento M49. regiao-intermediaria é null em 112 perfis.",
+    "historico": "Texto presente no raw e preservado; não usar como estado de campanha nem como validação automática de atualidade."
+  },
+  "license": {
+    "id": null,
+    "status": "specific-data-license-not-declared-in-reviewed-api-documentation",
+    "noticeFile": "license-ibge.md",
+    "attribution": "IBGE — API Países, versão 1.0.0; snapshot recuperado em 21/10/2026, America/Sao_Paulo.",
+    "policyUrls": [
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/infraestrutura-nacional-de-dados-abertos-inda.html",
+      "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html"
+    ],
+    "notes": [
+      "A política de dados abertos do IBGE contextualiza acesso público; não se atribuiu SPDX ou Creative Commons à API sem declaração específica.",
+      "Licenças da Malha Municipal Digital e da Agência de Notícias são específicas desses produtos e não foram transplantadas para este snapshot."
+    ]
+  },
+  "limits": [
+    "Recuperação não equivale à data dos fatos; dataReferenceYear permanece null.",
+    "Endpoint de perfil não fornece população/PIB neste snapshot; endpoints de indicadores não foram coletados.",
+    "Moedas da fonte exigem auditoria independente: o raw inclui, entre outros, CUC, HRK, BGN, SLL e ZWL. Ver fontes SIX e overrides separados.",
+    "Sem chamadas ao IBGE durante a partida; este arquivo é insumo de autoria/preparação offline."
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "consultedOn": "2026-10-22",
+  "timezone": "America/Sao_Paulo",
+  "referenceOnly": true,
+  "description": "Lideranças reais para contexto do dossier. Nomes, cargos e fotografias são referências datadas, sem regras políticas ou elegibilidade para o gabinete fictício.",
+  "entries": [
+    {
+      "countryCode": "BRA",
+      "name": "Luiz Inácio Lula da Silva",
+      "office": "Presidente da República Federativa do Brasil",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Presidência da República — Lei Complementar nº 238, de 21 de outubro de 2026, assinada pelo presidente Luiz Inácio Lula da Silva",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm"
+        },
+        {
+          "title": "Arquivo Nacional — Luiz Inácio Lula da Silva",
+          "url": "https://presidentes.an.gov.br/index.php/centro-de-referencia-de-acervos-presidenciais/assuntos/biografias/204-luiz-inacio-lula-da-silva"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/bra-luiz-inacio-lula-da-silva.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29.jpg",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(ombros).jpg",
+        "author": "Ricardo Stuckert / Presidência da República (Palácio do Planalto)",
+        "licenseId": "CC-BY-2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "attribution": "Ricardo Stuckert / Presidência da República (Palácio do Planalto) — CC-BY-2.0. Fonte: Wikimedia Commons. Arquivo copiado sem alterações locais; os recortes preexistentes estão documentados na página da fonte.",
+        "sha256": "988b65605a49ed7f63a9c3e35d2e86fff7b21f1bca8e03a5e23448f6da8cb6ec",
+        "width": 1875,
+        "height": 2400,
+        "mimeType": "image/jpeg",
+        "sourceMetadataFile": "assets/art/leaders/bra-luiz-inacio-lula-da-silva.source.json",
+        "bytes": 3353600
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "USA",
+      "name": "Donald J. Trump",
+      "office": "Presidente dos Estados Unidos da América",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "The White House — The Administration",
+          "url": "https://www.whitehouse.gov/administration/"
+        },
+        {
+          "title": "Prime Minister of Canada — Prime Minister Carney speaks with President of the United States Donald J. Trump, 11 October 2026",
+          "url": "https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/usa-donald-trump.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+        "author": "Daniel Torok",
+        "licenseId": "LicenseRef-PD-author",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-author",
+        "attribution": "Daniel Torok — Domínio público por declaração do autor. Fonte: Wikimedia Commons. Arquivo copiado sem alterações locais; os recortes preexistentes estão documentados na página da fonte.",
+        "sha256": "6a5ab860bd2bdfdacb324b7762482da7ba1dc7720fc0914d3b623ba095446b9a",
+        "width": 2550,
+        "height": 3300,
+        "mimeType": "image/jpeg",
+        "sourceMetadataFile": "assets/art/leaders/usa-donald-trump.source.json",
+        "bytes": 4768468
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "CAN",
+      "name": "Mark Carney",
+      "office": "Primeiro-ministro do Canadá",
+      "officeKind": "head-of-government",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Prime Minister of Canada — About: The Right Honourable Mark Carney, Prime Minister of Canada",
+          "url": "https://www.pm.gc.ca/en/about"
+        },
+        {
+          "title": "Prime Minister of Canada — Prime Minister Carney to visit Türkiye, 6 October 2026",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/10/06/prime-minister-carney-visit-turkiye-advance-partnership-across-trade"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/can-mark-carney.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mark_Carney_portrait_May_2025.jpg",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_May_2025.jpg",
+        "author": "Daniel Torok / The White House",
+        "licenseId": "LicenseRef-PD-USGov-POTUS",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-POTUS",
+        "attribution": "Daniel Torok / The White House — Domínio público nos EUA: obra do governo federal dos Estados Unidos. Fonte: Wikimedia Commons. Arquivo copiado sem alterações locais; os recortes preexistentes estão documentados na página da fonte.",
+        "sha256": "9c3b77198512e17ab33d4c93182334a247e71e899400dba17242f21027c13c92",
+        "width": 688,
+        "height": 1077,
+        "mimeType": "image/jpeg",
+        "sourceMetadataFile": "assets/art/leaders/can-mark-carney.source.json",
+        "bytes": 170994
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "CUB",
+      "name": "Miguel Díaz-Canel Bermúdez",
+      "office": "Presidente da República de Cuba",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Ministério das Relações Exteriores da China — Perfil oficial de Cuba, atualizado em junho de 2026",
+          "url": "https://www.fmprc.gov.cn/gjhdq_676201/gj_676203/bmz_679954/1206_680302/1206x0_680304/"
+        },
+        {
+          "title": "Granma — Cuba, com o coração no centro do peito, 27 de agosto de 2026",
+          "url": "https://pt.granma.cu/cuba/2026-08-27/cuba-com-o-coracao-no-centro-do-peito"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/cub-miguel-diaz-canel.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Miguel_D%C3%ADaz-Canel_2025.jpg",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2025.jpg",
+        "author": "Kremlin.ru / Serviço de Imprensa do Presidente da Federação Russa",
+        "licenseId": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Kremlin.ru / Serviço de Imprensa do Presidente da Federação Russa — CC-BY-4.0. Fonte: Wikimedia Commons. Arquivo copiado sem alterações locais; os recortes preexistentes estão documentados na página da fonte.",
+        "sha256": "5520adaccdb32305d82a93ce5e430a7767ef362887d02a7a8b72bebcd8780886",
+        "width": 442,
+        "height": 608,
+        "mimeType": "image/jpeg",
+        "sourceMetadataFile": "assets/art/leaders/cub-miguel-diaz-canel.source.json",
+        "bytes": 57526
+      },
+      "referenceOnly": true,
+      "verificationNotes": "Consulta em 22/10/2026. A Presidência cubana devolveu HTTP 403 e o portal de missões diplomáticas não respondeu. O cargo foi corroborado pela ficha governamental oficial chinesa atualizada em junho de 2026 e por relato da equipe de imprensa da Presidência publicado no órgão oficial Granma em 27/08/2026. Não foi possível confirmar uma página primária doméstica atualizada em outubro de 2026."
+    },
+    {
+      "countryCode": "CHN",
+      "name": "Xi Jinping",
+      "office": "Presidente da República Popular da China",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "The State Council, People’s Republic of China — Botswana’s president to visit China, 10 October 2026",
+          "url": "https://english.www.gov.cn/news/202610/10/content_WS6ac9b144c6d00ca5f9a0d999.html"
+        },
+        {
+          "title": "The State Council, People’s Republic of China — Xi calls for firm confidence, solid steps for China’s national rejuvenation, 30 September 2026",
+          "url": "https://english.www.gov.cn/news/202609/30/content_WS6abcf464c6d00ca5f9a0d8cf.html"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/chn-xi-jinping.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Xi_Jinping_-_2026_%2855063342986%29_%28cropped%29.jpg",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_-_2026_(55063342986)_(cropped).jpg",
+        "author": "FinnishGovernment / Governo da Finlândia",
+        "licenseId": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "FinnishGovernment / Governo da Finlândia — CC-BY-4.0. Fonte: Wikimedia Commons. Arquivo copiado sem alterações locais; os recortes preexistentes estão documentados na página da fonte.",
+        "sha256": "03af1ed0f0fd2c17dd95f4fe0762a58d8b01cb0ca15e7696ebc1662f7ed9d8f9",
+        "width": 755,
+        "height": 1042,
+        "mimeType": "image/jpeg",
+        "sourceMetadataFile": "assets/art/leaders/chn-xi-jinping.source.json",
+        "bytes": 278455
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "ARG",
+      "name": "Javier Milei",
+      "office": "Presidente da Nação Argentina",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Presidencia de la Nación — Argentina.gob.ar",
+          "url": "https://www.argentina.gob.ar/presidencia"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/arg-javier-milei.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Retrato_oficial_del_Presidente_Javier_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_del_Presidente_Javier_(cropped).jpeg",
+        "author": "Gobierno Argentino",
+        "licenseId": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Gobierno Argentino — Retrato oficial del Presidente Javier (cropped).jpeg — CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "a0a89b9dbefb97a94ee2dadb67251259f41dd7ddf68327a08a16b567620a2ca0",
+        "width": 575,
+        "height": 719,
+        "mimeType": "image/jpeg",
+        "sourceFileTitle": "File:Retrato oficial del Presidente Javier (cropped).jpeg",
+        "photographDate": "2024",
+        "downloadedVariant": "Wikimedia Commons original file, unchanged",
+        "bytes": 101297
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "FRA",
+      "name": "Emmanuel Macron",
+      "office": "Presidente da República Francesa",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Mandat en cours — Emmanuel Macron — Élysée",
+          "url": "https://www.elysee.fr/emmanuel-macron"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/fra-emmanuel-macron.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Emmanuel_Macron%2C_September_2024.jpg/960px-Emmanuel_Macron%2C_September_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron,_September_2024.jpg",
+        "author": "Ricardo Stuckert / Presidência da República, via Lula Oficial",
+        "licenseId": "CC-BY-SA-2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "attribution": "Ricardo Stuckert / Presidência da República, via Lula Oficial — Emmanuel Macron, September 2024.jpg — CC-BY-SA-2.0 (https://creativecommons.org/licenses/by-sa/2.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "c5dff701daa7f2e3c4525d57e91146cbf32fda1aee2ccb28f18599d598e5ce4f",
+        "width": 960,
+        "height": 1279,
+        "mimeType": "image/jpeg",
+        "sourceFileTitle": "File:Emmanuel Macron, September 2024.jpg",
+        "photographDate": "2024-09-24 19:42",
+        "downloadedVariant": "Wikimedia Commons thumbnail, unchanged",
+        "bytes": 335736
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "GBR",
+      "name": "Andy Burnham",
+      "office": "Primeiro-ministro do Reino Unido",
+      "officeKind": "head-of-government",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "The Rt Hon Andy Burnham MP — GOV.UK",
+          "url": "https://www.gov.uk/government/people/andy-burnham"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/gbr-andy-burnham.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Official_portrait_of_Andy_Burnham_MP.jpg/960px-Official_portrait_of_Andy_Burnham_MP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP.jpg",
+        "author": "House of Commons",
+        "licenseId": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "attribution": "House of Commons — Official portrait of Andy Burnham MP.jpg — CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "bb417e72264f953fe8aedeef835ff34a2ad8612a0b1fcd7441ee99eefaf53704",
+        "width": 960,
+        "height": 1344,
+        "mimeType": "image/jpeg",
+        "sourceFileTitle": "File:Official portrait of Andy Burnham MP.jpg",
+        "photographDate": "2026-07-13 17:09:24",
+        "downloadedVariant": "Wikimedia Commons thumbnail, unchanged",
+        "bytes": 154043
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "JPN",
+      "name": "Sanae Takaichi",
+      "office": "Primeira-ministra do Japão",
+      "officeKind": "head-of-government",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "List of Ministers — Cabinet Office of Japan",
+          "url": "https://www.cao.go.jp/en/minister/index.html"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/jpn-sanae-takaichi.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg/960px-Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+        "author": "Ministry of Foreign Affairs of Japan / Embassy of Japan in South Africa",
+        "licenseId": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Ministry of Foreign Affairs of Japan / Embassy of Japan in South Africa — Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg — CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "66c9b8a0fdd09bc877ba8ee9cb462671ef6038843db816a0e2551c9bc30c1f7b",
+        "width": 960,
+        "height": 1241,
+        "mimeType": "image/jpeg",
+        "sourceFileTitle": "File:Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+        "photographDate": "2025",
+        "downloadedVariant": "Wikimedia Commons thumbnail, unchanged",
+        "bytes": 276621
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "DEU",
+      "name": "Friedrich Merz",
+      "office": "Chanceler federal da Alemanha",
+      "officeKind": "head-of-government",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Federal Chancellor — Friedrich Merz",
+          "url": "https://www.bundeskanzler.de/bk-en"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/deu-friedrich-merz.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Friedrich_Merz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Friedrich_Merz.jpg",
+        "author": "Mozamaniac",
+        "licenseId": "CC-BY-SA-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "attribution": "Mozamaniac — Friedrich Merz.jpg — CC-BY-SA-3.0 (https://creativecommons.org/licenses/by-sa/3.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "a7fdeda8c0c5fddd82305b74def9ddda0215bbb7518f6b0b248a1aa20124bc02",
+        "width": 535,
+        "height": 785,
+        "mimeType": "image/jpeg",
+        "sourceFileTitle": "File:Friedrich Merz.jpg",
+        "photographDate": "9 November 2016 (according to Exif data)",
+        "downloadedVariant": "Wikimedia Commons original file, unchanged",
+        "bytes": 175765
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "RUS",
+      "name": "Vladimir Putin",
+      "office": "Presidente da Federação Russa",
+      "officeKind": "head-of-state",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Президент — Структура — Президент России",
+          "url": "https://kremlin.ru/structure/president"
+        },
+        {
+          "title": "President of the Russian Federation Vladimir Putin Arrives in Turkmenistan — Embassy of Turkmenistan, 8 October 2026",
+          "url": "https://france.tmembassy.gov.tm/en/news/166477"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/rus-vladimir-putin.png",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vladimir_Putin_portrait_%282024-02-23%29.png/960px-Vladimir_Putin_portrait_%282024-02-23%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_portrait_(2024-02-23).png",
+        "author": "Presidência da Federação Russa — Kremlin.ru",
+        "licenseId": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Presidência da Federação Russa — Kremlin.ru — Vladimir Putin portrait (2024-02-23).png — CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0). Wikimedia Commons; sem alteração local.",
+        "sha256": "448487473639b278d106e9dd2fc0461aabfe968e0d8263366eceb871e12d30c5",
+        "width": 960,
+        "height": 1350,
+        "mimeType": "image/png",
+        "sourceFileTitle": "File:Vladimir Putin portrait (2024-02-23).png",
+        "photographDate": "2024-02-23",
+        "downloadedVariant": "Wikimedia Commons thumbnail, unchanged",
+        "bytes": 934587
+      },
+      "referenceOnly": true
+    },
+    {
+      "countryCode": "IND",
+      "name": "Narendra Modi",
+      "office": "Primeiro-ministro da Índia",
+      "officeKind": "head-of-government",
+      "verifiedAt": "2026-10-22",
+      "verificationSources": [
+        {
+          "title": "Know the PM — Prime Minister of India",
+          "url": "https://www.pmindia.gov.in/en/pms-profile/"
+        }
+      ],
+      "photo": {
+        "file": "assets/art/leaders/ind-narendra-modi.png",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png",
+        "author": "Prime Minister's Office",
+        "licenseId": "GODL-India",
+        "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "attribution": "Prime Minister's Office — Official Photograph of Prime Minister Narendra Modi Portrait.png — GODL-India (https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). Wikimedia Commons; sem alteração local.",
+        "sha256": "a4167abfbe02cfc12397403f03f1486a5f8b449bcb137f00a6fddd7e44397084",
+        "width": 337,
+        "height": 398,
+        "mimeType": "image/png",
+        "sourceFileTitle": "File:Official Photograph of Prime Minister Narendra Modi Portrait.png",
+        "photographDate": "2022-03-15 17:00:27",
+        "downloadedVariant": "Wikimedia Commons original file, unchanged",
+        "bytes": 138663
+      },
+      "referenceOnly": true
+    }
+  ],
+  "missing": [],
+  "limitations": [
+    {
+      "countryCode": "CUB",
+      "type": "official-domestic-source-unavailable",
+      "detail": "Consulta em 22/10/2026. A Presidência cubana devolveu HTTP 403 e o portal de missões diplomáticas não respondeu. O cargo foi corroborado pela ficha governamental oficial chinesa atualizada em junho de 2026 e por relato da equipe de imprensa da Presidência publicado no órgão oficial Granma em 27/08/2026. Não foi possível confirmar uma página primária doméstica atualizada em outubro de 2026."
+    },
+    {
+      "countryCode": "BRA",
+      "type": "source-photo-date-discrepancy",
+      "detail": "Commons informa DateTimeOriginal 2023-02-16 11:13, enquanto a categoria da fonte menciona fotografia em 2023-02-01. A data da fotografia não é usada como prova de mandato e os dois campos brutos foram preservados no arquivo de proveniência."
+    },
+    {
+      "countryCode": "DEU",
+      "type": "historical-photo",
+      "detail": "A fotografia autêntica de Friedrich Merz é de 2016; a comprovação do cargo usa a fonte governamental atual, não a data da fotografia."
+    }
+  ],
+  "attributionPolicy": "Preserve author, license and source links with each photograph; do not relabel generated minister artwork as a real person."
+}
