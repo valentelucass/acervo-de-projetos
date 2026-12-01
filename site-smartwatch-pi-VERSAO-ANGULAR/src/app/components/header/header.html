@@ -1,0 +1,100 @@
+<header class="header-container">
+  <div class="header-content">
+    
+    <a routerLink="/" style="text-decoration: none;">
+      <img class="logo" src="assets/logo.png" alt="LOSSANTOS" />
+    </a>
+
+    <nav class="navigation">
+      <a routerLink="/">Home</a>
+      <a routerLink="/smartwatch">Smartwatch</a>
+      <a routerLink="/acessorios">Acessórios</a>
+      <a routerLink="/sobrenos">Sobre nós</a>
+      <a *ngIf="showAdmin" routerLink="/admin/products">Admin</a>
+    </nav>
+
+    <div class="header-icons">
+      <button
+        class="hamburger-button"
+        aria-label="Abrir menu"
+        [attr.aria-expanded]="mobileOpen"
+        aria-controls="mobileMenu"
+        (click)="toggleMobileMenu()"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ng-container *ngIf="mobileOpen; else hamburgerLines">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </ng-container>
+          <ng-template #hamburgerLines>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </ng-template>
+        </svg>
+      </button>
+
+      <button (click)="toggleSearch()" class="search-button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <a routerLink="/carrinho">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+      </a>
+      
+      <a routerLink="/login">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <form *ngIf="searchOpen" class="search-form" (ngSubmit)="handleSearchSubmit()">
+    <input
+      type="text"
+      [(ngModel)]="searchValue" 
+      name="search" 
+      placeholder="Digite para buscar..."
+      autofocus
+    />
+    <button type="submit">Buscar</button>
+  </form>
+
+  <div
+    id="mobileMenu"
+    class="mobile-menu"
+    [class.open]="mobileOpen"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="mobile-menu-header">
+      <img class="logo" src="assets/logo.png" alt="LOSSANTOS" />
+      <button class="close-mobile" aria-label="Fechar menu" (click)="toggleMobileMenu()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-navigation" (click)="closeMobileMenu()">
+      <a routerLink="/">Home</a>
+      <a routerLink="/smartwatch">Smartwatch</a>
+      <a routerLink="/acessorios">Acessórios</a>
+      <a routerLink="/sobrenos">Sobre nós</a>
+      <a *ngIf="showAdmin" routerLink="/admin/products">Admin</a>
+      <a routerLink="/carrinho">Carrinho</a>
+      <a routerLink="/login">Minha conta</a>
+    </nav>
+  </div>
+  
+  <div *ngIf="mobileOpen" class="mobile-backdrop" (click)="toggleMobileMenu()"></div>
+</header>

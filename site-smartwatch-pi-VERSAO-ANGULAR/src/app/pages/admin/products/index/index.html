@@ -1,0 +1,28 @@
+<div>
+  <div class="admin-actions">
+    <a class="admin-btn" routerLink="/add-produto">Adicionar produto</a>
+  </div>
+  <div class="admin-card">
+    <h1>Produtos</h1>
+    <ul class="admin-list" *ngIf="items.length > 0">
+      <li class="admin-list-item" *ngFor="let item of items">
+        <div class="admin-item-main">
+          <img class="admin-thumb" [src]="thumb(item)" [alt]="item.title || 'Produto'" />
+          <div>
+            <div class="admin-title">{{ item.title }}</div>
+            <div class="admin-meta">Smartwatch • SKU —</div>
+          </div>
+        </div>
+        <div class="admin-item-actions">
+          <span class="admin-price">{{ priceBRL(item.price) }}</span>
+          <span [class]="statusClass(item.status || 'Em estoque')">{{ item.status || 'Em estoque' }}</span>
+          <a class="admin-btn" [routerLink]="['/admin/products/edit', item.id]">Editar</a>
+          <button class="admin-btn admin-btn-danger" (click)="remove(item.id)">Excluir</button>
+        </div>
+      </li>
+    </ul>
+    <div class="empty-state" *ngIf="!loading && items.length === 0">Nenhum produto encontrado.</div>
+    <div class="empty-state" *ngIf="loading">Carregando...</div>
+    <div class="access-denied" *ngIf="error">{{ error }}</div>
+  </div>
+</div>

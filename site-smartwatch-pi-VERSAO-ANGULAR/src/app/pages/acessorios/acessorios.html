@@ -1,0 +1,66 @@
+<main class="acessorios-container">
+  <h1>Acessórios</h1>
+
+  <div *ngIf="loading" class="loading-container">
+    <p>Carregando acessórios...</p>
+    </div>
+
+  <div *ngIf="error && !loading" class="error-container">
+    <p>⚠️ Não foi possível conectar ao servidor. Mostrando página sem itens.</p>
+  </div>
+
+  <div *ngIf="!loading && items.length > 0">
+    <div class="products-grid">
+      <div *ngFor="let item of currentItems; trackBy: trackById" class="product-card">
+        <div class="product-image-container">
+          <img [src]="resolveImage(item.images && item.images[0]) || 'assets/images-home/image1.png'" [alt]="item.title || item.name">
+        </div>
+        <h3>{{ item.title || item.name }}</h3>
+        
+        <p class="price">{{ item.price | currency:'BRL':'R$' }}</p>
+
+        <button class="add-to-cart-btn" (click)="handleAddToCart(item)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && items.length === 0" class="no-products">
+    <p>Nenhum acessório disponível no momento.</p>
+    <p>Os itens aparecerão automaticamente quando forem adicionados.</p>
+  </div>
+
+  <div *ngIf="!loading && items.length > 0 && totalPages > 1" class="pagination-info">
+    <p>
+      Mostrando {{ startIndex + 1 }} - {{ currentEndIndex }} de {{ items.length }} acessórios
+      (Página {{ currentPage }} de {{ totalPages }})
+    </p>
+  </div>
+
+  <nav *ngIf="!loading && items.length > 0 && totalPages > 1" class="pagination">
+    
+    <button *ngIf="currentPage > 1" class="page-btn" (click)="handlePageChange(currentPage - 1)">
+      Anterior
+    </button>
+
+    <ng-container *ngFor="let pageNum of getPageNumbers(); let i = index">
+      <span *ngIf="pageNum === '...'; else numberButton" class="pagination-ellipsis">...</span>
+      
+      <ng-template #numberButton>
+        <button
+          class="page-btn"
+          [class.active]="currentPage === pageNum" 
+          (click)="handlePageChange(pageNum)"
+        >
+          {{ pageNum }}
+        </button>
+      </ng-template>
+    </ng-container>
+
+    <button *ngIf="currentPage < totalPages" class="page-btn" (click)="handlePageChange(currentPage + 1)">
+      Próximo
+    </button>
+  </nav>
+
+</main>
