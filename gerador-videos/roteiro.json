@@ -1,0 +1,1866 @@
+{
+  "_instrucoes_flow": "Google Flow, generate ONE 16:9 horizontal image for ALL scenes. Do not generate videos, MP4s, or B-roll. Keep the same cat and the same recurring owner when they appear; treat the images as consecutive frames of a clear visual story.",
+  "title": "Why Your Cat Rejects Your Affection (The Predator Rule)",
+  "language": "en-US",
+  "narrator_gender": "male",
+  "voice": "en-US-RogerNeural",
+  "background": "black",
+  "background_animation": "movimento_sutil",
+  "blocks": [
+    {
+      "id": "block_01",
+      "text": "When you reach out to pet your cat and they pull away, they aren't just being moody.",
+      "scenes": [
+        {
+          "id": "scene_01",
+          "image_id": 1,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-pulling-away-from-hand",
+          "image": "cena_01.png",
+          "visual": {
+            "subject": "orange cat pulling its head back from a human hand",
+            "action": "cat leaning away as a hand reaches towards it from above",
+            "setting": "bright living room on a light couch",
+            "framing": "medium shot focused on the cat's dodge and the hand",
+            "details": "ilustração felina editorial, orange cat with green eyes and blue collar, young male owner hand, no text"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": {
+              "type": "click",
+              "at": "start"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_02",
+      "text": "Most owners take this rejection personally, assuming their cat simply dislikes being touched.",
+      "scenes": [
+        {
+          "id": "scene_02",
+          "image_id": 2,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-looking-rejected-cat",
+          "image": "cena_02.png",
+          "visual": {
+            "subject": "young male owner looking sad and confused at his cat",
+            "action": "owner lowering his hand with a rejected facial expression",
+            "setting": "bright living room",
+            "framing": "medium shot showing both owner and cat in the frame",
+            "details": "ilustração felina editorial, young male owner with dark hair and white t-shirt, orange cat sitting nearby"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_03",
+      "text": "You might even think you are doing something wrong by wanting to show them daily affection.",
+      "scenes": [
+        {
+          "id": "scene_03",
+          "image_id": 3,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-sighing-looking-at-hand",
+          "image": "cena_03.png",
+          "visual": {
+            "subject": "owner looking at his own hand in frustration",
+            "action": "owner sighing, wondering why his affection is not accepted",
+            "setting": "living room couch",
+            "framing": "close-up on the owner's frustrated face and lowered hand",
+            "details": "ilustração felina editorial, young male owner with white t-shirt, soft natural lighting"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_04",
+      "text": "But you are completely wrong about why your cat is dodging your hand in the first place.",
+      "scenes": [
+        {
+          "id": "scene_04",
+          "image_id": 4,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-staring-intently-at-human",
+          "image": "cena_04.png",
+          "visual": {
+            "subject": "orange cat staring back intensely at the owner",
+            "action": "cat sitting upright, observing the human with a serious, calculating look",
+            "setting": "bright living room",
+            "framing": "close-up on the cat's highly aware facial expression",
+            "details": "ilustração felina editorial, orange cat with green eyes, alert whiskers"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": {
+              "type": "new_idea",
+              "at": "start"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_05",
+      "text": "Reaching directly over a cat's head mimics a predator swooping down from above.",
+      "scenes": [
+        {
+          "id": "scene_05",
+          "image_id": 5,
+          "tipo_midia": "imagem",
+          "asset_key": "hand-shadow-swooping-cat",
+          "image": "cena_05.png",
+          "visual": {
+            "subject": "a hand looming over an orange cat's head",
+            "action": "hand approaching from high above while the cat crouches low",
+            "setting": "clean bright room with neutral floor",
+            "framing": "close-up on the cat flattening its ears slightly under the approaching hand shadow",
+            "details": "ilustração felina editorial, orange cat crouching defensively, hand descending from upper frame"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          },
+          "annotation": {
+            "lines": [
+              "LEAVE A LIKE",
+              "AND SUBSCRIBE"
+            ],
+            "at": "start"
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_06",
+      "text": "To a small territorial feline, an unexpected reach triggers immediate survival and escape instincts.",
+      "scenes": [
+        {
+          "id": "scene_06",
+          "image_id": 6,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-tense-survival-posture",
+          "image": "cena_06.png",
+          "visual": {
+            "subject": "orange cat in a low, watchful posture ready to bolt",
+            "action": "cat wide-eyed, muscles tense, evaluating the space around it for a quick escape",
+            "setting": "simple light-colored room corner",
+            "framing": "side profile of the cat showing survival body language",
+            "details": "ilustração felina editorial, orange cat with tense back line and prepared paws"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_07",
+      "text": "This is what animal behaviorists refer to as the Predator Rule of feline communication.",
+      "scenes": [
+        {
+          "id": "scene_07",
+          "image_id": 7,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-looking-up-nervously",
+          "image": "cena_07.png",
+          "visual": {
+            "subject": "cat looking up at the towering owner",
+            "action": "cat looking upwards with slight apprehension at the large human figure",
+            "setting": "living room floor",
+            "framing": "low angle shot looking up past the cat towards the standing owner",
+            "details": "ilustração felina editorial, orange cat feeling small, tall human silhouette"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_08",
+      "text": "You are genuinely trying to show love, but their brain automatically registers an incoming ambush.",
+      "scenes": [
+        {
+          "id": "scene_08",
+          "image_id": 8,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-smiling-cat-flinching",
+          "image": "cena_08.png",
+          "visual": {
+            "subject": "smiling owner and flinching cat",
+            "action": "owner smiling warmly while reaching out, but the cat is flinching backwards",
+            "setting": "bright living room",
+            "framing": "medium shot capturing the emotional disconnect between human and feline",
+            "details": "ilustração felina editorial, young male owner in white t-shirt, orange cat retreating"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_09",
+      "text": "In the wild, a cat's survival depends entirely on protecting the head and the neck.",
+      "scenes": [
+        {
+          "id": "scene_09",
+          "image_id": 9,
+          "tipo_midia": "imagem",
+          "asset_key": "wild-cat-protecting-neck-card",
+          "image": "cena_09.png",
+          "visual": {
+            "subject": "feral cat protecting its neck",
+            "action": "a feral cat tucking its head down defensively against a perceived threat",
+            "setting": "outdoor natural background with tall grass",
+            "framing": "close-up highlighting the anatomical protection of the vital neck area",
+            "details": "ilustração felina editorial, wild-looking orange cat, defensive head tuck"
+          },
+          "transition": {
+            "in": "from_left",
+            "out": "to_right",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_10",
+      "text": "So every time your hand swoops in unannounced, you force them into a defensive state.",
+      "scenes": [
+        {
+          "id": "scene_10",
+          "image_id": 10,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-ears-pinned-back-hand",
+          "image": "cena_10.png",
+          "visual": {
+            "subject": "cat with ears pinned back",
+            "action": "cat flattening its ears against its head as a hand approaches too fast",
+            "setting": "indoor domestic setting",
+            "framing": "tight close-up on the cat's face showing the flattened ears",
+            "details": "ilustração felina editorial, orange cat displaying defensive ear posture"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_11",
+      "text": "To fix this, you have to understand how bonded cats actually greet each other.",
+      "scenes": [
+        {
+          "id": "scene_11",
+          "image_id": 11,
+          "tipo_midia": "imagem",
+          "asset_key": "two-cats-approaching-calmly",
+          "image": "cena_11.png",
+          "visual": {
+            "subject": "two cats walking towards each other",
+            "action": "an orange cat and a grey cat approaching each other with relaxed body language",
+            "setting": "living room floor",
+            "framing": "wide shot showing the calm distance between the two felines",
+            "details": "ilustração felina editorial, orange cat and grey cat, tails slightly raised"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_12",
+      "text": "In nature, feral cats never initiate physical contact without exchanging a scent profile first.",
+      "scenes": [
+        {
+          "id": "scene_12",
+          "image_id": 12,
+          "tipo_midia": "imagem",
+          "asset_key": "cats-exchanging-scent-air",
+          "image": "cena_12.png",
+          "visual": {
+            "subject": "cats pausing to smell the air",
+            "action": "cats stopping a few inches apart to calmly sniff each other's scent",
+            "setting": "neutral bright background",
+            "framing": "medium close-up on the two cats leaning forward to sniff",
+            "details": "ilustração felina editorial, orange cat and grey cat, focused on olfaction"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_13",
+      "text": "They perform a delicate nose-to-nose greeting to confirm safety before allowing any close touch.",
+      "scenes": [
+        {
+          "id": "scene_13",
+          "image_id": 13,
+          "tipo_midia": "imagem",
+          "asset_key": "cats-touching-noses-greeting",
+          "image": "cena_13.png",
+          "visual": {
+            "subject": "two cats touching noses",
+            "action": "cats gently touching the tips of their noses together in a friendly greeting",
+            "setting": "living room setting",
+            "framing": "close-up on the nose-to-nose contact",
+            "details": "ilustração felina editorial, orange cat and grey cat in a peaceful interaction"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_14",
+      "text": "When you completely skip this crucial step, your touch feels incredibly invasive.",
+      "scenes": [
+        {
+          "id": "scene_14",
+          "image_id": 14,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-hugging-cat-suddenly",
+          "image": "cena_14.png",
+          "visual": {
+            "subject": "owner grabbing cat for a hug",
+            "action": "owner scooping the cat up quickly without warning, causing the cat to stiffen",
+            "setting": "living room couch",
+            "framing": "medium shot showing the sudden physical intrusion",
+            "details": "ilustração felina editorial, young male owner, orange cat looking rigid and uncomfortable"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": {
+              "type": "crumpled_paper",
+              "at": "start"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_15",
+      "text": "You are basically walking up to a stranger on the street and hugging them without warning.",
+      "scenes": [
+        {
+          "id": "scene_15",
+          "image_id": 15,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-looking-shocked-human",
+          "image": "cena_15.png",
+          "visual": {
+            "subject": "cat with a shocked expression",
+            "action": "cat staring wide-eyed at the human as if they just committed a social crime",
+            "setting": "bright room background",
+            "framing": "close-up on the cat's bewildered and slightly offended face",
+            "details": "ilustração felina editorial, orange cat with wide green eyes, comedic but serious tension"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_16",
+      "text": "Instead of reaching for their head, try extending one single finger at their nose level.",
+      "scenes": [
+        {
+          "id": "scene_16",
+          "image_id": 16,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-extending-one-finger",
+          "image": "cena_16.png",
+          "visual": {
+            "subject": "owner offering a single still finger to the cat",
+            "action": "owner holding hand still with one finger extended while cat sits calmly",
+            "setting": "bright living room",
+            "framing": "side angle showing the respectful distance between finger and cat",
+            "details": "ilustração felina editorial, young male owner in white t-shirt, orange cat sitting upright"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_17",
+      "text": "Hold it a few inches away from their face and simply wait there patiently.",
+      "scenes": [
+        {
+          "id": "scene_17",
+          "image_id": 17,
+          "tipo_midia": "imagem",
+          "asset_key": "finger-waiting-near-cat-nose",
+          "image": "cena_17.png",
+          "visual": {
+            "subject": "finger hovering near cat's face",
+            "action": "the human finger remains perfectly still, allowing the cat to make the choice",
+            "setting": "clean interior",
+            "framing": "close-up on the gap between the stationary finger and the cat's nose",
+            "details": "ilustração felina editorial, orange cat evaluating the finger, tension before contact"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_18",
+      "text": "By doing this, you are offering a human version of the feline nose-to-nose greeting.",
+      "scenes": [
+        {
+          "id": "scene_18",
+          "image_id": 18,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-leaning-in-to-sniff",
+          "image": "cena_18.png",
+          "visual": {
+            "subject": "cat leaning forward to sniff the finger",
+            "action": "cat extending its neck cautiously to smell the offered fingertip",
+            "setting": "bright room setting",
+            "framing": "macro close-up on the cat's nostrils flaring near the human finger",
+            "details": "ilustração felina editorial, orange cat actively smelling, engaging in the ritual"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_19",
+      "text": "If your cat leans in and actively rubs their cheek against your finger, that is consent.",
+      "scenes": [
+        {
+          "id": "scene_19",
+          "image_id": 19,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-rubbing-cheek-finger-consent",
+          "image": "cena_19.png",
+          "visual": {
+            "subject": "orange cat rubbing cheek against owner's finger",
+            "action": "cat pushing its cheek scent glands heavily against the finger with eyes half-closed",
+            "setting": "cozy room setting",
+            "framing": "close-up on the affectionate and deliberate scent-marking gesture",
+            "details": "ilustração felina editorial, orange cat with blue collar, owner's hand steady"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_20",
+      "text": "They are intentionally mixing their scent with yours, officially marking you as a safe ally.",
+      "scenes": [
+        {
+          "id": "scene_20",
+          "image_id": 20,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-smiling-cat-rubbing",
+          "image": "cena_20.png",
+          "visual": {
+            "subject": "happy owner and affectionate cat",
+            "action": "owner smiling as the cat continues to rub its face against his hand happily",
+            "setting": "living room couch",
+            "framing": "medium shot showing the successful bonding moment",
+            "details": "ilustração felina editorial, young male owner in white t-shirt, relaxed orange cat"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_21",
+      "text": "But your hands are only half of the communication problem. Your eyes matter just as much.",
+      "scenes": [
+        {
+          "id": "scene_21",
+          "image_id": 21,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-eyes-looking-at-cat",
+          "image": "cena_21.png",
+          "visual": {
+            "subject": "owner's eyes focused on the cat",
+            "action": "owner looking directly forward, establishing strong eye contact",
+            "setting": "bright room",
+            "framing": "extreme close-up on the owner's open, unblinking eyes",
+            "details": "ilustração felina editorial, young male owner, dark hair, intense gaze"
+          },
+          "transition": {
+            "in": "from_right",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_22",
+      "text": "Another massive mistake is staring directly into your cat's eyes without ever blinking.",
+      "scenes": [
+        {
+          "id": "scene_22",
+          "image_id": 22,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-staring-unblinking-cat",
+          "image": "cena_22.png",
+          "visual": {
+            "subject": "owner staring intently at the cat",
+            "action": "owner making unblinking eye contact with the cat from across the room",
+            "setting": "living room",
+            "framing": "over-the-shoulder shot from cat looking at the staring owner",
+            "details": "ilustração felina editorial, young male owner with wide unblinking eyes"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_23",
+      "text": "Humans often do this when they feel love, but in predator language, it means extreme danger.",
+      "scenes": [
+        {
+          "id": "scene_23",
+          "image_id": 23,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-dilated-pupils-fear",
+          "image": "cena_23.png",
+          "visual": {
+            "subject": "orange cat looking guarded under direct gaze",
+            "action": "cat dilating pupils significantly and lowering posture in response to the stare",
+            "setting": "bright simple interior",
+            "framing": "close-up on the cat's alert and slightly fearful face",
+            "details": "ilustração felina editorial, orange cat with green eyes, wide dilated pupils"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_24",
+      "text": "An unblinking gaze signals a direct challenge or an intense predatory focus right before an attack.",
+      "scenes": [
+        {
+          "id": "scene_24",
+          "image_id": 24,
+          "tipo_midia": "imagem",
+          "asset_key": "wild-cat-hunting-stare-card",
+          "image": "cena_24.png",
+          "visual": {
+            "subject": "wild cat staring intently before a pounce",
+            "action": "a feral cat locking its unblinking eyes on prey just before attacking",
+            "setting": "shadowy outdoor background",
+            "framing": "close-up emphasizing the predatory tunnel vision",
+            "details": "ilustração felina editorial, feral orange cat, aggressive unbroken stare"
+          },
+          "transition": {
+            "in": "from_left",
+            "out": "to_right",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_25",
+      "text": "When you lock eyes, your cat literally feels like they are being targeted for a hunt.",
+      "scenes": [
+        {
+          "id": "scene_25",
+          "image_id": 25,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-hiding-behind-couch-stare",
+          "image": "cena_25.png",
+          "visual": {
+            "subject": "cat breaking eye contact and hiding",
+            "action": "cat turning its head away and slinking behind the edge of the couch",
+            "setting": "living room furniture",
+            "framing": "medium shot showing the cat seeking cover from the owner's gaze",
+            "details": "ilustração felina editorial, orange cat avoiding visual contact, seeking safety"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_26",
+      "text": "To instantly disarm this tension, you need to master the slow blink technique.",
+      "scenes": [
+        {
+          "id": "scene_26",
+          "image_id": 26,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-preparing-slow-blink",
+          "image": "cena_26.png",
+          "visual": {
+            "subject": "owner relaxing facial expression",
+            "action": "owner sitting calmly, softening their facial muscles to prepare for a slow blink",
+            "setting": "bright room setting",
+            "framing": "medium close-up of owner's relaxed face",
+            "details": "ilustração felina editorial, young male owner with dark hair, calm posture"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_27",
+      "text": "When you make eye contact, lower your eyelids slowly and hold them closed for a second.",
+      "scenes": [
+        {
+          "id": "scene_27",
+          "image_id": 27,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-executing-slow-blink",
+          "image": "cena_27.png",
+          "visual": {
+            "subject": "owner executing a slow blink",
+            "action": "owner with eyes gently closed in a calm, non-threatening expression",
+            "setting": "bright room setting",
+            "framing": "close-up on the owner's closed eyelids",
+            "details": "ilustração felina editorial, young male owner, peaceful facial expression"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_28",
+      "text": "This deliberate blink signals that you are intentionally lowering your alertness in their presence.",
+      "scenes": [
+        {
+          "id": "scene_28",
+          "image_id": 28,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-watching-slow-blink",
+          "image": "cena_28.png",
+          "visual": {
+            "subject": "cat observing the slow blink",
+            "action": "cat sitting still, watching the owner's face with reduced tension",
+            "setting": "living room floor",
+            "framing": "medium shot of the cat processing the visual cue",
+            "details": "ilustração felina editorial, orange cat with green eyes, ears returning to neutral"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_29",
+      "text": "You are literally telling them: I am turning off my predator radar because I trust you.",
+      "scenes": [
+        {
+          "id": "scene_29",
+          "image_id": 29,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-opening-eyes-softly",
+          "image": "cena_29.png",
+          "visual": {
+            "subject": "owner opening eyes softly after blink",
+            "action": "owner looking back at the cat with a very soft, relaxed gaze",
+            "setting": "bright room",
+            "framing": "close-up on the owner's warm and friendly eyes",
+            "details": "ilustração felina editorial, young male owner, gentle expression"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_30",
+      "text": "If they slowly blink back, they are returning that massive level of trust.",
+      "scenes": [
+        {
+          "id": "scene_30",
+          "image_id": 30,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-returning-slow-blink",
+          "image": "cena_30.png",
+          "visual": {
+            "subject": "orange cat returning the slow blink",
+            "action": "cat closing eyes slowly and relaxing all facial muscles",
+            "setting": "cozy couch",
+            "framing": "close-up on cat's serene expression as eyelids droop",
+            "details": "ilustração felina editorial, orange cat relaxing shoulders and ears completely"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_31",
+      "text": "Once you establish visual and scent trust, where you choose to stroke them dictates everything.",
+      "scenes": [
+        {
+          "id": "scene_31",
+          "image_id": 31,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-hand-hovering-over-cat",
+          "image": "cena_31.png",
+          "visual": {
+            "subject": "owner deciding where to pet the cat",
+            "action": "owner's hand hovering gently near a relaxed cat, deciding the best spot",
+            "setting": "living room floor",
+            "framing": "medium shot showing the hand and the full body of the cat",
+            "details": "ilustração felina editorial, orange cat lying on its side, owner hand approaching"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_32",
+      "text": "Many owners see an exposed belly and immediately dive in for a deep belly rub.",
+      "scenes": [
+        {
+          "id": "scene_32",
+          "image_id": 32,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-exposed-belly-owner-reaching",
+          "image": "cena_32.png",
+          "visual": {
+            "subject": "cat showing belly and hand reaching",
+            "action": "cat lying on its back, owner's hand reaching eagerly towards the fluffy belly",
+            "setting": "rug in the living room",
+            "framing": "top-down view of the belly exposure and the approaching hand",
+            "details": "ilustração felina editorial, orange cat on its back, owner's hand in motion"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_33",
+      "text": "And they are usually rewarded with sharp claws and teeth wrapping around their hand.",
+      "scenes": [
+        {
+          "id": "scene_33",
+          "image_id": 33,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-attacking-hand-on-belly",
+          "image": "cena_33.png",
+          "visual": {
+            "subject": "cat grabbing the owner's hand",
+            "action": "cat quickly wrapping all four paws and teeth around the hand touching its belly",
+            "setting": "rug in the living room",
+            "framing": "close-up on the defensive attack action",
+            "details": "ilustração felina editorial, orange cat biting gently but firmly, owner's hand trapped"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": {
+              "type": "paper_flip",
+              "at": "start"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_34",
+      "text": "The belly is the most vulnerable zone on their body, housing all of their vital organs.",
+      "scenes": [
+        {
+          "id": "scene_34",
+          "image_id": 34,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-belly-vital-organs-card",
+          "image": "cena_34.png",
+          "visual": {
+            "subject": "cat protecting its abdominal area",
+            "action": "cat curled up tightly, specifically shielding its soft stomach from the outside",
+            "setting": "clean simple background",
+            "framing": "side profile highlighting the protective curling of the feline spine",
+            "details": "ilustração felina editorial, orange cat prioritizing organ protection"
+          },
+          "transition": {
+            "in": "from_right",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_35",
+      "text": "Touching it triggers an uncontrollable, hardwired defensive reflex to protect their life at all costs.",
+      "scenes": [
+        {
+          "id": "scene_35",
+          "image_id": 35,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-kicking-with-back-legs",
+          "image": "cena_35.png",
+          "visual": {
+            "subject": "cat doing bunny kicks defensively",
+            "action": "cat on its back using its powerful hind legs to kick away the intrusive hand",
+            "setting": "living room floor",
+            "framing": "action shot focusing on the strong back legs defending the belly",
+            "details": "ilustração felina editorial, orange cat exhibiting survival reflex"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_36",
+      "text": "Instead of the belly trap, focus your attention on the base of their skull.",
+      "scenes": [
+        {
+          "id": "scene_36",
+          "image_id": 36,
+          "tipo_midia": "imagem",
+          "asset_key": "hand-moving-towards-cat-head",
+          "image": "cena_36.png",
+          "visual": {
+            "subject": "owner's hand moving to the cat's head",
+            "action": "hand approaching the back of the cat's neck and ears from a low, safe angle",
+            "setting": "living room couch",
+            "framing": "medium close-up on the correct approach angle",
+            "details": "ilustração felina editorial, orange cat relaxed, young male owner hand"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_37",
+      "text": "The area right between and just behind the ears is the golden touch zone.",
+      "scenes": [
+        {
+          "id": "scene_37",
+          "image_id": 37,
+          "tipo_midia": "imagem",
+          "asset_key": "fingers-massaging-base-of-ears",
+          "image": "cena_37.png",
+          "visual": {
+            "subject": "fingertips gently stroking behind cat's ears",
+            "action": "hand massaging the base of the skull softly while the cat leans in",
+            "setting": "cozy room",
+            "framing": "macro close-up on the head massage area",
+            "details": "ilustração felina editorial, orange cat pushing its head into the fingers"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_38",
+      "text": "This is the primary area cats target during mutual grooming in established feral colonies.",
+      "scenes": [
+        {
+          "id": "scene_38",
+          "image_id": 38,
+          "tipo_midia": "imagem",
+          "asset_key": "two-feral-cats-grooming-heads",
+          "image": "cena_38.png",
+          "visual": {
+            "subject": "two cats grooming each other's heads",
+            "action": "grey cat licking the head of the orange cat near the ears",
+            "setting": "soft outdoor resting spot",
+            "framing": "medium shot of mutual feline grooming",
+            "details": "ilustração felina editorial, orange cat and grey cat in calm colony interaction"
+          },
+          "transition": {
+            "in": "from_left",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_39",
+      "text": "Because they cannot physically reach this spot themselves to clean it effectively.",
+      "scenes": [
+        {
+          "id": "scene_39",
+          "image_id": 39,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-trying-to-scratch-ear",
+          "image": "cena_39.png",
+          "visual": {
+            "subject": "cat awkwardly trying to scratch its own ear",
+            "action": "cat using a hind leg to reach the back of its neck, showing anatomical limits",
+            "setting": "living room floor",
+            "framing": "medium shot highlighting the difficulty of reaching the spot",
+            "details": "ilustração felina editorial, orange cat stretching its leg to scratch"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_40",
+      "text": "Receiving care here from you reinforces an incredibly deep level of group trust and reliance.",
+      "scenes": [
+        {
+          "id": "scene_40",
+          "image_id": 40,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-leaning-heavily-into-hand",
+          "image": "cena_40.png",
+          "visual": {
+            "subject": "cat leaning its full weight into the owner's hand",
+            "action": "cat pressing its head hard against the massaging fingers, showing complete reliance",
+            "setting": "living room couch",
+            "framing": "close-up on the physical connection between hand and cat head",
+            "details": "ilustração felina editorial, orange cat trusting the young male owner completely"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_41",
+      "text": "When you gently massage the back of their head, something magical happens biologically.",
+      "scenes": [
+        {
+          "id": "scene_41",
+          "image_id": 41,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-eyes-closed-blissful-massage",
+          "image": "cena_41.png",
+          "visual": {
+            "subject": "cat looking blissful during a head massage",
+            "action": "cat with eyes completely closed, chin tilted up, enjoying the tactile sensation",
+            "setting": "bright cozy room",
+            "framing": "extreme close-up on the cat's highly relaxed facial features",
+            "details": "ilustração felina editorial, orange cat experiencing physical bliss"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_42",
+      "text": "It triggers the release of oxytocin, the exact same bonding chemical found in humans.",
+      "scenes": [
+        {
+          "id": "scene_42",
+          "image_id": 42,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-and-cat-bonding-moment",
+          "image": "cena_42.png",
+          "visual": {
+            "subject": "owner and cat sharing a peaceful moment",
+            "action": "owner smiling softly while the cat purrs deeply under his hand",
+            "setting": "living room couch",
+            "framing": "medium shot showing the calm, bonded energy between both",
+            "details": "ilustração felina editorial, young male owner in white t-shirt, happy orange cat"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_43",
+      "text": "They are not just tolerating your touch; their brain is actively bonding with yours.",
+      "scenes": [
+        {
+          "id": "scene_43",
+          "image_id": 43,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-purring-vibrating-visually",
+          "image": "cena_43.png",
+          "visual": {
+            "subject": "cat purring heavily",
+            "action": "cat resting its chin on the owner's hand, chest vibrating with a deep purr",
+            "setting": "living room",
+            "framing": "close-up focusing on the cat's throat and the owner's supporting hand",
+            "details": "ilustração felina editorial, orange cat, deep relaxation and bonding"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_44",
+      "text": "You transition from being a looming predator to an essential member of their pack.",
+      "scenes": [
+        {
+          "id": "scene_44",
+          "image_id": 44,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-sitting-proudly-next-to-owner",
+          "image": "cena_44.png",
+          "visual": {
+            "subject": "cat sitting proudly beside its owner",
+            "action": "cat sitting tall and confident right next to the owner's leg on the couch",
+            "setting": "living room couch",
+            "framing": "medium shot showing them as equals occupying the same safe territory",
+            "details": "ilustração felina editorial, young male owner, orange cat looking secure"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_45",
+      "text": "This simple shift in where and how you pet them completely rewires your relationship.",
+      "scenes": [
+        {
+          "id": "scene_45",
+          "image_id": 45,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-petting-cat-perfectly",
+          "image": "cena_45.png",
+          "visual": {
+            "subject": "owner executing the perfect petting technique",
+            "action": "owner using just fingertips behind the ears while the cat melts into the touch",
+            "setting": "bright living room",
+            "framing": "beautifully composed shot of the ideal human-feline interaction",
+            "details": "ilustração felina editorial, young male owner, orange cat completely at ease"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_46",
+      "text": "But there is a crucial warning sign you must never ignore during these interactions.",
+      "scenes": [
+        {
+          "id": "scene_46",
+          "image_id": 46,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-looking-serious-warning",
+          "image": "cena_46.png",
+          "visual": {
+            "subject": "owner looking serious and observant",
+            "action": "owner stopping the petting to look closely at a sudden change in the cat",
+            "setting": "living room",
+            "framing": "close-up on the owner's face shifting from happy to concerned",
+            "details": "ilustração felina editorial, young male owner in white t-shirt paying attention"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_47",
+      "text": "What if a cat who normally loves the scent handshake suddenly pulls away aggressively?",
+      "scenes": [
+        {
+          "id": "scene_47",
+          "image_id": 47,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-swatting-at-scent-finger",
+          "image": "cena_47.png",
+          "visual": {
+            "subject": "cat swatting away the offered finger",
+            "action": "cat unexpectedly raising a paw to aggressively bat away the previously welcomed finger",
+            "setting": "living room couch",
+            "framing": "medium close-up on the sudden defensive action",
+            "details": "ilustração felina editorial, orange cat looking irritated, owner's finger retreating"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_48",
+      "text": "If your cat suddenly becomes hypersensitive to your touch across their lower back...",
+      "scenes": [
+        {
+          "id": "scene_48",
+          "image_id": 48,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-skin-rippling-lower-back",
+          "image": "cena_48.png",
+          "visual": {
+            "subject": "cat reacting intensely to a touch on its lower back",
+            "action": "cat's back skin rippling visibly and tail twitching nervously as a hand approaches",
+            "setting": "bright room",
+            "framing": "close-up on the cat's lower back and base of the tail",
+            "details": "ilustração felina editorial, orange cat showing localized skin tension"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_49",
+      "text": "Or if they start hissing when you stroke areas they used to enjoy every day...",
+      "scenes": [
+        {
+          "id": "scene_49",
+          "image_id": 49,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-hissing-at-gentle-pet",
+          "image": "cena_49.png",
+          "visual": {
+            "subject": "cat hissing at a gentle hand",
+            "action": "cat pulling back and hissing with flattened ears against a soft petting motion",
+            "setting": "living room floor",
+            "framing": "close-up on the cat's defensive open mouth and bared teeth",
+            "details": "ilustração felina editorial, orange cat displaying vocal defense"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "fast"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_50",
+      "text": "Sudden aggression or violent flinching during routine petting rarely means they are just in a bad mood.",
+      "scenes": [
+        {
+          "id": "scene_50",
+          "image_id": 50,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-holding-scratched-hand",
+          "image": "cena_50.png",
+          "visual": {
+            "subject": "owner holding a slightly scratched hand",
+            "action": "owner looking confused and hurt while holding a hand the cat just swatted",
+            "setting": "living room",
+            "framing": "medium shot focusing on the owner's realization that something is wrong",
+            "details": "ilustração felina editorial, young male owner looking concerned"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_51",
+      "text": "This abrupt behavioral change is a massive red flag for underlying physical pain.",
+      "scenes": [
+        {
+          "id": "scene_51",
+          "image_id": 51,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-hiding-in-pain-dark",
+          "image": "cena_51.png",
+          "visual": {
+            "subject": "cat hiding in a dark space",
+            "action": "cat isolating itself under a piece of furniture, looking miserable and tense",
+            "setting": "shadows under a bed or couch",
+            "framing": "low angle looking into the dark hiding spot",
+            "details": "ilustração felina editorial, orange cat seeking isolation due to pain"
+          },
+          "transition": {
+            "in": "from_right",
+            "out": "to_left",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_52",
+      "text": "Conditions like feline arthritis or hyperesthesia can make even the softest touch feel agonizing.",
+      "scenes": [
+        {
+          "id": "scene_52",
+          "image_id": 52,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-licking-sore-joint",
+          "image": "cena_52.png",
+          "visual": {
+            "subject": "cat licking a sore joint",
+            "action": "cat obsessively licking its shoulder or hip joint trying to soothe unseen pain",
+            "setting": "living room rug",
+            "framing": "close-up on the cat's repetitive soothing behavior",
+            "details": "ilustração felina editorial, orange cat focused on a specific body part"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_53",
+      "text": "They pull away because anticipating your hand literally makes them fear the incoming pain.",
+      "scenes": [
+        {
+          "id": "scene_53",
+          "image_id": 53,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-cringing-before-touch",
+          "image": "cena_53.png",
+          "visual": {
+            "subject": "cat cringing before being touched",
+            "action": "cat closing its eyes tight and shrinking down just as a hand gets close",
+            "setting": "bright room",
+            "framing": "close-up showing the anticipation of discomfort",
+            "details": "ilustração felina editorial, orange cat showing pain-avoidance posture"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_54",
+      "text": "If this avoidance persists alongside unusual lethargy or a sudden loss of appetite, act fast.",
+      "scenes": [
+        {
+          "id": "scene_54",
+          "image_id": 54,
+          "tipo_midia": "imagem",
+          "asset_key": "untouched-food-bowl-alert",
+          "image": "cena_54.png",
+          "visual": {
+            "subject": "full bowl of untouched kibble",
+            "action": "food sitting completely untouched in the kitchen, indicating a serious health alert",
+            "setting": "bright kitchen floor",
+            "framing": "dramatic close-up on the full blue food bowl",
+            "details": "ilustração felina editorial, blue bowl, absence of the orange cat"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_55",
+      "text": "Consult a veterinary professional immediately for a thorough health evaluation.",
+      "scenes": [
+        {
+          "id": "scene_55",
+          "image_id": 55,
+          "tipo_midia": "imagem",
+          "asset_key": "vet-examining-cat-gently",
+          "image": "cena_55.png",
+          "visual": {
+            "subject": "veterinarian gently examining orange cat",
+            "action": "vet checking the cat's spine on an examination table with care",
+            "setting": "bright clean veterinary clinic",
+            "framing": "medium shot of professional medical assessment",
+            "details": "ilustração felina editorial, orange cat calm on clinic table, vet in white coat"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_cinematic"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_56",
+      "text": "Respecting feline boundaries transforms your touch from an intrusion into clear, loving communication.",
+      "scenes": [
+        {
+          "id": "scene_56",
+          "image_id": 56,
+          "tipo_midia": "imagem",
+          "asset_key": "owner-and-cat-peaceful-couch",
+          "image": "cena_56.png",
+          "visual": {
+            "subject": "owner and cat sitting peacefully together",
+            "action": "owner reading a book while the cat sleeps calmly against his leg",
+            "setting": "living room couch",
+            "framing": "wide shot showing perfect harmony and respected boundaries",
+            "details": "ilustração felina editorial, young male owner, relaxed orange cat"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_right",
+            "speed": "slow"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_57",
+      "text": "Stop forcing affection like a human, and start earning trust like a cat.",
+      "scenes": [
+        {
+          "id": "scene_57",
+          "image_id": 57,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-walking-confidently-to-owner",
+          "image": "cena_57.png",
+          "visual": {
+            "subject": "cat confidently walking towards owner",
+            "action": "cat strutting across the floor towards the owner with tail held high",
+            "setting": "bright living room",
+            "framing": "low angle following the cat's confident approach",
+            "details": "ilustração felina editorial, orange cat with tail up, demonstrating trust"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "to_left",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_58",
+      "text": "When you play by the predator rule, you will rarely be rejected again.",
+      "scenes": [
+        {
+          "id": "scene_58",
+          "image_id": 58,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-headbutting-owner-hand",
+          "image": "cena_58.png",
+          "visual": {
+            "subject": "cat headbutting owner's hand",
+            "action": "cat eagerly pushing its forehead into the owner's open palm",
+            "setting": "living room couch",
+            "framing": "close-up on the strong, affectionate headbutt",
+            "details": "ilustração felina editorial, orange cat showing active affection, young male owner hand"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_fast"
+            ],
+            "context": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "block_59",
+      "text": "How does your cat usually react when you reach out to pet them?",
+      "scenes": [
+        {
+          "id": "scene_59",
+          "image_id": 59,
+          "tipo_midia": "imagem",
+          "asset_key": "cat-looking-at-camera-cta-final",
+          "image": "cena_59.png",
+          "visual": {
+            "subject": "orange cat sitting calmly looking toward viewer",
+            "action": "cat staring forward with a relaxed, confident expression",
+            "setting": "neutral bright background",
+            "framing": "centered portrait shot of the cat inviting audience response",
+            "details": "ilustração felina editorial, orange cat with green eyes and blue collar"
+          },
+          "transition": {
+            "in": "zoom_in",
+            "out": "none",
+            "speed": "normal"
+          },
+          "sounds": {
+            "transition": [
+              "whoosh_soft"
+            ],
+            "context": null
+          },
+          "annotation": {
+            "lines": [
+              "SUBSCRIBE",
+              "FOR MORE"
+            ],
+            "at": "start"
+          }
+        }
+      ]
+    }
+  ]
+}
