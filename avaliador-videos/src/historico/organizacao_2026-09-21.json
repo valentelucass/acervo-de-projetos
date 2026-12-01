@@ -1,0 +1,56 @@
+{
+  "date": "2026-09-21",
+  "moves": [
+    {
+      "from": ".scene-bank-runtime/analise",
+      "to": "referencias/yungay",
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "from": "cenas_caraguatatuba_1967.md",
+      "to": "projetos/caraguatatuba_1967/cenas.md",
+      "exists": true,
+      "sha256": "fa99fc2fb3e30fa813e8cad2629255fd4d43ee05e861441b8741cb306b7b5738"
+    },
+    {
+      "from": ".scene-bank-runtime/01_prompt_mestre_roteiro_1_9.diff",
+      "to": "historico/revisao_1_9/01_prompt_mestre_roteiro_1_9.diff",
+      "exists": true,
+      "sha256": "302a542312104fdc76884809f68fa1b491d6f7d013d2bda52ab5ff9d841a0811"
+    },
+    {
+      "from": ".scene-bank-runtime/02_prompt_mestre_cenas_1_9.diff",
+      "to": "historico/revisao_1_9/02_prompt_mestre_cenas_1_9.diff",
+      "exists": true,
+      "sha256": "5e17f8358360d370039fc6d57382e2eef670d61429e64f56e7048da5c10670a7"
+    },
+    {
+      "from": ".scene-bank-runtime/revisao_mestres_1_9_base.json",
+      "to": "historico/revisao_1_9/revisao_mestres_1_9_base.json",
+      "exists": true,
+      "sha256": "f9714eca401d039b1c780b509f8eb84055545be9bb513207587a696a5b5b5c46"
+    },
+    {
+      "from": ".scene-bank-runtime/test-results.txt",
+      "to": "historico/testes/test-results-1.0.txt",
+      "exists": true,
+      "sha256": "e0f6745b59be8663802e67f41dc9123890bb891a1d35e3a8e853660d50ec05ec"
+    },
+    {
+      "from": ".scene-bank-runtime/test-videos",
+      "to": "banco_cenas/_exemplos",
+      "exists": true,
+      "sha256": null
+    }
+  ],
+  "missing_before_changes": [
+    "banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7",
+    "banco_cenas/_cache/youtube-GtUfbKNR_vA/download-e2198b6ab129/video.mkv"
+  ],
+  "validation": {
+    "browser": "Chrome headless: images, scene navigation, sample navigation, slider and timed playback passed",
+    "environment": "doctor passed after caches and installers were moved to descartaveis",
+    "tests": "30 tests passed, exit code 0; report in historico/testes/test-results-1.1.txt"
+  }
+}

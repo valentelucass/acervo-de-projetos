@@ -1,0 +1,164 @@
+test_a_b_a_keeps_repeated_shot (test_scene_bank.SceneBankTests.test_a_b_a_keeps_repeated_shot) ... ok
+test_cache_reused_without_network_and_no_playlist (test_scene_bank.SceneBankTests.test_cache_reused_without_network_and_no_playlist) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_cache_reused_without_network_and_no_playlist\youtube-BaW_jenozKc\20260921T205633.818403Z-1071194a
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Exportação (tomadas): 1/3 (33.3%)
+Exportação (tomadas): 3/3 (100.0%)
+Folhas de contato: 1
+Status: completo. JPGs: 3/3.
+Amostras temporais: 9/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_cache_reused_without_network_and_no_playlist\youtube-BaW_jenozKc\20260921T205633.818403Z-1071194a
+Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_cache_reused_without_network_and_no_playlist\youtube-BaW_jenozKc\20260921T205634.231863Z-f0311a7b
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Origem reutilizada do cache; a integridade temporal será verificada novamente.
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Exportação (tomadas): 1/3 (33.3%)
+Exportação (tomadas): 3/3 (100.0%)
+Folhas de contato: 1
+Status: completo. JPGs: 3/3.
+Amostras temporais: 9/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_cache_reused_without_network_and_no_playlist\youtube-BaW_jenozKc\20260921T205634.231863Z-f0311a7b
+ok
+test_contact_sheet_pagination_and_relative_paths (test_scene_bank.SceneBankTests.test_contact_sheet_pagination_and_relative_paths) ... ok
+test_continuous_motion_is_not_fragmented (test_scene_bank.SceneBankTests.test_continuous_motion_is_not_fragmented) ... ok
+test_continuous_six_seconds_one_jpg (test_scene_bank.SceneBankTests.test_continuous_six_seconds_one_jpg) ... ok
+test_corrupt_file_and_truncated_source (test_scene_bank.SceneBankTests.test_corrupt_file_and_truncated_source) ... ok
+test_dark_center_uses_only_internal_candidate (test_scene_bank.SceneBankTests.test_dark_center_uses_only_internal_candidate) ... ok
+test_dark_shot_is_exported_and_flagged (test_scene_bank.SceneBankTests.test_dark_shot_is_exported_and_flagged) ... ok
+test_doctor_never_downloads (test_scene_bank.SceneBankTests.test_doctor_never_downloads) ... ok
+test_download_failure_records_reason_without_secret (test_scene_bank.SceneBankTests.test_download_failure_records_reason_without_secret) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_download_failure_records_reason_without_secret\youtube-BaW_jenozKc\20260921T205640.740928Z-cfb4729b
+Verificação do ambiente...
+Obtenção da origem...
+Erro: Não foi possível obter o vídeo: rede indisponível [URL omitida] Você pode processar um arquivo local disponível.
+Status: falhou. JPGs: 0/0.
+Amostras temporais: 0/0. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_download_failure_records_reason_without_secret\youtube-BaW_jenozKc\20260921T205640.740928Z-cfb4729b
+ok
+test_export_failure_partial_status (test_scene_bank.SceneBankTests.test_export_failure_partial_status) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_export_failure_partial_status\tres-2b513ba7c039\20260921T205640.935178Z-1a467403
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Exportação (tomadas): 1/3 (33.3%)
+Falha de exportação em cena_00002: falha controlada de escrita
+Exportação (tomadas): 3/3 (100.0%)
+Erro: 1 tomada(s) sem JPG concluído; veja os registros de exportação.
+Status: parcial. JPGs: 2/3.
+Amostras temporais: 9/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_export_failure_partial_status\tres-2b513ba7c039\20260921T205640.935178Z-1a467403
+ok
+test_fractional_fps_mkv_quantized_pts (test_scene_bank.SceneBankTests.test_fractional_fps_mkv_quantized_pts) ... ok
+test_fractional_fps_mp4_real_decoding (test_scene_bank.SceneBankTests.test_fractional_fps_mp4_real_decoding) ... ok
+test_interrupted_export_decode_is_partial (test_scene_bank.SceneBankTests.test_interrupted_export_decode_is_partial) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_interrupted_export_decode_is_partial\tres-2b513ba7c039\20260921T205643.284842Z-6ca2b9f9
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Exportação (tomadas): 1/3 (33.3%)
+Erro: falha controlada de decodificação
+Status: parcial. JPGs: 1/3.
+Amostras temporais: 3/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_interrupted_export_decode_is_partial\tres-2b513ba7c039\20260921T205643.284842Z-6ca2b9f9
+ok
+test_interruption_preserves_manifest_and_releases_decoder (test_scene_bank.SceneBankTests.test_interruption_preserves_manifest_and_releases_decoder) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_interruption_preserves_manifest_and_releases_decoder\tres-2b513ba7c039\20260921T205643.573856Z-93dfaf07
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Processamento cancelado; os resultados já concluídos serão preservados.
+Status: cancelado. JPGs: 0/3.
+Amostras temporais: 0/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_interruption_preserves_manifest_and_releases_decoder\tres-2b513ba7c039\20260921T205643.573856Z-93dfaf07
+ok
+test_interval_below_frame_period_deduplicates_and_terminates (test_scene_bank.SceneBankTests.test_interval_below_frame_period_deduplicates_and_terminates) ... ok
+test_live_video_is_rejected_before_download (test_scene_bank.SceneBankTests.test_live_video_is_rejected_before_download) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_live_video_is_rejected_before_download\youtube-BaW_jenozKc\20260921T205643.859777Z-f8d62f56
+Verificação do ambiente...
+Obtenção da origem...
+Erro: Transmissão ao vivo ou ainda não finalizada; aguarde um vídeo finito publicado.
+Status: falhou. JPGs: 0/0.
+Amostras temporais: 0/0. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_live_video_is_rejected_before_download\youtube-BaW_jenozKc\20260921T205643.859777Z-f8d62f56
+ok
+test_missing_ffprobe_records_failed_status (test_scene_bank.SceneBankTests.test_missing_ffprobe_records_failed_status) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_missing_ffprobe_records_failed_status\continuo-d086f34709f5\20260921T205643.995420Z-7a898d59
+Verificação do ambiente...
+Erro: Executável ffprobe ausente ou inválido; veja o README de instalação.
+Status: falhou. JPGs: 0/0.
+Amostras temporais: 0/0. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_missing_ffprobe_records_failed_status\continuo-d086f34709f5\20260921T205643.995420Z-7a898d59
+ok
+test_noninteractive_no_input_and_invalid_arguments (test_scene_bank.SceneBankTests.test_noninteractive_no_input_and_invalid_arguments) ... ok
+test_nonzero_source_pts_are_recorded (test_scene_bank.SceneBankTests.test_nonzero_source_pts_are_recorded) ... ok
+test_one_frame_video (test_scene_bank.SceneBankTests.test_one_frame_video) ... ok
+test_output_directory_is_a_file (test_scene_bank.SceneBankTests.test_output_directory_is_a_file) ... ok
+test_rerun_isolated_max_width_and_no_sheets (test_scene_bank.SceneBankTests.test_rerun_isolated_max_width_and_no_sheets) ... ok
+test_sample_write_failure_cannot_report_complete (test_scene_bank.SceneBankTests.test_sample_write_failure_cannot_report_complete) ... Execução: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_sample_write_failure_cannot_report_complete\tres-2b513ba7c039\20260921T205649.344104Z-61b6465a
+Verificação do ambiente...
+Obtenção da origem...
+Identificação da origem (bytes): 451668/451668 (100.0%)
+Leitura e verificação integral da base temporal...
+Verificação de quadros/tempos: 1
+Verificação de quadros/tempos: 144/144 (100.0%)
+Detecção adaptativa de tomadas...
+Detecção (quadros): 1/144 (0.7%)
+Detecção (quadros): 144/144 (100.0%)
+Tomadas detectadas: 3
+Exportação das imagens representativas e sequências temporais...
+Falha na amostra do quadro 24: falha controlada na sequência
+Exportação (tomadas): 1/3 (33.3%)
+Exportação (tomadas): 3/3 (100.0%)
+Folhas de contato: 1
+Erro: Sequência incompleta em cena_00001.
+Status: parcial. JPGs: 3/3.
+Amostras temporais: 8/9. Abra visualizador.html na pasta de saída.
+Saída: C:\Users\lucas\AppData\Local\Temp\scene-bank-tests-l6608pza\test_sample_write_failure_cannot_report_complete\tres-2b513ba7c039\20260921T205649.344104Z-61b6465a
+ok
+test_sampling_interval_and_disabled_timeline (test_scene_bank.SceneBankTests.test_sampling_interval_and_disabled_timeline) ... ok
+test_short_shots_and_last_edge (test_scene_bank.SceneBankTests.test_short_shots_and_last_edge) ... ok
+test_three_shots_two_seconds_each (test_scene_bank.SceneBankTests.test_three_shots_two_seconds_each) ... ok
+test_twenty_seconds_still_one_shot (test_scene_bank.SceneBankTests.test_twenty_seconds_still_one_shot) ... ok
+test_url_normalization_and_safe_names (test_scene_bank.SceneBankTests.test_url_normalization_and_safe_names) ... ok
+test_vfr_rejected_without_false_success (test_scene_bank.SceneBankTests.test_vfr_rejected_without_false_success) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 23.680s
+
+OK

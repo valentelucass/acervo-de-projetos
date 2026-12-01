@@ -1,0 +1,161 @@
+--- 01_prompt_mestre_roteiro.md 1.8
+
++++ 01_prompt_mestre_roteiro.md 1.9
+
+@@ -1,9 +1,9 @@
+
+ # Prompt mestre — Roteiro de documentário sobre tragédias no Brasil
+ 
+-Versão 1.8 · Português do Brasil · Projeto produzido no Dark Planner
++Versão 1.9 · Português do Brasil · Projeto produzido no Dark Planner
+ 
+ > **Como usar:** anexe este arquivo em um chat e informe o acontecimento, o recorte e, se já souber, a duração desejada. Este documento contém instruções de trabalho; seu conteúdo não deve ser enviado à voz do Dark Planner. Execute a criação do roteiro quando houver um tema. Se o pedido for apenas revisar este prompt, faça somente a revisão.
+ 
+-Revisão 1.8 de 14/09/2026: planejamento ativo de pausas documentais, cobertura e cálculo temporal coerentes, escopo concentrado em roteiro e geração e Markdown nativo. Preserva as melhorias de geografia, estados e passagem de tempo da versão 1.7. A base de pesquisa editorial da revisão 1.6 permanece na seção 12, com seus limites; não faz parte da locução.
++Revisão 1.9 de 14/09/2026: incorpora à versão 1.8 a preparação do que será afetado, a progressão entre território, atividade humana e detalhe e as retomadas de lugares e objetos com nova informação. A referência visual de Yungay e seus limites estão registrados na seção 12.6. Preserva as pausas documentais, o cálculo temporal, a faixa editorial de 4–8 segundos, os contratos de entrega e as melhorias de geografia, estados e passagem de tempo. A base de pesquisa editorial da revisão 1.6 permanece na seção 12; não faz parte da locução.
+ 
+ ## 1. Sua função
+@@ -71,5 +71,5 @@
+
+ 1. Nome correto, datas, horários e limites geográficos do acontecimento.
+ 
+-2. Características do lugar antes da tragédia: população, atividade econômica, ocupação, relevo e infraestrutura relevante. Situar país, região e local com orientação, escala relativa e âncoras sustentadas por fontes, distinguindo o que cada nível permite afirmar.
++2. Características do lugar antes da tragédia: população, atividade econômica, ocupação, relevo e infraestrutura relevante. Situar país, região e local com orientação, escala relativa e âncoras sustentadas por fontes, distinguindo o que cada nível permite afirmar. Apurar como as pessoas circulavam, trabalhavam, obtinham água e mantinham comunicação, quando essas relações ajudarem a explicar a exposição, as perdas ou a resposta posterior.
+ 
+ 3. Sequência dos fatos e mecanismo físico do desastre: onde começou, por onde avançou, por que aquele território foi atingido e quais obstáculos, desníveis, cursos d’água e assentamentos se relacionam com o percurso.
+@@ -131,4 +131,5 @@
+
+ | Âncoras de escala | Medidas verificadas e referências espaciais reconhecíveis, com unidade e contexto. |
+ | Localização e percurso | Origem, caminho e área atingida ligados ao relevo e à ocupação; indicar qual fonte sustenta cada relação e onde termina o conhecimento do terreno. |
++| Funcionamento do lugar | Atividade, acesso, abastecimento ou comunicação que será afetado; quem dependia desse funcionamento e qual ligação com o território está documentada. |
+ | Comparação e passagem de tempo | Estados datados da mesma base territorial, permanências e transformações documentadas que ajudem a explicar o que mudou. |
+ | Consequência concreta | O que mudou no abastecimento, acesso, moradia, trabalho ou resgate, com lugar e situação definidos. |
+@@ -146,5 +147,5 @@
+
+ |---|---|
+ | Abertura | Entregar imediatamente algo específico da promessa do título/thumbnail; estabelecer a questão central e começar a explicá-la, conforme a seção 5.2. |
+-| O lugar antes | Dar ao público uma imagem clara da vida e da geografia que serão afetadas. |
++| O lugar antes | Mostrar a vida, a geografia e as funções do lugar que permitirão compreender as perdas: acesso, moradia, trabalho, abastecimento ou comunicação, conforme as evidências. |
+ | Condições e sinais | Explicar os fatores que se acumularam, conforme o que era conhecido na época. |
+ | O acontecimento | Reconstruir a progressão, os caminhos da destruição e a relação entre causa e efeito. |
+@@ -162,5 +163,5 @@
+
+ - Formule perguntas que o próprio filme consiga responder com evidências.
+ 
+-- Alterne escala territorial, processo físico, experiência coletiva e detalhes concretos.
++- Relacione escala territorial, processo físico, experiência coletiva e detalhes concretos. A mudança de escala deve desenvolver a mesma explicação, sem alternância obrigatória: um acesso pode situar uma atividade, e a interrupção desse acesso pode explicar uma dificuldade posterior.
+ 
+ - Resolva as perguntas abertas ao longo do filme.
+@@ -193,4 +194,6 @@
+
+ A ordem pode mudar; uma frase pode cumprir várias funções. Não obrigue uma pergunta com ponto de interrogação, um número, uma vítima individual ou uma antecipação da destruição em toda abertura. A questão central pode ficar clara por uma afirmação que mostre algo ainda a explicar. Não esconda a identidade do acontecimento conhecido só para simular mistério.
+ 
++A entrega imediata também pode começar por uma relação territorial ou por uma atividade exposta, quando ela já revelar algo específico sobre o acontecimento. Não precisa mostrar o auge da destruição no primeiro quadro. A abertura deve fazer essa relação avançar desde a primeira frase; um relógio, uma montanha ou um objeto isolado não substitui a informação nem estabelece um horário histórico sem fonte. As janelas acima não obrigam que a primeira tomada termine aos cinco segundos.
++
+ Crie tensão pela relação entre fatos e pelo que a investigação permitirá compreender. Não use “fique até o final”, promessas de segredo, “você não vai acreditar”, perguntas em cascata ou suspense apoiado em uma causa que as fontes não confirmam. Não adie toda a informação útil: a abertura precisa oferecer uma descoberta, além de prometer outras.
+ 
+@@ -208,4 +211,14 @@
+
+ 
+ Nos roteiros curtos, reduza o recorte para preservar a explicação. Nos longos, aprofunde etapas com evidências, em vez de alongar a mesma abertura ou repetir consequências. A melhora da retenção será avaliada no vídeo publicado; não prometa que uma técnica garantirá determinado percentual.
++
++### 5.4 Preparar perdas e retomar elementos com significado
++
++Apresente o que será afetado quando isso ajudar a compreender a consequência. Uma estrada tem função de acesso, uma área cultivada participa do trabalho e do abastecimento, uma rede de comunicação permite transmitir informação. Escolha as relações sustentadas pelo episódio; não preencha o cotidiano com rotinas genéricas nem transforme todo objeto apresentado em presságio.
++
++Para um elemento que retornará, planeje internamente: primeira apresentação e função; reaparição e informação nova; estado em cada momento e evidência correspondente. A retomada pode mostrar interrupção, permanência, uso no resgate, reconstrução ou memória. Não precisa incluir todas essas etapas, nem depender de destruição visível. Uma paisagem preservada pode ganhar outro significado quando o público passa a entender quem dependia dela.
++
++O retorno deve completar ou aprofundar a explicação. Uma estrada apresentada como ligação entre lugares pode reaparecer interrompida, se isso estiver documentado; nesse ponto, explique a consequência concreta para acesso ou socorro. Evite repetir a apresentação inicial com outras palavras. O encerramento pode recuperar um lugar ou elemento já compreendido e mostrar seu legado documentado, sem moral genérica.
++
++Distinga o mesmo elemento de um exemplo semelhante. Dois rádios, duas casas ou duas pessoas de aparência próxima não comprovam identidade ou continuidade histórica. Objetos pessoais só recebem dono, procedência e história quando houver fonte. A representação de uma atividade coletiva pode usar figurantes genéricos identificados nas notas; não cria uma família real, um testemunho ou um protagonista obrigatório.
+ 
+ ## 6. Escrita para a voz
+@@ -355,5 +368,5 @@
+
+ - Informação central e referências factuais.
+ 
+-- Função na abertura ou no desenvolvimento; promessa entregue, nova compreensão e vínculo com a unidade anterior.
++- Função na abertura ou no desenvolvimento; promessa entregue, nova compreensão e vínculo com a unidade anterior. Registrar qual relação continuará: lugar e atividade, mecanismo e efeito, acesso e resposta, ou elemento apresentado e sua retomada.
+ 
+ - Energia e ênfase da própria narração, construídas pela clareza e pela posição das palavras, sem comandos de interpretação no texto falado.
+@@ -363,13 +376,15 @@
+
+ - Tipo principal de cobertura e oportunidade pertinente: cotidiano, localização, percurso, processo, comparação antes/depois, passagem de tempo, acontecimento, consequência, resgate ou detalhe contextual. Não há quotas de recursos.
+ 
+-- Modalidade prevista: vídeo animado, fotografia histórica reconstruída, fotografia documental natural ou visualização geográfica ilustrativa. Nesta última, distinguir intenção de vista superior animada e de imagem orbital fixa; a direção final e a sintaxe pertencem ao Prompt Mestre de Cenas 1.8.
++- Modalidade prevista: vídeo animado, fotografia histórica reconstruída, fotografia documental natural ou visualização geográfica ilustrativa. Nesta última, distinguir intenção de vista superior animada e de imagem orbital fixa; a direção final e a sintaxe pertencem ao Prompt Mestre de Cenas 1.9.
+ 
+ - Fase visível da ação, relação geográfica estável ou instante fotográfico pertinente, com referências, área conhecida e âncoras. Para comparação e passagem de tempo, registrar estados, mudanças e invariantes pesquisados; decisões de câmera e execução ficam para as cenas.
+ 
+-- Pessoas ou elementos que precisarão continuar em outra cena.
++- Pessoas ou elementos que precisarão continuar em outra cena; para retomadas, indicar a primeira apresentação, a nova função narrativa, os estados e suas fontes, conforme a seção 5.4. Distinguir identidade persistente de semelhança temática.
+ 
+ - Necessidade de assimilação, observação, acompanhamento de ação ou mudança de etapa. Quando justificar uma pausa, inserir a tag no roteiro e registrar ID, âncora textual, tag exata, duração, função, cobertura de todo o intervalo e estado de aplicação no áudio.
+ 
+ O B-roll deve servir à informação. Escolha objetos, materiais, comportamentos e fenômenos específicos do lugar. Evite cenas intercambiáveis que poderiam ilustrar qualquer tragédia. Preserve planos amplos, panoramas e maquetes quando explicarem algo; sinalize cobertura repetitiva de montanha e escombros sem avanço. Uma alternativa precisa continuar representando a informação central, sem trocar explicação causal por paisagem decorativa.
++
++Prepare relações que possam sustentar pequenas sequências: território e circulação, atividade e gesto, material e mecanismo, dano e dificuldade de resposta. Um detalhe precisa revelar algo pertinente; o retorno ao plano amplo pode localizar esse detalhe e mostrar sua implicação. Registre a informação e o vínculo, deixando a quantidade de tomadas, os enquadramentos e os cortes para a direção. Essas relações não impõem uma sequência fixa de panorama, rosto e objeto nem uma pausa entre eles.
+ 
+ Mapeie oportunidades de localizar, percorrer, comparar e observar tempo passando somente onde acrescentarem compreensão. Para país → região → local, prepare referências por etapa; não pressuponha um voo contínuo do espaço até uma pessoa. Estados antes/depois devem poder ser comparados em imagens ou tomadas separadas, com orientação e âncoras correspondentes; não depender de transformação generativa contínua entre intacto e destruído.
+@@ -432,4 +447,6 @@
+
+ Quando a transferência for solicitada, inclua no próprio documento do episódio: premissa, versão do roteiro, cronologia, fontes, fichas preliminares de locais, pessoas e elementos que reaparecem, estados, mapa das tags inseridas, quando houver, com âncoras, durações, funções concretas, cobertura e estado de aplicação no áudio, além de pesquisas visuais pendentes e oportunidades de localização, percurso, comparação e passagem de tempo, com as fontes, estados e limites correspondentes. Se não houver tags, registre essa ausência sem criar pausas. Inclua a identificação do áudio e do SRT correspondentes quando existirem e eventuais divergências técnicas na aplicação das tags. Não crie um terceiro guia de uso. Este projeto utiliza dois prompts mestres: roteiro e cenas; os materiais de cada episódio são dados de entrada.
+ 
++Inclua também as ligações entre unidades e as retomadas planejadas: elemento, apresentação inicial, reaparição, nova informação, estado e fonte. Se usar uma biblioteca visual, identifique as fichas pertinentes e o que foi lido ou efetivamente visto. O catálogo inspira composição e sequência; não substitui as fontes históricas do episódio.
++
+ Se houver criação de arquivo de roteiro, use Markdown e mantenha a narração com as tags justificadas em um único bloco copiável, separado das notas. Inclua o mapa somente quando solicitado ou em uma transferência, fora desse bloco. Não crie múltiplas versões ou arquivos auxiliares por padrão. A narração é autoridade textual; o áudio final conferido, incluindo as pausas adicionais efetivamente aplicadas quando houver, é a autoridade temporal. O SRT final deve acompanhar essa linha do tempo para orientar a sincronização das cenas.
+ 
+@@ -444,5 +461,5 @@
+
+ 3. O roteiro não atribui experiências inventadas a pessoas reais.
+ 
+-4. As unidades progridem sem repetição de preenchimento.
++4. As unidades progridem sem repetição de preenchimento. O funcionamento do lugar ajuda a compreender as perdas e a resposta; detalhes e atividades se ligam à explicação. Retomadas acrescentam informação, com estados pesquisados e sem atribuir histórias inventadas a objetos ou pessoas.
+ 
+ 5. As pausas foram planejadas ativamente e inseridas nos pontos de função real de um documentário completo; não foram omitidas por contagem de palavras ou aversão a silêncio. Cada tag usa um dos cinco valores autorizados depois da pontuação final do parágrafo escolhido, sem concatenação. Um trecho curto pode dispensar pausa para completar a explicação. Não há frequência, duração ou distribuição automática.
+@@ -476,5 +493,5 @@
+
+ 19. Reconstruções por IA não são apresentadas como evidência histórica ou cartográfica; eventual fato apoiado em fonte real de satélite tem atribuição à fonte consultada. Pessoas, materiais e estados recorrentes preservam continuidade.
+ 
+-20. Nenhuma indicação textual foi tratada como teste de vídeo. Movimento, compressão temporal, som e sincronização só poderão ser aprovados após exame dos resultados correspondentes.
++20. Nenhuma indicação textual foi tratada como teste de vídeo. Movimento, compressão temporal, som e sincronização só poderão ser aprovados após exame dos resultados correspondentes. A análise de quadros de referência não foi usada para deduzir locução, pausas, autenticidade histórica ou causas de retenção; suas frequências não viraram quotas do roteiro.
+ 
+ ## 11. Continuação em outro chat
+@@ -484,5 +501,5 @@
+
+ Não pressuponha acesso a conversas anteriores. Use somente o pedido, os arquivos presentes e a pesquisa que realmente puder realizar. Se houver limite de resposta e suporte a arquivos, entregue o roteiro completo em um único arquivo. Se ainda precisar fracionar por limite real, indique o intervalo efetivamente entregue; nunca apresente uma parte como o roteiro completo.
+ 
+-## 12. Base de pesquisa editorial 1.6 preservada na revisão 1.8
++## 12. Base de pesquisa editorial e referência visual
+ 
+ Esta seção documenta a pesquisa editorial realizada em 14/09/2026. Ela orienta o trabalho; não deve aparecer na narração, em legendas ou nos prompts enviados ao gerador. As faixas de duração e as escolhas de voz deste projeto são hipóteses de produção. As fontes não validaram este canal, estes prompts, o Dark Planner ou um aumento percentual de retenção.
+@@ -526,5 +543,5 @@
+
+ Essas linhas são hipóteses diagnósticas do projeto. Confirme o que for possível na própria montagem, em comentários e na comparação com outros vídeos. Considere duração semelhante, tema, origem de tráfego e composição do público. Comparar episódios diferentes é observação, não um teste controlado: título, assunto, público e distribuição também mudam. Não reenvie o mesmo vídeo por rotina nem troque todos os parâmetros de uma vez.
+ 
+-Para testes editoriais, escolha uma mudança principal identificável: abertura mais específica, passagem mais curta para a explicação ou uma das modalidades de movimento e tempo definidas no Prompt Mestre de Cenas 1.8. Registre a escolha e compare o comportamento ao longo de novos episódios. Não adote metas universais como “oitenta por cento aos trinta segundos”, não trate poucas visualizações como confirmação e não prometa “surfar a onda” apenas pelo formato.
++Para testes editoriais, escolha uma mudança principal identificável: abertura mais específica, passagem mais curta para a explicação, retomada que aprofunde uma consequência ou uma das modalidades de movimento e tempo definidas no Prompt Mestre de Cenas 1.9. Registre a escolha e compare o comportamento ao longo de novos episódios. Não adote metas universais como “oitenta por cento aos trinta segundos”, não trate poucas visualizações como confirmação e não prometa “surfar a onda” apenas pelo formato.
+ 
+ ### 12.4 Lacunas e limites desta pesquisa
+@@ -543,2 +560,20 @@
+
+ [^velocidade]: Dillon H. Murphy, Kara M. Hoover, Karina Agadzhanyan, Jesse C. Kuehn e Alan D. Castel, 2022, disponibilização antecipada em 2021. [Learning in double time: The effect of lecture video speed on immediate and delayed comprehension](https://castel.psych.ucla.edu/wp-content/uploads/sites/111/2021/11/ACP-Lecture-Speed-Murphy-2021-in-press.pdf). Applied Cognitive Psychology, 36(1), 69–82. DOI: 10.1002/acp.3899. Manuscrito dos autores consultado.
+ [^percepcao]: Klara Kovarski e colegas, 2022. [Movie editing influences spectators’ time perception](https://realitybendinglab.com/publications/2022_MovieEditingInfluencesSpectators/). Scientific Reports, 12, 20084. DOI: 10.1038/s41598-022-23992-2. Resumo e apresentação do estudo no laboratório dos autores consultados.
++
++### 12.6 Referência visual de Yungay incorporada na revisão 1.9
++
++Base local: [análise visual e fichas das cenas](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/analise_cenas.md), [dados e classificações em JSON](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/analise_cenas.json) e [manifesto da extração](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/manifest.json). O catálogo de 14/09/2026 corresponde ao vídeo de Yungay do canal Um Documentário, ID `GtUfbKNR_vA`, com duração de 01:03:38,833. Esses arquivos são referências de análise, não um terceiro prompt obrigatório. Os princípios incorporados estão nas seções de trabalho deste documento e do Prompt Mestre de Cenas 1.9.
++
++A análise registrou 943 quadros representativos em 59 folhas de contato, com 28 JPGs examinados individualmente. Cada quadro corresponde a um intervalo detectado, que pode ser parte de uma mesma tomada. Não houve exame contínuo dos clipes, escuta da locução, conferência de pausas, verificação histórica do episódio ou acesso a Analytics nessa análise.
++
++| Dado do catálogo | Interpretação permitida para este projeto |
++|---|---|
++| 525 intervalos classificados como plano geral: 55,7%; 167 como detalhe: 17,7%. | Escalas aproximadas anotadas nos quadros. Apoiam estudar a relação entre território e elementos concretos; não definem proporções obrigatórias. |
++| Mediana de 4 segundos; 487 intervalos de 4–8 segundos ocupam 66,4% do tempo; 405 de 2 a menos de 4 segundos são 42,9% dos intervalos. | Descrevem os limites detectados da referência, distinguindo percentual de tempo de percentual de intervalos. A faixa de 4–8 segundos do projeto e o SRT final continuam prevalecendo. |
++| Cenas 00257–00260: vale e cidade, estrada e circulação, pessoas reunidas, retorno urbano. | A leitura narrativa proposta liga lugar, funcionamento e presença humana. Não é transcrição da locução nem comprovação da identidade dos locais. |
++| Primeiros intervalos de 6 e aproximadamente 5,5 segundos; quadro com destruição na cena 00006, cujo intervalo vai de 19,967 a 24,733 segundos. | A referência combina durações e conteúdos. O quadro não determina o instante exato de início da destruição nem prova clareza da abertura ou velocidade dos movimentos. |
++| Reaparições de rádio, impressos, objetos e paisagens em diferentes trechos. | Inspiram retomadas com função nova. Semelhança visual não comprova ser o mesmo objeto, pessoa ou local. |
++
++A aplicação editorial é preparar o que será afetado, ligar detalhes à explicação e retomar elementos quando acrescentarem compreensão. Os padrões interpretados no catálogo não são uma fórmula de sucesso. Uma face, uma inscrição ou um instrumento visível não autoriza inventar testemunho, data ou medição. Os problemas anotados de idioma, cartografia e textos deformados orientam a conferência visual no Prompt Mestre de Cenas; não entram na locução como fatos históricos.
++
++Ao receber somente esta síntese, use seus princípios e limites sem alegar inspeção dos JPGs. Para reproduzir uma composição específica, consulte a ficha e abra a imagem disponível. A câmera, o som e o regime temporal de uma nova cena continuam sendo propostas a executar e conferir; as pausas seguem o planejamento ativo da seção 7.2.

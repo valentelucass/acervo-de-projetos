@@ -1,0 +1,92 @@
+{
+  "src/historico/limpeza_2026-09-21.json": {
+    "mtime": 1790024107.1317484,
+    "seen": 1790126663.3251643,
+    "ast_hash": "78eab06ef9df81b088b9e58bd8686822",
+    "semantic_hash": "78eab06ef9df81b088b9e58bd8686822"
+  },
+  "src/historico/organizacao_2026-09-21.json": {
+    "mtime": 1790024260.1631818,
+    "seen": 1790126663.3251681,
+    "ast_hash": "3e679c49df521883391f3f3a4765584f",
+    "semantic_hash": "3e679c49df521883391f3f3a4765584f"
+  },
+  "src/historico/revisao_1_9/revisao_mestres_1_9_base.json": {
+    "mtime": 1789423696.8309152,
+    "seen": 1790126663.3251698,
+    "ast_hash": "824924185fc55643e65c6c0e6e8e5b12",
+    "semantic_hash": "824924185fc55643e65c6c0e6e8e5b12"
+  },
+  "src/referencias/yungay/compilar.py": {
+    "mtime": 1790098407.3100283,
+    "seen": 1790126663.325171,
+    "ast_hash": "98001ee9c8d4eab1112008975d86bc95",
+    "semantic_hash": "98001ee9c8d4eab1112008975d86bc95"
+  },
+  "src/referencias/yungay/verificar.py": {
+    "mtime": 1790098407.311026,
+    "seen": 1790126663.3251717,
+    "ast_hash": "b8eb110a2e1238ad0f2b0bb8997b4617",
+    "semantic_hash": "b8eb110a2e1238ad0f2b0bb8997b4617"
+  },
+  "src/tools/extrair_cenas.py": {
+    "mtime": 1790098568.0948532,
+    "seen": 1790126663.3251724,
+    "ast_hash": "5f145025974965769a51ac9fccf39b41",
+    "semantic_hash": "5f145025974965769a51ac9fccf39b41"
+  },
+  "src/tools/scene_bank/__init__.py": {
+    "mtime": 1790100901.4030411,
+    "seen": 1790126663.3251736,
+    "ast_hash": "fa782f6c417575253535ef8fd44b1959",
+    "semantic_hash": "fa782f6c417575253535ef8fd44b1959"
+  },
+  "src/tools/scene_bank/cli.py": {
+    "mtime": 1790101048.2182853,
+    "seen": 1790126663.3251743,
+    "ast_hash": "d479b4b8c30c65251e9707c1fd409836",
+    "semantic_hash": "d479b4b8c30c65251e9707c1fd409836"
+  },
+  "src/tools/scene_bank/common.py": {
+    "mtime": 1790098407.3070242,
+    "seen": 1790126663.3251753,
+    "ast_hash": "d2daec426bffca3d58f99cab1f2b47e2",
+    "semantic_hash": "d2daec426bffca3d58f99cab1f2b47e2"
+  },
+  "src/tools/scene_bank/detection.py": {
+    "mtime": 1789414785.5186698,
+    "seen": 1790126663.325176,
+    "ast_hash": "a2dd6f02ad1a69705b45855b31194427",
+    "semantic_hash": "a2dd6f02ad1a69705b45855b31194427"
+  },
+  "src/tools/scene_bank/export.py": {
+    "mtime": 1790023692.3004866,
+    "seen": 1790126663.3251772,
+    "ast_hash": "d52ddebce73e0699f3dd4fb528a3c490",
+    "semantic_hash": "d52ddebce73e0699f3dd4fb528a3c490"
+  },
+  "src/tools/scene_bank/library.py": {
+    "mtime": 1790100901.4010334,
+    "seen": 1790126663.3251781,
+    "ast_hash": "096e0e57dfe5ca57a31506364b233638",
+    "semantic_hash": "096e0e57dfe5ca57a31506364b233638"
+  },
+  "src/tools/scene_bank/source.py": {
+    "mtime": 1790100901.4020405,
+    "seen": 1790126663.3251789,
+    "ast_hash": "2e683ce9c2affad63b658ece31aef907",
+    "semantic_hash": "2e683ce9c2affad63b658ece31aef907"
+  },
+  "src/tools/scene_bank/tests/test_scene_bank.py": {
+    "mtime": 1790100958.4090054,
+    "seen": 1790126663.3251798,
+    "ast_hash": "f10b540774d126a597843adf528fe209",
+    "semantic_hash": "f10b540774d126a597843adf528fe209"
+  },
+  "src/tools/scene_bank/timeline.py": {
+    "mtime": 1790023635.538524,
+    "seen": 1790126663.3251808,
+    "ast_hash": "aa6b330831f5a8d7bdc0036f352313be",
+    "semantic_hash": "aa6b330831f5a8d7bdc0036f352313be"
+  }
+}

@@ -1,0 +1,36 @@
+﻿{
+    "date":  "2026-09-21",
+    "reason":  "Caches reconstruiveis e instaladores ja usados; FFmpeg/ffprobe instalados conferidos por hash.",
+    "deletion":  "Exclusao automatica rejeitada: blocked by policy. Nenhum arquivo excluido.",
+    "note":  "Tamanhos logicos; hardlinks e compressao podem reduzir o espaco fisico liberado.",
+    "entries":  [
+                    {
+                        "original_path":  ".scene-bank-runtime/uv-cache",
+                        "files":  3731,
+                        "logical_bytes":  525247615,
+                        "status":  "separado_sem_exclusao",
+                        "current_path":  ".scene-bank-runtime/descartaveis/uv-cache"
+                    },
+                    {
+                        "original_path":  ".scene-bank-runtime/ffmpeg.zip",
+                        "files":  1,
+                        "logical_bytes":  111253802,
+                        "status":  "separado_sem_exclusao",
+                        "current_path":  ".scene-bank-runtime/descartaveis/ffmpeg.zip"
+                    },
+                    {
+                        "original_path":  ".scene-bank-runtime/uv.zip",
+                        "files":  1,
+                        "logical_bytes":  17612025,
+                        "status":  "separado_sem_exclusao",
+                        "current_path":  ".scene-bank-runtime/descartaveis/uv.zip"
+                    },
+                    {
+                        "original_path":  ".scene-bank-runtime/ffmpeg-package",
+                        "files":  45,
+                        "logical_bytes":  321521840,
+                        "status":  "separado_sem_exclusao",
+                        "current_path":  ".scene-bank-runtime/descartaveis/ffmpeg-package"
+                    }
+                ]
+}

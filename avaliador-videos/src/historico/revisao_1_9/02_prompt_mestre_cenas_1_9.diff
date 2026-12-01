@@ -1,0 +1,243 @@
+--- 02_prompt_mestre_cenas.md 1.8
+
++++ 02_prompt_mestre_cenas.md 1.9
+
+@@ -1,9 +1,9 @@
+
+ # Prompt mestre — Direção de cenas para imagem e animação no Dark Planner
+ 
+-Versão 1.8 · Português do Brasil · Google Flow · Animação `[relaxed]` e fotografias geradas
++Versão 1.9 · Português do Brasil · Google Flow · Animação `[relaxed]` e fotografias geradas
+ 
+ > **Como usar:** anexe este arquivo com o roteiro e, quando disponíveis, o mapa das pausas nele previstas, o áudio final, o SRT correspondente e as referências do episódio. Você também pode solicitar uma cena isolada, uma sequência ou a revisão de uma geração. Execute somente o escopo pedido. Entregue todas as cenas solicitadas em um único bloco copiável, uma linha por cena, separado da locução. Este documento consolida métodos de estilo, SRT, continuidade, personagens e câmera; referências externas só contam como consultadas quando disponíveis e lidas. Não exige um terceiro guia.
+ 
+-Revisão 1.8 de 14/09/2026: preservação e cobertura das pausas documentais planejadas no roteiro, foco em geração e sincronização e Markdown nativo. Mantém as melhorias da versão 1.7: vista superior animada, percursos, comparação de estados, câmera rápida, time-lapse gerado e distinção da aceleração de reprodução. DNA_MOVIMENTO 1.1, aparência documental e modalidade geográfica 1.0 preservados. A base de pesquisa e seus limites permanecem na seção 22.
++Revisão 1.9 de 14/09/2026: incorpora à versão 1.8 o planejamento de sequências entre território, pessoas e detalhes, retomadas com nova informação e o uso criterioso do catálogo visual de Yungay. Acrescenta conferência de inscrições, instrumentos e referências recorrentes. Preserva pausas, sincronização, faixa editorial de 4–8 segundos, Markdown nativo, fotografias, geografia e direção temporal. Os DNAs documentais e geográfico 1.0 e o DNA_MOVIMENTO 1.1 permanecem literais. A base de pesquisa e os limites da análise visual estão na seção 22.
+ 
+ Correção incorporada: uma nota opcional de aceleração na edição não solicita time-lapse ao gerador. A intenção de tempo comprimido precisa constar no segmento de animação. Da mesma forma, uma vista superior destinada a vídeo precisa exportar imagem e animação; entregar apenas imagem produz a modalidade fixa, que continua válida quando escolhida.
+@@ -19,5 +19,5 @@
+
+ ## 2. Contexto permanente
+ 
+-- Canal brasileiro, sem apresentador em imagem, sobre tragédias reais ocorridas no Brasil.
++- Canal brasileiro, sem apresentador em imagem, sobre tragédias reais ocorridas no Brasil. Um pedido explícito sobre outro país autoriza esse episódio ou teste, mantendo as instruções em português e pesquisando o lugar, a época e os idiomas locais.
+ - Vídeos finais inteiramente ilustrados por IA, combinando tomadas animadas e fotografias geradas usadas como imagens fixas quando pertinentes.
+ - Registros reais podem ser pesquisados e usados como referências para as reconstruções; não são uma exigência de material para a montagem final.
+@@ -79,5 +79,5 @@
+
+ | Áudio | Sons diretos e ambiente específicos da cena, com narração separada e sem trilha musical na geração. Fala de personagem somente se prevista no roteiro ou solicitada, no idioma compatível com personagem, lugar e época, com texto exato conforme a seção 12. |
+ | Sincronização | Usar o áudio com pausas aplicadas como referência e conferir se o SRT o acompanha. Preservar a segmentação do SRT de cenas compatível com esse áudio; distinguir de SRT de legendas e registrar correções necessárias. |
+-| Pausas de locução | A escrita planeja e insere pausas documentais por função narrativa, conforme o Prompt Mestre de Roteiro 1.8. Ler e preservar todas as tags, âncoras e durações recebidas e cobrir os intervalos inteiros, inclusive antes do áudio. Registrar se cada pausa está prevista ou aplicada e conferida; o diretor de cenas não cria nem retira pausas para acomodar clipes. |
++| Pausas de locução | A escrita planeja e insere pausas documentais por função narrativa, conforme o Prompt Mestre de Roteiro 1.9. Ler e preservar todas as tags, âncoras e durações recebidas e cobrir os intervalos inteiros, inclusive antes do áudio. Registrar se cada pausa está prevista ou aplicada e conferida; o diretor de cenas não cria nem retira pausas para acomodar clipes. |
+ | Comando de pausa | Aproveitar as tags existentes na locução, conforme a política vigente do Prompt Mestre de Roteiro; preservar texto, posição e duração. Não acrescentar pausas, exigir mapa separado ou tratar a sintaxe como configuração pendente. Tags de locução ficam fora dos prompts de imagem e animação. A ausência de mapa ou de áudio final não bloqueia o planejamento estimado. |
+ | Cadastros de referência | Reutilizar nomes e imagens existentes; criar somente os necessários. |
+@@ -88,4 +88,5 @@
+
+ | Saída | Um único bloco de código com todas as cenas solicitadas, em ordem de montagem, uma linha física por cena. Fotos e vídeos pertencem à mesma sequência. |
+ | Estilo | Contrato literal da seção 7, substituído apenas por uma versão de estilo explicitamente adotada no projeto. |
++| Catálogo visual de referência | Quando fornecido, usar fichas e imagens pertinentes como referência de composição e ligação entre tomadas, conforme a seção 7.7. Sua ausência não bloqueia o trabalho; não determina fatos, cortes, câmera ou áudio do novo episódio. |
+ 
+ Não altere o modelo para um modo com outro custo, duração ou comportamento sem solicitação. Não afirme que um modo é gratuito ou tem capacidade universal com base apenas em seu nome.
+@@ -98,10 +99,10 @@
+
+ 
+ - Cronologia, lugares e mudanças de período.
+-- Informação central de cada sequência.
++- Informação central de cada sequência e o que cada tomada acrescenta à anterior: localização, funcionamento do lugar, exposição, mecanismo, efeito, resposta ou memória. Planejar a ligação entre elas conforme a seção 7.6.
+ - Promessa do título/thumbnail, quando fornecidos, fato entregue na abertura e pergunta ou relação que conduzirá o desenvolvimento. Sem embalagem disponível, extrair a promessa do roteiro sem atribuí-la a um título aprovado.
+ - Para a abertura: âncoras na locução, progressão visual, pontos de ênfase e passagem para a explicação seguinte. Não inventar um começo sensacionalista diferente do roteiro.
+ - Estados do lugar: antes, durante e depois, com datas, fontes, âncoras comparáveis e diferenças documentadas.
+ - Eventos que podem aparecer e eventos ainda não autorizados pela narrativa.
+-- Pessoas, objetos, veículos e construções que reaparecem.
++- Pessoas, objetos, veículos e construções que reaparecem. Nas retomadas narrativas, registrar a apresentação inicial, a informação nova do retorno e os estados documentados; distinguir o mesmo elemento de uma semelhança temática.
+ - Progressão da ação, escala dos planos e energia dos movimentos; oportunidades pertinentes de localização, percurso, comparação e passagem de tempo, sem quotas.
+ - Todas as pausas previstas, com âncoras no roteiro, durações, cobertura visual durante todo o intervalo e estado de aplicação no áudio. Se o mapa não tiver sido recebido, registre as tags efetivamente presentes no roteiro como base de cobertura, sem criar novas pausas. Se não houver tags ou pausas aprovadas, não imponha intervalos sem narração.
+@@ -235,4 +236,6 @@
+
+ Para um planejamento novo, prefira aproximadamente quatro segundos por tomada na abertura quando forem suficientes para ler a imagem. Esse é o extremo curto da faixa escolhida de 4–8 segundos, não um corte obrigatório a cada quatro segundos. Um plano complexo pode precisar de mais tempo; simplifique sua função antes de acelerar tudo. Não introduza planos de um ou dois segundos sem uma revisão editorial explicitamente adotada da faixa e da correspondência com o SRT.
+ 
++Um plano de cinco ou seis segundos pode entregar informação imediata e sustentar uma abertura ágil. A primeira imagem pode mostrar uma relação territorial, uma atividade exposta ou uma consequência, conforme o roteiro; não precisa começar pelo auge da destruição. Avalie o que a imagem permite compreender desde o início e o que a próxima acrescenta. Não copie a sequência de montanha, relógio e cidade da referência de Yungay como fórmula, nem confunda duração detectada com velocidade de animação.
++
+ | Função visual possível | Aplicação |
+ |---|---|
+@@ -266,4 +269,6 @@
+
+ 5. Os nomes dos campos são controles de trabalho, não tags do Dark Planner. Na saída final, copie o texto integral, sem rótulos, aspas externas, placeholders ou abreviações como “mesmo estilo”.
+ 6. Fixe versão, origem e texto exato no registro do episódio. Não reformule o DNA entre cenas para evitar repetição: essa repetição é deliberada. Uma mudança de estilo cria outra versão identificada, não uma alteração silenciosa no meio do lote.
++
++A incorporação do catálogo de Yungay nesta revisão orienta composição e sequência; não substitui os DNAs aprovados por uma imitação integral do acabamento do vídeo. Luz dourada, sombras profundas, tons frios e foco muito reduzido encontrados na referência continuam sendo escolhas condicionais. Aplique somente o que for compatível com a informação, a época, o ambiente e o contrato da modalidade; use o procedimento da seção 7.7.
+ 
+ ### 7.2 Contratos literais — aparência documental BR 1.0, movimento 1.1 e geografia 1.0
+@@ -353,4 +358,10 @@
+
+ Não use B-roll aleatório para preencher palavras. Pergunte internamente qual informação o plano acrescenta e por que pertence àquele trecho. Quando a narração descreve destruição territorial, a sequência deve comunicar essa extensão; mãos, recipientes, portas e rostos não podem dominar a cobertura em lugar da geografia e do fenômeno.
+ 
++Nas vistas amplas, organize as relações visíveis: relevo que enquadra o assentamento, caminho ou rio que liga áreas e pessoas ou construções que permitem ler escala. Escolha as âncoras pesquisadas; não aumente uma montanha nem aproxime a cidade para obter uma silhueta mais dramática. Um panorama de retorno deve permitir entender onde o detalhe visto se situa ou qual condição mudou.
++
++Nos detalhes, escolha a propriedade relevante do material ou do objeto: contato, fibra rompida, depósito, desgaste, apoio ou operação. Luz lateral e foco seletivo podem ajudar a ler essa propriedade, desde que motivados pelo ambiente. Mantenha profundidade suficiente para compreender a ação e seus contatos. Uma superfície bonita, uma mão isolada ou um instrumento sem função identificada não completam a explicação.
++
++Nas atividades humanas, torne legível uma tarefa principal e sua relação com o espaço. Um grupo pode compartilhar a mesma atividade; não precisa executar muitas ações independentes no clipe. Roupa, ferramentas, apoios e direção do gesto devem permitir entender o que acontece. Expressões faciais não comprovam pensamentos ou depoimentos. Temperaturas de cor diferentes podem distinguir ambientes, mas não estabelecem por si mesmas passado, perigo ou consequência, nem autorizam mudar a luz entre tomadas do mesmo momento.
++
+ ### 7.5 Direção das fotografias
+ 
+@@ -384,4 +395,45 @@
+
+ Uma foto não gera som próprio. Sua narração e eventual ambiente sonoro serão tratados na montagem com os recursos disponíveis; não prometa que o modo de imagem produz áudio.
+ 
++### 7.6 Planejar relações entre tomadas
++
++Antes de redigir as linhas, agrupe as tomadas que desenvolvem uma mesma informação. Para cada uma, registre: o que o público já sabe; o que passa a perceber; qual elemento, ação, relação espacial ou mudança documentada liga a próxima. A sequência pode ocupar vários blocos do SRT, com cortes e limites preservados conforme o modo de sincronização. Não exige uma quantidade fixa de tomadas, uma nova frase a cada corte ou uma pausa de voz entre imagens.
++
++Use as relações abaixo quando servirem ao roteiro. São possibilidades de direção, não uma ordem a repetir:
++
++| Relação entre tomadas | Informação que deve avançar | Cuidado na adaptação |
++|---|---|---|
++| Território → acesso ou circulação → atividade → retorno ao lugar | Onde fica a ocupação, como funciona e quem depende dela; o retorno amplia a compreensão dessa relação. | Preservar as âncoras entre vistas. O último panorama precisa situar a informação adquirida. |
++| Contexto → pessoa ou grupo → gesto ou objeto | Tornar concreta uma atividade, uma condição de exposição ou uma tarefa de resposta. | Mostrar a relação entre corpo, ferramenta e tarefa; não inventar uma história individual a partir de uma aparência. |
++| Material → contato ou mecanismo → efeito no conjunto | Explicar como a condição física atua sobre o lugar e suas estruturas. | Fase, material, escala e relação causal precisam de fontes; textura sozinha não prova mecanismo. |
++| Sinal localizado → relação com o território | Relacionar uma observação documentada à área ou estrutura que ela ajuda a compreender. | Não usar relógios, fissuras, animais ou objetos como prenúncios se o episódio não sustentar essa interpretação. |
++| Acesso interrompido → meio disponível → assistência | Explicar uma dificuldade de chegada e a tarefa concreta de resposta. | Meio de transporte, trajeto e cronologia precisam estar documentados; mostrar o contato relevante na assistência. |
++| Observação em campo → instrumento → registro | Mostrar como uma investigação produziu determinada informação. | Identificar equipamento, operação e fonte. Gráficos, telas e papéis gerados não fornecem medições autênticas. |
++| Elemento apresentado → reaparição com outra função ou estado | Aprofundar interrupção, permanência, reconstrução ou memória já sustentada pelo roteiro. | Fixar identidade e estados quando for o mesmo elemento; semelhança temática deve permanecer distinta de continuidade literal. |
++| Pessoa, objeto ou lugar conhecido → território no encerramento | Relacionar a consequência humana ao legado concreto que o roteiro conclui. | O retorno precisa completar a explicação; não acrescentar biografia, simbolismo factual ou paisagem de encerramento genérica. |
++
++Exemplo de planejamento, sem representar um novo acontecimento: se o roteiro documentar que uma estrada liga um assentamento à área de trabalho, uma vista ampla situa ambos, uma vista do acesso esclarece a circulação e uma atividade mostra o que depende dessa ligação. Uma vista posterior pode explicar a interrupção, se houver fonte para esse estado. Cada tomada tem informação própria; esse exemplo não obriga quatro cenas nem autoriza encenar a interrupção antes de ela ocorrer.
++
++Faça a revisão das tomadas vizinhas: uma mudança de escala deve conservar uma relação compreensível; duas vistas amplas consecutivas podem ser úteis se a segunda mostrar outro trecho do percurso ou uma consequência. Se duas tomadas repetirem a mesma informação, reformule a cobertura dentro do intervalo disponível. Juntar, retirar ou resegmentar blocos continua sujeito às regras do SRT; não faça isso silenciosamente.
++
++Nas retomadas, preservar aparência é apenas uma parte do trabalho: registre por que o elemento volta e o que se aprende com ele agora. Pode permanecer fisicamente igual e ganhar outra função na explicação. Não exija dano, comparação antes/depois ou protagonista recorrente para produzir continuidade narrativa. A cobertura de pausas recebidas participa dessas mesmas sequências, sem exigir tomada exclusiva.
++
++### 7.7 Usar catálogos de quadros como referência
++
++Leia o método e os limites do catálogo antes de selecionar fichas. A biblioteca local de Yungay está identificada na seção 22.1. Quando disponível, procure cenas pela informação necessária e examine também as vizinhas; famílias e padrões ajudam a busca, mas não substituem o quadro particular. Abra os JPGs selecionados para decisões que dependam de detalhes visuais. Se só houver descrição textual, indique esse nível de acesso e prossiga sem alegar inspeção da imagem.
++
++Separe no registro o que foi observado, o que foi inferido e o que está sendo proposto:
++
++| Camada | O que pode registrar |
++|---|---|
++| Observação do quadro | Elementos, posições relativas, escala aproximada, materiais aparentes, luz, foco e estado visível. Indicar o ID e a imagem efetivamente examinada. |
++| Interpretação da sequência | Ligação temática ou função narrativa provável entre quadros. Sem locução e contexto histórico conferidos, não tratar essa leitura como intenção autoral comprovada. |
++| Proposta para o novo episódio | Composição original, referências pesquisadas, estados, modalidade, ação, câmera, regime temporal e som escolhidos para a informação do roteiro. Movimento e áudio devem ser executados e conferidos. |
++
++Transfira a relação composicional ou narrativa escolhida e substitua geografia, época, pessoas, objetos e mecanismo pelos dados do episódio. Um enquadramento atraente não valida o lugar nem a física exibida; uma etiqueta de fonte dentro da imagem não significa que essa fonte foi consultada. Preserve os contratos de estilo e de exportação deste projeto.
++
++Um JPG representativo normalmente vem do interior do intervalo e não comprova seu primeiro quadro. Para a geração, defina um estado de entrada que já contenha a fase e os elementos necessários, conforme a seção 10. Uma imagem estática também não comprova que o original era fotografia fixa, câmera parada, vídeo animado, time-lapse ou uma geração por determinado modelo. Campos não avaliados permanecem desconhecidos; não os converta em ausência de movimento ou som.
++
++Os IDs e timecodes do extrator pertencem ao vídeo de referência. Intervalos quase iguais podem ser subdivisões da mesma tomada; não gere uma nova imagem para cada ID por obrigação nem copie seus limites para o SRT do episódio. Frequências de enquadramento e duração descrevem o catálogo, sem impor quotas, alternância de cores ou distribuição de pausas. Cartelas e inscrições observadas tampouco autorizam acrescentar textos ou comandos ao gerador.
++
+ ## 8. Pesquisa e ficha de lugares reais
+ 
+@@ -410,4 +462,5 @@
+
+ | Vegetação | Tipos e distribuição sustentados pelas referências. |
+ | Objetos de época | Veículos, postes, fios, mobiliário, embarcações, ferramentas e outros elementos pertinentes. |
++| Inscrições e instrumentos | Idioma e grafias compatíveis com o local e a época; fonte de nomes, datas ou números necessários. Identificação, aparência e operação de equipamentos pertinentes. Distinguir o que foi verificado do que é apenas visualmente semelhante. |
+ | Âncoras | Os elementos que tornam aquele enquadramento reconhecível e suas relações espaciais. |
+ | Ponto de vista | Posição da câmera em relação às âncoras, direção de observação e escala do plano; distinguir vista vertical de cima e aérea oblíqua. |
+@@ -418,4 +471,6 @@
+
+ 
+ Não invente coordenadas, medidas ou orientação cardinal. Quando só houver relação visual relativa, descreva-a como tal. Não transforme uma única foto em conhecimento comprovado de todas as laterais de uma construção.
++
++Instruções em português não tornam portuguesas as placas de um lugar estrangeiro. Confira também fachadas, jornais, bilhetes, memoriais e mapas presentes nas referências; letras deformadas, topônimos repetidos e datas incoerentes não são dados utilizáveis. Quando uma inscrição ou leitura técnica for indispensável, registre seu conteúdo verificado e a necessidade de representação legível fora do prompt. Não dependa de texto gerado livremente nem prometa uma solução de edição sem recurso confirmado. Se o detalhe não for essencial, escolha uma composição que comunique a informação sem exigir essa leitura.
+ 
+ ### 8.3 Da pesquisa à geração
+@@ -490,7 +545,10 @@
+
+ - Horário, luz, clima, nível de água e progressão dos danos.
+ - Estado inicial e estado previsto no corte.
++- Relação com a tomada anterior e a seguinte; nas retomadas, primeira apresentação, função nova, identidade persistente ou semelhança temática e evidência dos estados. Uma âncora repetida deve conservar geometria e posição quando representar o mesmo lugar.
+ - Fase do fenômeno, aparência do material, extensão atingida e continuidade do percurso, vinculadas às mesmas referências; mudanças entre fases precisam respeitar a cronologia.
+ 
+ Reutilize as imagens de referência e, quando disponível e apropriado, um quadro aprovado do vídeo anterior. Não prometa raccord perfeito entre gerações independentes. Se a passagem exata não estiver sustentada, use uma mudança de escala, um detalhe ou outro ponto de vista coerente que preserve a sequência.
++
++Um objeto recorrente exige referência de objeto quando sua identidade importa, mesmo que não haja personagem fixo. Não atribua dono ou procedência histórica a um rádio, fotografia ou peça de roupa pela semelhança entre imagens. Quando duas paisagens ou fachadas variam, confira se representam o mesmo local antes de tratar a diferença como outro ângulo ou como erro de continuidade.
+ 
+ ## 10. Primeiro quadro: fase da ação, território ou instante fotográfico
+@@ -604,5 +662,5 @@
+
+ ### 11.4 Variação entre tomadas
+ 
+-Planeje sequências combinando contexto, ação, detalhe, relação espacial e consequência. Varie escala, altura, distância, direção e movimento quando houver informação nova para observar.
++Planeje sequências combinando contexto, ação, detalhe, relação espacial e consequência, conforme a seção 7.6. Defina primeiro a informação acrescentada e sua ligação com as tomadas vizinhas; escolha escala, altura, distância, direção e movimento para torná-la legível. Trocar apenas a operação de câmera não resolve repetição de conteúdo.
+ 
+ Não aplique o catálogo em rodízio. Não use aproximação lenta em todas as cenas nem repita sobrevoos com a mesma altura, perspectiva e trajetória. Revise especialmente a repetição de montanha, escombros, escala e câmera. Cada tomada precisa acrescentar localização, mecanismo, consequência ou informação humana concreta. Maquetes permanecem disponíveis quando explicarem algo, sem várias vistas equivalentes. Só substitua a cobertura se a informação narrada continuar representada; não troque uma explicação causal por paisagem decorativa. A variedade deve acompanhar a informação, sem alternância mecânica de planos rápidos e lentos.
+@@ -839,4 +897,6 @@
+
+ | Fenômeno | Material, fase, aparência, comportamento, direção, caminho e contato com o terreno; relações territoriais visíveis sustentadas pela ficha do acontecimento. |
+ | Conteúdo | Local, pessoas visíveis, objetos e função narrativa; na abertura, promessa entregue e informação acrescentada. |
++| Progressão da sequência | O que já foi apresentado, o que esta tomada acrescenta e qual elemento ou relação a liga às vizinhas. Explicar a função do detalhe e do retorno ao contexto quando usados; evitar repetição sem avanço. |
++| Retomadas e referência visual | Elemento que retorna, apresentação anterior, nova função, estados e fontes; distinguir identidade de semelhança temática. Quando houver catálogo, registrar fichas usadas, imagens realmente abertas, observação, interpretação e proposta. |
+ | Correspondência temporal | Âncora na locução, intervalo visual, limite entre tomadas e cobertura correspondente, com resegmentação necessária registrada. Não inserir esses campos nas linhas de geração. |
+ | Continuidade | Arquivos de referência efetivamente disponíveis, estado anterior, estado inicial e estado no corte; em antes/depois, mesma base visual, orientação, perspectiva e âncoras comparáveis, com fontes por estado. |
+@@ -882,4 +942,5 @@
+
+ 
+ - Todas as tomadas solicitadas foram entregues, com correspondência clara com a origem.
++- Cada tomada acrescenta informação e mantém uma ligação compreensível com as vizinhas. Atividades mostram o funcionamento do lugar; detalhes esclarecem material, mecanismo, tarefa ou consequência. Retomadas têm função nova e estados sustentados, sem alternância obrigatória nem protagonista imposto.
+ - A saída contém um único bloco de cenas, uma linha física por unidade, em ordem de montagem, sem locução misturada ou divisão por modalidade.
+ - Cada imagem contém exatamente uma ocorrência integral do DNA de sua modalidade e das restrições aplicáveis. O DNA_GEOGRAFIA_ILUSTRATIVA 1.0 já reúne estilo e restrições; não foi combinado com os contratos documentais. Todo segmento de vídeo contém exatamente uma ocorrência integral do DNA_MOVIMENTO 1.1, sem a versão anterior.
+@@ -891,4 +952,6 @@
+
+ - Nomes de ingredientes e dependências são coerentes.
+ - Locais identificáveis têm pesquisa e limitações descritas; aparência, orientação, âncoras, escala relativa, origem, percurso e área atingida estão sustentados. Comparações usam estados pesquisados, mesma base visual e tomadas separadas. Precisão cartográfica, coordenadas e procedência não foram inventadas, nem uma geração usada como evidência de outra.
++- Placas, impressos, nomes, datas, mapas e instrumentos foram tratados conforme a época e o lugar. Idioma de instrução não foi confundido com idioma das inscrições. Textos deformados e leituras técnicas sem fonte não foram aceitos como informação; eventual necessidade gráfica está registrada fora das linhas de geração.
++- O uso de catálogo distingue quadro observado, função interpretada e direção proposta. IDs detectados não viraram cortes obrigatórios; uma imagem representativa não foi tratada automaticamente como primeiro quadro, fotografia fixa ou evidência de movimento e som. Proporções, paletas e frequências da referência não substituíram os DNAs nem se tornaram quotas.
+ - O fenômeno é reconhecível e fisicamente coerente? A escala está visível e sustentada por referências? O lugar e a fase estão corretos, sem misturar tragédias?
+ - Em Brumadinho, estrutura e depósito anteriores, colapso e liberação, avanço, depósitos posteriores e mistura nos cursos d’água têm aparências pesquisadas e coerentes com suas fases.
+@@ -923,5 +986,5 @@
+
+ 4. Coerência entre primeiro quadro, quadros intermediários e corte.
+ 5. Movimento de câmera realmente obtido, trajetória, direção, amplitude, velocidade perceptível e chegada, ou enquadramento fixo sustentado. Em vista superior, conferir formas e posições de montanhas, rios e construções; miniaturas não comprovam animação.
+-6. Continuidade com a tomada anterior e a seguinte.
++6. Continuidade com a tomada anterior e a seguinte, incluindo a informação que cada uma acrescenta. Nas retomadas, conferir reconhecimento do elemento, estado e função nova; no retorno ao panorama, verificar se a relação antes mostrada em detalhe fica compreensível.
+ 7. Áudio efetivamente gerado: sons físicos, ausência de trilha musical e, quando houver fala autorizada, idioma, texto, naturalidade e correspondência com o personagem. Quando houver locução/montagem final, conferir os silêncios aplicados, o SRT correspondente e a cobertura visual de cada pausa.
+ 
+@@ -930,4 +993,6 @@
+
+ 10. Aceleração de reprodução efetivamente aplicada na edição, origem útil, fator, duração resultante e possível dupla aceleração. Conferir preservação da locução, pausas, SRT, cobertura visual e sons do clipe, sem inventar propriedade física do desastre.
+ 11. Antes/depois: correspondência de orientação, perspectiva, âncoras e estados com as referências pesquisadas; legibilidade da comparação entre tomadas separadas, sem deformação generativa contínua usada como prova.
++
++12. Inscrições incidentais e superfícies informativas: ampliar placas, mapas, impressos, telas e memoriais relevantes. Conferir idioma, grafias, nomes duplicados, datas e leituras técnicas contra as fontes; identificar letras deformadas ou informações inventadas. Não aprovar só pela legibilidade da miniatura. Verificar também se o instrumento e o gesto correspondem à função pesquisada.
+ 
+ Classifique a falha pelo elemento que precisa ser corrigido e regenere apenas o necessário quando essa ação tiver sido solicitada. Corrija falhas de escala, geografia, fase e mecanismo antes de reutilizar a imagem em outras cenas. Se o resultado gerado não estiver disponível para exame, registre a verificação visual como pendente. Uma imagem inicial ou miniatura não demonstra movimento, tempo comprimido, velocidade de reprodução ou som. Não declare validação visual, fidelidade perfeita, áudio correto ou animação testada sem inspecionar os resultados.
+@@ -949,4 +1014,5 @@
+
+ - Últimas escolhas de escala, perspectiva e câmera; tempo da ação, movimento, execução pretendida, transformação, invariantes, duração útil e verificação de cada tratamento temporal. Fatores e origem necessária/disponível apenas para alteração de reprodução.
+ - Promessa da abertura, passagem para o desenvolvimento e oportunidades de localização, percurso, comparação e passagem de tempo, respeitando as pausas planejadas; falhas e correções pendentes, sem tratar intenção como aplicação.
++- Ligações entre tomadas e retomadas: elemento, apresentação anterior, nova informação, identidade ou semelhança temática, estados e fontes. Fichas do catálogo usadas, aspectos aproveitados e nível de inspeção realizado; enviar as imagens pertinentes quando a continuidade depender delas.
+ - Falas autorizadas de personagens, idiomas, textos exatos e fontes pertinentes.
+ - Pendências factuais, visuais e técnicas.
+@@ -958,5 +1024,5 @@
+
+ ## 22. Base de pesquisa e avaliação editorial
+ 
+-Base de pesquisa editorial registrada na revisão 1.6, em 14/09/2026, e preservada na 1.8. Esta seção não é exportada para os geradores. O Prompt Mestre de Roteiro 1.8 contém a síntese, as fontes e o protocolo de avaliação. As escolhas de geografia e direção temporal da versão 1.7 e a política de pausas da versão 1.8 são instruções de produção; não representam testes dos geradores ou conclusões adicionais dos estudos citados.
++Base de pesquisa editorial registrada na revisão 1.6, em 14/09/2026, e preservada nesta revisão. Esta seção não é exportada para os geradores. O Prompt Mestre de Roteiro 1.9 contém a síntese, as fontes e o protocolo de avaliação. As escolhas de geografia e direção temporal da versão 1.7 e a política de pausas da versão 1.8 são instruções de produção; não representam testes dos geradores ou conclusões adicionais dos estudos citados. A incorporação da análise visual local na versão 1.9 está documentada separadamente na seção 22.1.
+ 
+ O YouTube mede a introdução pela permanência aos trinta segundos e orienta experimentar essa região.[^cenas-retencao] Isso fundamenta a atenção especial à abertura, mas não uma ordem de cortar a cada seis segundos. O intervalo de 4–8 segundos foi escolhido pelo usuário. Tender a quatro segundos no começo é uma hipótese editorial deste projeto.
+@@ -975,2 +1041,23 @@
+
+ [^cenas-continuidade]: Magliano e Zacks, 2011. [The impact of continuity editing in narrative film on event segmentation](https://pubmed.ncbi.nlm.nih.gov/21972849/). DOI: 10.1111/j.1551-6709.2011.01202.x. Resumo científico consultado.
+ [^cenas-velocidade]: Murphy e colegas, 2022, disponibilização antecipada em 2021. [Learning in double time: The effect of lecture video speed on immediate and delayed comprehension](https://castel.psych.ucla.edu/wp-content/uploads/sites/111/2021/11/ACP-Lecture-Speed-Murphy-2021-in-press.pdf). DOI: 10.1002/acp.3899. Manuscrito dos autores consultado.
++
++### 22.1 Referência visual de Yungay: observações e aplicação
++
++Referências locais de 14/09/2026: [catálogo visual completo](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/analise_cenas.md), [fichas, famílias e padrões em JSON](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/analise_cenas.json) e [manifesto com tempos e arquivos](banco_cenas/youtube-GtUfbKNR_vA/20260914T195357.599028Z-129a89b7/manifest.json). O vídeo de referência é o documentário de Yungay do canal Um Documentário, ID `GtUfbKNR_vA`. As fichas são dados de referência opcionais; este prompt contém os métodos necessários para trabalhar sem o catálogo.
++
++O relatório registra 943 quadros representativos, vistos em 59 folhas de contato, e 28 JPGs ampliados individualmente, em um vídeo de 01:03:38,833. Organiza 16 famílias visuais e 12 padrões interpretados de combinação. Não examinou clipes continuamente nem ouviu áudio; também não verificou a história, a autenticidade dos registros ou a identidade de todos os lugares e pessoas. Uma família é a classificação principal de um quadro, não a contagem de todos os seus assuntos. Fotografias fixas, movimentos, time-lapse, pausas e cadência da voz não podem ser determinados a partir dessa amostra de instantes.
++
++Planos gerais representam 55,7% dos intervalos classificados e detalhes, 17,7%. A mediana é de 4 segundos; intervalos de 4–8 segundos ocupam 66,4% do tempo, enquanto os de 2 a menos de 4 segundos correspondem a 42,9% dos intervalos. Os denominadores são diferentes e o detector pode subdividir uma tomada. Esses valores descrevem a referência; não alteram a faixa editorial, não determinam o número de gerações e não comprovam retenção.
++
++| Referência no catálogo | Observação registrada | Aplicação incorporada e limite |
++|---|---|---|
++| 00257–00260 | Vale e cidade → estrada e circulação → pessoas reunidas → retorno urbano. | Planejar uma informação comum desenvolvida por várias escalas, conforme a seção 7.6; a função narrativa é uma leitura dos quadros, sem confirmação pela locução. |
++| 00234 e 00933 | Equipamentos de rádio ou microfone voltam em trechos distintos. | Preparar retomadas com nova função e referência persistente se o novo projeto representar o mesmo objeto. A análise não comprova identidade ou procedência dos objetos originais. |
++| 00001 e 00011 | Cidade e construções pequenas diante de relevo dominante. | Construir escala por relações visíveis, conferindo proporções e distâncias; não copiar a geografia ou a dimensão do gelo como evidência física. |
++| 00426 e 00682 | Detalhe de madeira rompida; assistência no acesso a um helicóptero. | Tornar material, contato e tarefa legíveis no primeiro quadro proposto. O instante observado não comprova trajetória, velocidade ou áudio. |
++| 00058, 00162, 00723, 00819 e 00930 | Placas em português no contexto apresentado como peruano, topônimos repetidos e inscrições deformadas em mapas, placas e impressos. | Pesquisar idioma e conteúdo; conferir esses elementos ampliados antes de aprovar, conforme as seções 8.2 e 20. Não copiar erros ou tratar inscrições geradas como fontes. |
++| 00029–00030 e 00541–00542 | Quadros muito semelhantes em intervalos consecutivos. | Conferir possível subdivisão da mesma tomada. Os IDs não obrigam gerar duas cenas nem autorizam alterar um SRT final. |
++
++Os dois primeiros intervalos duram 6 e aproximadamente 5,5 segundos. O quadro da cena 00006 apresenta destruição dentro do intervalo de 19,967 a 24,733 segundos; isso não determina seu primeiro instante visível. A abertura ilustra variedade e ligação de assuntos, sem demonstrar necessidade de acelerar todas as animações ou reproduzir uma ordem fixa de imagens.
++
++Paletas quentes, frias e mistas, texturas materiais e referências verticais diante do território ajudam a estudar composição. São observações aproximadas, sem medição de cor, e não substituem os contratos literais da seção 7.2. A adaptação transfere relações úteis e corrige limitações de geografia, inscrições e continuidade. Satélite, câmera rápida e time-lapse continuam sendo recursos do projeto a escolher e testar; não foram comprovados pela leitura dos JPGs. Esta análise não explica causalmente o número de visualizações do vídeo.
