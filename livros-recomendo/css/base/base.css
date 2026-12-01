@@ -1,0 +1,28 @@
+html {
+  scroll-behavior: smooth;
+  background-color: var(--fundo-base);
+}
+
+body {
+  font-family: var(--font);
+  color: var(--texto-principal);
+  line-height: 1.6;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  isolation: isolate;
+  overflow-x: hidden;
+  background: transparent;
+}
+
+body > :not(.fundo-animado) {
+  position: relative;
+  z-index: 1;
+}
+
+:where(a, button):focus-visible {
+  outline: 2px solid rgba(245, 247, 255, 0.95);
+  outline-offset: 3px;
+}

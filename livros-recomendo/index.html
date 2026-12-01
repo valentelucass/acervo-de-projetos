@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Seleção pessoal de livros sobre programação, arquitetura de software e carreira em tecnologia.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0f18">
+  <title>Livros que Recomendo | Tecnologia e Programação</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="./assets/favicon-prisma.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css?v=20260220-1">
+</head>
+<body>
+  <div class="fundo-animado" data-fundo-animado aria-hidden="true"></div>
+  <header class="cabecalho superficie-vidro superficie-vidro--barra">
+    <div class="cabecalho-conteudo">
+      <a href="#inicio" class="marca-link" aria-label="Voltar para o início">
+        <img src="./assets/logo-prisma.svg" alt="Livros que Recomendo" class="marca-imagem">
+        <span class="marca-texto">Livros que Recomendo</span>
+      </a>
+      <nav class="navegacao" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#livros">Livros</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="principal" id="inicio">
+    <section class="destaque">
+      <h1 class="destaque-titulo">Leituras técnicas que valem o investimento</h1>
+      <p class="destaque-subtitulo">Uma curadoria pessoal de livros sobre software, arquitetura e produtividade para quem trabalha com tecnologia.</p>
+    </section>
+
+    <section class="livros" id="livros">
+      <h2 class="livros-titulo">Recomendações</h2>
+
+      <div class="grade-livros" id="grade-livros"></div>
+
+      <noscript>
+        <p class="mensagem-noscript">Ative o JavaScript para carregar a lista de livros recomendados.</p>
+      </noscript>
+
+      <div class="paginacao" id="paginacao">
+        <button type="button" class="botao-navegacao botao-anterior botao-vidro superficie-vidro superficie-vidro--botao" id="botao-anterior" disabled>Ver anteriores</button>
+        <span class="pagina-atual" id="informacao-pagina" aria-live="polite">Página 1</span>
+        <button type="button" class="botao-navegacao botao-proximos botao-vidro superficie-vidro superficie-vidro--botao" id="botao-proximos">Ver próximos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape superficie-vidro superficie-vidro--barra">
+    <div class="rodape-conteudo">
+      <p>Curadoria e desenvolvimento por <a href="https://www.linkedin.com/in/dev-lucasandrade/" target="_blank" rel="noopener noreferrer">Lucas Andrade</a>. Seleção pessoal de leituras para desenvolvedores.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/principal.js?v=20260220-1"></script>
+</body>
+</html>
