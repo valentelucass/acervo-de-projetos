@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Profissional - Home Service</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/mobile.css" media="(max-width: 992px)">
+</head>
+<body id="page-signup">
+    
+    <header class="main-header">
+    <div class="container">
+        <a href="index.html" class="logo">HOME SERVICE</a>
+        <nav class="main-nav">
+    <ul class="desktop-nav">
+        <li class="nav-item-dropdown" data-menu-trigger="categorias-menu">
+    <a href="index.html#categorias">Categorias <i class="fa-solid fa-chevron-right nav-arrow"></i></a>
+</li>
+<li class="nav-item-dropdown" data-menu-trigger="como-funciona-menu">
+    <a href="index.html#como-funciona">Como Funciona <i class="fa-solid fa-chevron-right nav-arrow"></i></a>
+</li>
+        <li><a href="marketplace.html">Loja</a></li>
+    </ul>
+
+    <div class="mobile-nav-menu">
+    <ul>
+        <li><a href="index.html#categorias">Categorias</a></li>
+        <li><a href="index.html#como-funciona">Como Funciona</a></li>
+        <li><a href="marketplace.html">Loja</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+    <a href="profissionais.html" class="btn btn-impact js-dynamic-link">Área do Profissional</a>
+</div>
+</nav>
+
+<div class="header-actions">
+    <a href="sobre.html" class="nav-link desktop-only">Sobre Nós</a>
+    <a href="login.html" class="nav-link nav-link--icon desktop-only">
+        <i class="fa-solid fa-user"></i>
+        <span>Login</span>
+    </a>
+    <a href="profissionais.html" class="btn btn-secondary desktop-only js-dynamic-link">Área do Profissional</a>
+    <button class="mobile-menu-toggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</div>
+    </div>
+
+    <div class="mega-menu-wrapper" id="categorias-menu">
+        <div class="container">
+            <div class="mega-menu-header">
+                <h2>Explore nossos serviços</h2>
+                <p>Tudo o que você precisa, em um só lugar.</p>
+            </div>
+            <div class="mega-menu-grid">
+                <a href="paginas-de-listagem/providers-residencial.html" class="mega-menu-item">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <span>Residenciais</span>
+                </a>
+                <a href="paginas-de-listagem/providers-diarista.html" class="mega-menu-item">
+                    <i class="fa-solid fa-broom"></i>
+                    <span>Diarista</span>
+                </a>
+                <a href="paginas-de-listagem/providers-eventos.html" class="mega-menu-item">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                    <span>Eventos Pessoais</span>
+                </a>
+                <a href="paginas-de-listagem/providers-automotivo.html" class="mega-menu-item">
+                    <i class="fa-solid fa-car"></i>
+                    <span>Automotivo</span>
+                </a>
+                <a href="paginas-de-listagem/providers-saude.html" class="mega-menu-item">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <span>Saúde</span>
+                </a>
+                <a href="paginas-de-listagem/providers-professor.html" class="mega-menu-item">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    <span>Professor Particular</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="mega-menu-wrapper" id="como-funciona-menu">
+        <div class="container">
+            <div class="mega-menu-header">
+                <h2>É simples, rápido e direto</h2>
+            </div>
+            <div class="mega-menu-grid how-it-works-grid">
+                <div class="mega-menu-item">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="mega-menu-item-text">
+                        <span>1. Busque o Serviço</span>
+                        <span class="mega-menu-item-desc">Navegue pelas categorias ou pesquise o que você precisa.</span>
+                    </div>
+                </div>
+                <div class="mega-menu-item">
+                    <i class="fa-solid fa-address-card"></i>
+                    <div class="mega-menu-item-text">
+                        <span>2. Escolha o Profissional</span>
+                        <span class="mega-menu-item-desc">Veja perfis, com fotos de trabalhos e avaliações verificadas.</span>
+                    </div>
+                </div>
+                <div class="mega-menu-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div class="mega-menu-item-text">
+                        <span>3. Conecte-se Direto</span>
+                        <span class="mega-menu-item-desc">Fale diretamente com o profissional por WhatsApp ou telefone.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <section class="page-section" style="background-color: var(--light-color);">
+            <div class="container">
+                <form id="signup-form" class="signup-form">
+    <h1 id="signup-title">Crie seu Perfil</h1>
+    <p id="signup-subtitle" class="text-primary"></p>
+
+    <div class="progress-container">
+        <div class="progress-bar-animated"></div> 
+        <div class="progress-steps">
+            <div class="progress-step active" data-title="Acesso">1</div>
+            <div class="progress-step" data-title="Perfil">2</div>
+            <div class="progress-step" data-title="Dados">3</div>
+            <div class="progress-step" data-title="Revisão">4</div>
+        </div>
+    </div>
+
+    <div class="form-step active" data-step="1">
+        <h2 class="step-title">Comece com seu e-mail</h2>
+        <div class="form-group">
+            <label for="email">Seu melhor e-mail</label>
+            <input type="email" id="email" required placeholder="exemplo@email.com">
+            <div id="email-error" class="form-error-message"></div>
+        </div>
+        <div class="form-group">
+            <label for="password">Crie uma senha segura</label>
+            <input type="password" id="password" required placeholder="Mínimo 6 caracteres">
+        </div>
+        <div class="form-navigation">
+            <button type="button" class="btn btn-primary next-step">Próximo Passo <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <div class="form-step" data-step="2">
+        <h2 class="step-title">Descreva seus Serviços</h2>
+        <div class="form-group">
+            <label for="professional-category">Selecione sua categoria principal</label>
+            <select id="professional-category" name="category">
+                <option value="">-- Escolha uma categoria --</option>
+                <option value="residencial">Serviços Residenciais</option>
+                <option value="diarista">Diarista / Limpeza</option>
+                <option value="eventos">Eventos</option>
+                <option value="automotivo">Automotivo</option>
+                <option value="saude">Saúde e Bem-estar</option>
+                <option value="aulas">Aulas Particulares</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Marque suas especialidades</label>
+            <div id="services-checkbox-container" class="services-checkbox-group">
+                <p class="text-center text-muted">Selecione uma categoria acima para ver as especialidades.</p>
+            </div>
+        </div>
+        <div class="form-navigation">
+            <button type="button" class="btn btn-secondary prev-step"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+            <button type="button" class="btn btn-primary next-step">Próximo Passo <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <div class="form-step" data-step="3">
+        <h2 class="step-title">Informações de Contato</h2>
+        <div class="form-group">
+            <label for="full-name">Nome Completo</label>
+            <input type="text" id="full-name" required placeholder="Seu nome como aparecerá no perfil">
+        </div>
+        <div class="form-group">
+            <label for="phone">Celular com WhatsApp</label>
+            <input type="tel" id="phone" required placeholder="(99) 99999-9999">
+        </div>
+        <div class="form-group">
+            <label for="city">Sua cidade / Estado</label>
+            <input type="text" id="city" required placeholder="Ex: São Paulo, SP">
+        </div>
+        <div class="form-navigation">
+            <button type="button" class="btn btn-secondary prev-step"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+            <button type="button" class="btn btn-primary next-step">Revisar Cadastro <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <div class="form-step" data-step="4">
+        <h2 class="step-title">Revise suas Informações</h2>
+        <div id="review-container" class="review-box">
+            </div>
+        <div class="form-navigation">
+            <button type="button" class="btn btn-secondary prev-step"><i class="fa-solid fa-arrow-left"></i> Corrigir</button>
+            <button type="submit" id="final-submit-button" class="btn btn-primary btn-large">Finalizar e Criar Perfil <i class="fa-solid fa-check"></i></button>
+        </div>
+    </div>
+</form>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="main-footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column about-column">
+                    <h3 class="footer-logo">HOME SERVICE</h3>
+                    <p>A plataforma que conecta você aos melhores profissionais, de forma justa e transparente.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/valentelucass/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/in/dev-lucasandrade/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="index.html#categorias">Categorias</a></li>
+                        <li><a href="marketplace.html">Loja</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ (Perguntas Frequentes)</a></li>
+                        <li><a href="contato.html">Fale Conosco</a></li>
+                        <li><a href="termos.html">Termos de Uso e Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Home Service. Todos os direitos reservados a @valentelucass.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/signup-controller.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
