@@ -1,0 +1,349 @@
+{
+  "note": "Visible-blue classification is a diagnostic, not a geometry oracle. Pixel changes may include smoke or other moving art. All captures are final renderer screenshots; first-visit filenames do not imply an empty browser context per location.",
+  "images": 8,
+  "errors": [],
+  "warnings": [
+    "PixiJS Warning:  [BindGroup] a 'textureSource' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+    "PixiJS Warning:  [BindGroup] a 'textureSampler' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+    "PixiJS Warning:  [BindGroup] a 'textureSource' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+    "PixiJS Warning:  [BindGroup] a 'textureSampler' was destroyed while still bound to a shader. Remove it from the shader before destroying it."
+  ],
+  "failed": [],
+  "finalDrawCalls": 3805,
+  "revisits": [
+    {
+      "place": "taubate",
+      "zoom": "256.0000",
+      "total": 1036800,
+      "changed": 0,
+      "largeChanges": 0,
+      "blueChanged": 0,
+      "maxDelta": 0,
+      "meanMaxChannelDelta": 0,
+      "changedPercent": 0,
+      "largeChangePercent": 0,
+      "blueChangedPercent": 0,
+      "cameraSame": true,
+      "treesBefore": "951",
+      "treesAfter": "951",
+      "citiesBefore": "12",
+      "citiesAfter": "12",
+      "coastalBefore": "0",
+      "coastalAfter": "0"
+    }
+  ],
+  "cases": [
+    {
+      "name": "taubate-256-cold",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "central-land",
+          "point": [
+            -45.55528,
+            -23.02611
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            236,
+            217,
+            201,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "taubate-256-return",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "central-land",
+          "point": [
+            -45.55528,
+            -23.02611
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            236,
+            217,
+            201,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "santos-192-cold",
+      "ground": "ready",
+      "coast": "active",
+      "coastOpacity": "1",
+      "coastReady": "true",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "open-ocean",
+          "point": [
+            -46.25,
+            -24.14
+          ],
+          "x": 780,
+          "y": 497,
+          "expectedWater": true,
+          "rgba": [
+            8,
+            71,
+            114,
+            255
+          ]
+        },
+        {
+          "label": "city",
+          "point": [
+            -46.328496,
+            -23.961836
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            255,
+            228,
+            162,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "transition-mid-192-cold",
+      "ground": "ready",
+      "coast": "active",
+      "coastOpacity": "1",
+      "coastReady": "true",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 120,
+      "controls": [
+        {
+          "label": "taubate",
+          "point": [
+            -45.55528,
+            -23.02611
+          ],
+          "x": 982,
+          "y": 150,
+          "expectedWater": false,
+          "rgba": [
+            191,
+            180,
+            170,
+            255
+          ]
+        },
+        {
+          "label": "sao-jose-dos-campos",
+          "point": [
+            -45.88694,
+            -23.17944
+          ],
+          "x": 727,
+          "y": 267,
+          "expectedWater": false,
+          "rgba": [
+            117,
+            140,
+            73,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "belem-192-cold",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 1,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "catalog-anchor",
+          "point": [
+            -48.50444,
+            -1.45583
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": true,
+          "rgba": [
+            7,
+            71,
+            117,
+            255
+          ]
+        },
+        {
+          "label": "central-land",
+          "point": [
+            -48.49,
+            -1.455
+          ],
+          "x": 731,
+          "y": 359,
+          "expectedWater": false,
+          "rgba": [
+            206,
+            188,
+            138,
+            255
+          ]
+        },
+        {
+          "label": "estuary",
+          "point": [
+            -48.55,
+            -1.5
+          ],
+          "x": 685,
+          "y": 394,
+          "expectedWater": true,
+          "rgba": [
+            8,
+            71,
+            116,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sahara-192-cold",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 0,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "dry-land",
+          "point": [
+            15.6,
+            25.1
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            174,
+            142,
+            104,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "greenland-192-cold",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 0,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "ice-land",
+          "point": [
+            -42,
+            72
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            247,
+            248,
+            243,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "havana-192-cold",
+      "ground": "ready",
+      "coast": "inactive",
+      "coastOpacity": "0",
+      "coastReady": "false",
+      "coastPreparing": "false",
+      "physical": "ADM0-10m-and-vector-lakes",
+      "blueOnVectorLand": 0,
+      "sampleCount": 136,
+      "controls": [
+        {
+          "label": "city-land",
+          "point": [
+            -82.37,
+            23.13
+          ],
+          "x": 720,
+          "y": 360,
+          "expectedWater": false,
+          "rgba": [
+            206,
+            212,
+            225,
+            255
+          ]
+        },
+        {
+          "label": "regional-bay",
+          "point": [
+            -82.34,
+            23.13
+          ],
+          "x": 743,
+          "y": 360,
+          "expectedWater": true,
+          "rgba": [
+            8,
+            73,
+            118,
+            255
+          ]
+        }
+      ]
+    }
+  ]
+}

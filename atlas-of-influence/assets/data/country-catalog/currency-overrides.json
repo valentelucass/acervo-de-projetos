@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "BGR": {
+      "codes": [
+        "EUR"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata BULGARIA; substitui códigos do snapshot IBGE [BGN] por [EUR]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "CAF": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CENTRAL AFRICAN REPUBLIC (THE); substitui códigos do snapshot IBGE [XOF] por [XAF]. Alias explícito ISO alpha-3→entidade SIX registrado em six-currency-audit.json. Fundos excluídos."
+    },
+    "COG": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CONGO (THE); substitui códigos do snapshot IBGE [XOF] por [XAF]. Alias explícito ISO alpha-3→entidade SIX registrado em six-currency-audit.json. Fundos excluídos."
+    },
+    "CMR": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CAMEROON; substitui códigos do snapshot IBGE [XOF] por [XAF]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "CUB": {
+      "codes": [
+        "CUP"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CUBA; substitui códigos do snapshot IBGE [CUC, CUP] por [CUP]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "GAB": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata GABON; substitui códigos do snapshot IBGE [XOF] por [XAF]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "GNQ": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata EQUATORIAL GUINEA; substitui códigos do snapshot IBGE [XOF] por [XAF]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "HRV": {
+      "codes": [
+        "EUR"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CROATIA; substitui códigos do snapshot IBGE [HRK] por [EUR]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "SLE": {
+      "codes": [
+        "SLE"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata SIERRA LEONE; substitui códigos do snapshot IBGE [SLL] por [SLE]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "TCD": {
+      "codes": [
+        "XAF"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata CHAD; substitui códigos do snapshot IBGE [XOF] por [XAF]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    },
+    "VEN": {
+      "codes": [
+        "VED",
+        "VES"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata VENEZUELA (BOLIVARIAN REPUBLIC OF); substitui códigos do snapshot IBGE [VES] por [VED, VES]. Alias explícito ISO alpha-3→entidade SIX registrado em six-currency-audit.json. Fundos excluídos."
+    },
+    "ZWE": {
+      "codes": [
+        "ZWG"
+      ],
+      "sourceId": "six-currencies",
+      "note": "SIX List One publicada em 2026-09-17; entidade exata ZIMBABWE; substitui códigos do snapshot IBGE [ZWL] por [ZWG]. Correspondência pelo nome inglês IBGE normalizado. Fundos excluídos."
+    }
+  }
+}

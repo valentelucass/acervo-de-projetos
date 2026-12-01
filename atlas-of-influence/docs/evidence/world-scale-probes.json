@@ -1,0 +1,257 @@
+{
+  "note": "CPU Canvas reconstruction; source terrain and real generated chunk RGBA at final opacity 1, no app/window/GPU",
+  "warmColdIdentical": true,
+  "before": {
+    "diagnostics": {
+      "ready": true,
+      "chunks": 6,
+      "visibleChunks": 6,
+      "pending": 0,
+      "trees": 4000,
+      "allocated": 4000,
+      "geography": "selected-regions-union",
+      "prepareMilliseconds": 16.381499999999733,
+      "cellSize": 1,
+      "prepareSliceMilliseconds": 0.12860000000000582,
+      "maxPrepareSliceMilliseconds": 5.176199999999881,
+      "failed": 0,
+      "biomeReady": true
+    },
+    "callbacks": 58,
+    "milliseconds": 423.82550000000015,
+    "waterPixels": 238013,
+    "waterConvertedToLand": 59539,
+    "maximumWaterDifference": 193,
+    "probes": [
+      {
+        "geo": [
+          -48.55,
+          -1.4
+        ],
+        "point": [
+          131.45,
+          86.4
+        ],
+        "pixel": [
+          124,
+          149,
+          80,
+          255
+        ],
+        "surfaceAlphas": [
+          255
+        ],
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -48.705,
+          -1.405
+        ],
+        "point": [
+          131.29500000000002,
+          86.405
+        ],
+        "pixel": [
+          83,
+          121,
+          62,
+          255
+        ],
+        "surfaceAlphas": [
+          255
+        ],
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -48.7,
+          -1.4
+        ],
+        "point": [
+          131.3,
+          86.4
+        ],
+        "pixel": [
+          90,
+          126,
+          65,
+          255
+        ],
+        "surfaceAlphas": [
+          255
+        ],
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -49.5,
+          -0.5
+        ],
+        "point": [
+          130.5,
+          85.5
+        ],
+        "pixel": [
+          118,
+          144,
+          76,
+          255
+        ],
+        "surfaceAlphas": [
+          255
+        ],
+        "uf": "BRA-594",
+        "adm": "BRA"
+      },
+      {
+        "geo": [
+          -47.5,
+          -0.5
+        ],
+        "point": [
+          132.5,
+          85.5
+        ],
+        "pixel": [
+          18,
+          81,
+          116,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ]
+      }
+    ]
+  },
+  "after": {
+    "diagnostics": {
+      "ready": true,
+      "chunks": 6,
+      "visibleChunks": 6,
+      "pending": 0,
+      "trees": 4000,
+      "allocated": 4000,
+      "geography": "selected-regions-union",
+      "prepareMilliseconds": 10.801700000000437,
+      "cellSize": 1,
+      "prepareSliceMilliseconds": 2.7856000000001586,
+      "maxPrepareSliceMilliseconds": 9.118600000000242,
+      "failed": 0,
+      "biomeReady": true
+    },
+    "callbacks": 39,
+    "milliseconds": 356.6043999999997,
+    "waterPixels": 238013,
+    "waterConvertedToLand": 0,
+    "maximumWaterDifference": 3,
+    "probes": [
+      {
+        "geo": [
+          -48.55,
+          -1.4
+        ],
+        "point": [
+          131.45,
+          86.4
+        ],
+        "pixel": [
+          29,
+          108,
+          133,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ],
+        "isWater": true,
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -48.705,
+          -1.405
+        ],
+        "point": [
+          131.29500000000002,
+          86.405
+        ],
+        "pixel": [
+          28,
+          104,
+          129,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ],
+        "isWater": true,
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -48.7,
+          -1.4
+        ],
+        "point": [
+          131.3,
+          86.4
+        ],
+        "pixel": [
+          205,
+          187,
+          137,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ],
+        "isWater": false,
+        "uf": "BRA-594"
+      },
+      {
+        "geo": [
+          -49.5,
+          -0.5
+        ],
+        "point": [
+          130.5,
+          85.5
+        ],
+        "pixel": [
+          58,
+          106,
+          45,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ],
+        "isWater": false,
+        "uf": "BRA-594",
+        "adm": "BRA"
+      },
+      {
+        "geo": [
+          -47.5,
+          -0.5
+        ],
+        "point": [
+          132.5,
+          85.5
+        ],
+        "pixel": [
+          18,
+          81,
+          116,
+          255
+        ],
+        "surfaceAlphas": [
+          0
+        ],
+        "isWater": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-22T19:22:26.000Z",
+  "countryCode": "BRA",
+  "year": 2025,
+  "indicator": {
+    "id": "householdIncomePerCapita",
+    "name": "Rendimento nominal mensal domiciliar per capita",
+    "unit": "BRL/person/month",
+    "currency": "BRL",
+    "period": "month",
+    "priceBasis": "nominal",
+    "definition": "Total dos rendimentos domiciliares brutos efetivamente recebidos, de trabalho e outras fontes, dividido pelo total de moradores; informações das primeiras visitas da PNAD Contínua nos quatro trimestres de 2025.",
+    "distinction": "Média domiciliar por pessoa; não equivale a salário, PIB por habitante, patrimônio ou renda de cada indivíduo.",
+    "comparability": "Comparar as UFs deste mesmo indicador, ano, moeda e base nominal. Não combinar numericamente com PIB em USD ou com os sete índices sintéticos da campanha."
+  },
+  "source": {
+    "id": "ibge-pnad-rdpc-2025",
+    "name": "IBGE — PNAD Contínua, Rendimento Domiciliar Per Capita 2025",
+    "url": "https://www.ibge.gov.br/biblioteca/visualizacao/periodicos/3100/rdpc_2025.pdf",
+    "releaseUrl": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/45942-ibge-divulga-rendimento-domiciliar-per-capita-2025-para-brasil-e-unidades-da-federacao",
+    "publishedAt": "2026-02-27",
+    "license": "Atribuição ao IBGE; nenhuma licença SPDX específica é afirmada para esta publicação.",
+    "attribution": "Fonte: IBGE, Diretoria de Pesquisas, PNAD Contínua 2025; publicação de 27 de fevereiro de 2026, tabela da página 4."
+  },
+  "provenance": {
+    "sourcePdf": {
+      "url": "https://www.ibge.gov.br/biblioteca/visualizacao/periodicos/3100/rdpc_2025.pdf",
+      "sha256": "9f082dd9c3e3eb8d48fe9130a014d71e55aeb6a2cda2858e21b0c29b312f2b1b",
+      "bytes": 849266,
+      "pages": 4,
+      "tablePage": 4,
+      "cacheFile": "rdpc_2025.pdf",
+      "verifiedAt": "2026-10-22T19:22:26.000Z",
+      "verification": "Texto extraído e página 4 renderizada e conferida; dados tabulares transcritos no preparador versionado."
+    },
+    "regions": {
+      "file": "assets/maps/generated/regions/BRA.json",
+      "sha256": "4c9f120f1db70658253c771ec575c9eb98c80e6d44945d5a41b75a187017bf3c",
+      "bytes": 1007721
+    }
+  },
+  "national": {
+    "value": 2316,
+    "year": 2025,
+    "source": "ibge-pnad-rdpc-2025",
+    "unit": "BRL/person/month"
+  },
+  "coverage": {
+    "federativeUnits": 27,
+    "missing": 0,
+    "minimum": 1219,
+    "maximum": 4538
+  },
+  "regions": {
+    "AC": {
+      "ufCode": "AC",
+      "ibgeCode": "12",
+      "isoCode": "BR-AC",
+      "regionId": "BRA-576",
+      "name": "Acre",
+      "householdIncomePerCapita": {
+        "value": 1392,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "AL": {
+      "ufCode": "AL",
+      "ibgeCode": "27",
+      "isoCode": "BR-AL",
+      "regionId": "BRA-623",
+      "name": "Alagoas",
+      "householdIncomePerCapita": {
+        "value": 1422,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "AM": {
+      "ufCode": "AM",
+      "ibgeCode": "13",
+      "isoCode": "BR-AM",
+      "regionId": "BRA-592",
+      "name": "Amazonas",
+      "householdIncomePerCapita": {
+        "value": 1484,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "AP": {
+      "ufCode": "AP",
+      "ibgeCode": "16",
+      "isoCode": "BR-AP",
+      "regionId": "BRA-681",
+      "name": "Amapá",
+      "householdIncomePerCapita": {
+        "value": 1697,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "BA": {
+      "ufCode": "BA",
+      "ibgeCode": "29",
+      "isoCode": "BR-BA",
+      "regionId": "BRA-624",
+      "name": "Bahia",
+      "householdIncomePerCapita": {
+        "value": 1465,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "CE": {
+      "ufCode": "CE",
+      "ibgeCode": "23",
+      "isoCode": "BR-CE",
+      "regionId": "BRA-621",
+      "name": "Ceará",
+      "householdIncomePerCapita": {
+        "value": 1390,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "DF": {
+      "ufCode": "DF",
+      "ibgeCode": "53",
+      "isoCode": "BR-DF",
+      "regionId": "BRA-599",
+      "name": "Distrito Federal",
+      "householdIncomePerCapita": {
+        "value": 4538,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "ES": {
+      "ufCode": "ES",
+      "ibgeCode": "32",
+      "isoCode": "BR-ES",
+      "regionId": "BRA-625",
+      "name": "Espírito Santo",
+      "householdIncomePerCapita": {
+        "value": 2249,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "GO": {
+      "ufCode": "GO",
+      "ibgeCode": "52",
+      "isoCode": "BR-GO",
+      "regionId": "BRA-1294",
+      "name": "Goiás",
+      "householdIncomePerCapita": {
+        "value": 2407,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "MA": {
+      "ufCode": "MA",
+      "ibgeCode": "21",
+      "isoCode": "BR-MA",
+      "regionId": "BRA-593",
+      "name": "Maranhão",
+      "householdIncomePerCapita": {
+        "value": 1219,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "MG": {
+      "ufCode": "MG",
+      "ibgeCode": "31",
+      "isoCode": "BR-MG",
+      "regionId": "BRA-601",
+      "name": "Minas Gerais",
+      "householdIncomePerCapita": {
+        "value": 2353,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "MS": {
+      "ufCode": "MS",
+      "ibgeCode": "50",
+      "isoCode": "BR-MS",
+      "regionId": "BRA-600",
+      "name": "Mato Grosso do Sul",
+      "householdIncomePerCapita": {
+        "value": 2454,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "MT": {
+      "ufCode": "MT",
+      "ibgeCode": "51",
+      "isoCode": "BR-MT",
+      "regionId": "BRA-602",
+      "name": "Mato Grosso",
+      "householdIncomePerCapita": {
+        "value": 2335,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "PA": {
+      "ufCode": "PA",
+      "ibgeCode": "15",
+      "isoCode": "BR-PA",
+      "regionId": "BRA-594",
+      "name": "Pará",
+      "householdIncomePerCapita": {
+        "value": 1420,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "PB": {
+      "ufCode": "PB",
+      "ibgeCode": "25",
+      "isoCode": "BR-PB",
+      "regionId": "BRA-626",
+      "name": "Paraíba",
+      "householdIncomePerCapita": {
+        "value": 1543,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "PE": {
+      "ufCode": "PE",
+      "ibgeCode": "26",
+      "isoCode": "BR-PE",
+      "regionId": "BRA-1313",
+      "name": "Pernambuco",
+      "householdIncomePerCapita": {
+        "value": 1600,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "PI": {
+      "ufCode": "PI",
+      "ibgeCode": "22",
+      "isoCode": "BR-PI",
+      "regionId": "BRA-622",
+      "name": "Piauí",
+      "householdIncomePerCapita": {
+        "value": 1546,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "PR": {
+      "ufCode": "PR",
+      "ibgeCode": "41",
+      "isoCode": "BR-PR",
+      "regionId": "BRA-613",
+      "name": "Paraná",
+      "householdIncomePerCapita": {
+        "value": 2762,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "RJ": {
+      "ufCode": "RJ",
+      "ibgeCode": "33",
+      "isoCode": "BR-RJ",
+      "regionId": "BRA-627",
+      "name": "Rio de Janeiro",
+      "householdIncomePerCapita": {
+        "value": 2794,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "RN": {
+      "ufCode": "RN",
+      "ibgeCode": "24",
+      "isoCode": "BR-RN",
+      "regionId": "BRA-628",
+      "name": "Rio Grande do Norte",
+      "householdIncomePerCapita": {
+        "value": 1819,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "RO": {
+      "ufCode": "RO",
+      "ibgeCode": "11",
+      "isoCode": "BR-RO",
+      "regionId": "BRA-595",
+      "name": "Rondônia",
+      "householdIncomePerCapita": {
+        "value": 1991,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "RR": {
+      "ufCode": "RR",
+      "ibgeCode": "14",
+      "isoCode": "BR-RR",
+      "regionId": "BRA-670",
+      "name": "Roraima",
+      "householdIncomePerCapita": {
+        "value": 1878,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      },
+      "notes": [
+        "O valor estatístico publicado na tabela é R$ 1.878. A nota (1) informa R$ 1.764 em cumprimento ao Mandado de Segurança, ação 1000261-89.2020.4.01.4200; esse valor judicial é mantido separadamente e não substitui a observação estatística."
+      ],
+      "judicialFiscalReference": {
+        "value": 1764,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month",
+        "purpose": "Referência judicial informada na nota (1) para a divulgação destinada ao FPE/TCU",
+        "case": "1000261-89.2020.4.01.4200",
+        "isStatisticalObservation": false
+      }
+    },
+    "RS": {
+      "ufCode": "RS",
+      "ibgeCode": "43",
+      "isoCode": "BR-RS",
+      "regionId": "BRA-612",
+      "name": "Rio Grande do Sul",
+      "householdIncomePerCapita": {
+        "value": 2839,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "SC": {
+      "ufCode": "SC",
+      "ibgeCode": "42",
+      "isoCode": "BR-SC",
+      "regionId": "BRA-614",
+      "name": "Santa Catarina",
+      "householdIncomePerCapita": {
+        "value": 2809,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "SE": {
+      "ufCode": "SE",
+      "ibgeCode": "28",
+      "isoCode": "BR-SE",
+      "regionId": "BRA-629",
+      "name": "Sergipe",
+      "householdIncomePerCapita": {
+        "value": 1697,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "SP": {
+      "ufCode": "SP",
+      "ibgeCode": "35",
+      "isoCode": "BR-SP",
+      "regionId": "BRA-1311",
+      "name": "São Paulo",
+      "householdIncomePerCapita": {
+        "value": 2956,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    },
+    "TO": {
+      "ufCode": "TO",
+      "ibgeCode": "17",
+      "isoCode": "BR-TO",
+      "regionId": "BRA-596",
+      "name": "Tocantins",
+      "householdIncomePerCapita": {
+        "value": 2036,
+        "year": 2025,
+        "source": "ibge-pnad-rdpc-2025",
+        "unit": "BRL/person/month"
+      }
+    }
+  },
+  "regionIdToUf": {
+    "BRA-576": "AC",
+    "BRA-623": "AL",
+    "BRA-592": "AM",
+    "BRA-681": "AP",
+    "BRA-624": "BA",
+    "BRA-621": "CE",
+    "BRA-599": "DF",
+    "BRA-625": "ES",
+    "BRA-1294": "GO",
+    "BRA-593": "MA",
+    "BRA-601": "MG",
+    "BRA-600": "MS",
+    "BRA-602": "MT",
+    "BRA-594": "PA",
+    "BRA-626": "PB",
+    "BRA-1313": "PE",
+    "BRA-622": "PI",
+    "BRA-613": "PR",
+    "BRA-627": "RJ",
+    "BRA-628": "RN",
+    "BRA-595": "RO",
+    "BRA-670": "RR",
+    "BRA-612": "RS",
+    "BRA-614": "SC",
+    "BRA-629": "SE",
+    "BRA-1311": "SP",
+    "BRA-596": "TO"
+  }
+}

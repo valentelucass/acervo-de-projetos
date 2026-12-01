@@ -1,0 +1,471 @@
+{
+  "queryBenchmark": [
+    {
+      "zoom": 1,
+      "samples": 2000,
+      "maximumCandidates": 9,
+      "medianMs": 0.04099999999993997,
+      "p95Ms": 0.09190000000000964,
+      "p99Ms": 0.1973000000000411,
+      "maximumMs": 0.4920999999999367
+    },
+    {
+      "zoom": 4,
+      "samples": 2000,
+      "maximumCandidates": 104,
+      "medianMs": 0.27899999999999636,
+      "p95Ms": 0.40419999999994616,
+      "p99Ms": 0.5085999999998876,
+      "maximumMs": 2.9025000000001455
+    },
+    {
+      "zoom": 8,
+      "samples": 2000,
+      "maximumCandidates": 24,
+      "medianMs": 0.0705000000000382,
+      "p95Ms": 0.12830000000008113,
+      "p99Ms": 0.18890000000010332,
+      "maximumMs": 0.3713000000000193
+    },
+    {
+      "zoom": 16,
+      "samples": 2000,
+      "maximumCandidates": 10,
+      "medianMs": 0.02920000000017353,
+      "p95Ms": 0.05910000000017135,
+      "p99Ms": 0.07950000000005275,
+      "maximumMs": 0.23420000000010077
+    },
+    {
+      "zoom": 40,
+      "samples": 2000,
+      "maximumCandidates": 2,
+      "medianMs": 0.007399999999961437,
+      "p95Ms": 0.01520000000004984,
+      "p99Ms": 0.03220000000010259,
+      "maximumMs": 0.1834000000001197
+    },
+    {
+      "zoom": 64,
+      "samples": 2000,
+      "maximumCandidates": 45,
+      "medianMs": 0.143100000000004,
+      "p95Ms": 0.27339999999981046,
+      "p99Ms": 0.3765000000003056,
+      "maximumMs": 0.9269999999999072
+    },
+    {
+      "zoom": 90,
+      "samples": 2000,
+      "maximumCandidates": 26,
+      "medianMs": 0.06719999999995707,
+      "p95Ms": 0.13650000000006912,
+      "p99Ms": 0.20209999999997308,
+      "maximumMs": 0.404700000000048
+    },
+    {
+      "zoom": 192,
+      "samples": 2000,
+      "maximumCandidates": 11,
+      "medianMs": 0.0261000000000422,
+      "p95Ms": 0.037299999999959255,
+      "p99Ms": 0.055799999999635475,
+      "maximumMs": 0.1590000000001055
+    },
+    {
+      "zoom": 256,
+      "samples": 2000,
+      "maximumCandidates": 7,
+      "medianMs": 0.01720000000022992,
+      "p95Ms": 0.020399999999881402,
+      "p99Ms": 0.029899999999997817,
+      "maximumMs": 0.1793999999999869
+    }
+  ],
+  "benchmarkEnvironment": {
+    "node": "v24.21.0",
+    "platform": "win32",
+    "note": "microbenchmark Node, 300 aquecimentos/2000 consultas por zoom; candidates+visible, sem Pixi/render/host, não equivale a FPS ou custo real por quadro"
+  },
+  "date": "2026-10-21",
+  "timezone": "America/Sao_Paulo",
+  "seed": 713029,
+  "source": "C:/Users/lucas/OneDrive/Documentos/projetos/atlas-of-influence/frontend/src/world-cloud-geometry.ts",
+  "sourceSha256": "9752e9cb535b3f5cfaadadc3cf6e01ee6f6f175c22a983ef67728aafad29d0b1",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "baseScalePixelsPerDegree": 4
+  },
+  "units": "segundos visuais; pixels calculados, não capturados no renderer",
+  "fields": [
+    {
+      "tier": "macro",
+      "zoom": 1,
+      "scale": 4,
+      "center": [
+        180,
+        85
+      ],
+      "bounds": {
+        "minX": 20,
+        "maxX": 340,
+        "minY": -5,
+        "maxY": 175
+      },
+      "candidates": 9,
+      "initiallyVisible": 9,
+      "initialIds": [
+        "macro:3:0",
+        "macro:0:2",
+        "macro:4:0",
+        "macro:5:1",
+        "macro:3:2",
+        "macro:1:2",
+        "macro:4:2",
+        "macro:1:1",
+        "macro:0:1"
+      ],
+      "atZeroFiveSecondPixels": {
+        "minimum": 3,
+        "median": 3,
+        "maximum": 3
+      },
+      "atZeroTenSecondPixels": {
+        "minimum": 6,
+        "median": 6,
+        "maximum": 6
+      },
+      "windSpeedDegreesPerVisualSecond": 0.15,
+      "speedPixelsPerVisualSecond": 0.6,
+      "samples": [
+        {
+          "time": 0,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 5,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 10,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 60,
+          "sourceCandidates": 9,
+          "visibleSprites": 8,
+          "visibleIdentities": 8,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 1,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 600,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 3600,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 86400,
+          "sourceCandidates": 9,
+          "visibleSprites": 9,
+          "visibleIdentities": 9,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 1,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        }
+      ]
+    },
+    {
+      "tier": "regional",
+      "zoom": 16,
+      "scale": 64,
+      "center": [
+        133.671504,
+        108.961836
+      ],
+      "bounds": {
+        "minX": 123.671504,
+        "maxX": 143.671504,
+        "minY": 103.336836,
+        "maxY": 114.586836
+      },
+      "candidates": 10,
+      "initiallyVisible": 4,
+      "initialIds": [
+        "regional:27:22",
+        "regional:27:23",
+        "regional:27:24",
+        "regional:29:23"
+      ],
+      "atZeroFiveSecondPixels": {
+        "minimum": 9.600000000000364,
+        "median": 9.600000000000364,
+        "maximum": 9.600000000000364
+      },
+      "atZeroTenSecondPixels": {
+        "minimum": 19.200000000000728,
+        "median": 19.200000000000728,
+        "maximum": 19.200000000000728
+      },
+      "windSpeedDegreesPerVisualSecond": 0.03,
+      "speedPixelsPerVisualSecond": 1.92,
+      "samples": [
+        {
+          "time": 0,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 5,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 10,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 60,
+          "sourceCandidates": 9,
+          "visibleSprites": 5,
+          "visibleIdentities": 5,
+          "styles": {
+            "compact-cumulus": 3,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 600,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 3600,
+          "sourceCandidates": 9,
+          "visibleSprites": 5,
+          "visibleIdentities": 5,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 2,
+            "thin-sparse": 1,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 86400,
+          "sourceCandidates": 13,
+          "visibleSprites": 8,
+          "visibleIdentities": 8,
+          "styles": {
+            "compact-cumulus": 4,
+            "low-banks": 3,
+            "thin-sparse": 1,
+            "dense-shadowed": 0
+          }
+        }
+      ]
+    },
+    {
+      "tier": "local",
+      "zoom": 192,
+      "scale": 768,
+      "center": [
+        133.671504,
+        108.961836
+      ],
+      "bounds": {
+        "minX": 132.83817066666666,
+        "maxX": 134.50483733333334,
+        "minY": 108.493086,
+        "maxY": 109.430586
+      },
+      "candidates": 10,
+      "initiallyVisible": 4,
+      "initialIds": [
+        "local:241:206",
+        "local:244:207",
+        "local:243:207",
+        "local:242:206"
+      ],
+      "atZeroFiveSecondPixels": {
+        "minimum": 23.040000000000873,
+        "median": 23.040000000000873,
+        "maximum": 23.040000000000873
+      },
+      "atZeroTenSecondPixels": {
+        "minimum": 46.080000000001746,
+        "median": 46.080000000001746,
+        "maximum": 46.080000000001746
+      },
+      "windSpeedDegreesPerVisualSecond": 0.006,
+      "speedPixelsPerVisualSecond": 4.6080000000000005,
+      "samples": [
+        {
+          "time": 0,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 0,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 5,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 0,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 10,
+          "sourceCandidates": 10,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 0,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 60,
+          "sourceCandidates": 11,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 0,
+            "low-banks": 2,
+            "thin-sparse": 0,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 600,
+          "sourceCandidates": 11,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 1,
+            "low-banks": 0,
+            "thin-sparse": 3,
+            "dense-shadowed": 0
+          }
+        },
+        {
+          "time": 3600,
+          "sourceCandidates": 9,
+          "visibleSprites": 4,
+          "visibleIdentities": 4,
+          "styles": {
+            "compact-cumulus": 1,
+            "low-banks": 0,
+            "thin-sparse": 1,
+            "dense-shadowed": 2
+          }
+        },
+        {
+          "time": 86400,
+          "sourceCandidates": 13,
+          "visibleSprites": 6,
+          "visibleIdentities": 6,
+          "styles": {
+            "compact-cumulus": 2,
+            "low-banks": 0,
+            "thin-sparse": 2,
+            "dense-shadowed": 2
+          }
+        }
+      ]
+    }
+  ]
+}

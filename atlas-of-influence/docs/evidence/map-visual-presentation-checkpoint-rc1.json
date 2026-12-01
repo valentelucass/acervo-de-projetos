@@ -1,0 +1,98 @@
+{
+  "createdAtUtc": "2026-10-22T18:32:59.7039645Z",
+  "scope": "Renderer, presentation clock, material, theme and lighting integration",
+  "files": [
+    {
+      "path": "frontend/src/map-view.tsx",
+      "sha256": "1220e3f3cc6b71a3200c9cda959ab893cab1fafd74ecfcfd3baf44597fd56fe1"
+    },
+    {
+      "path": "frontend/src/pixel-world-layer.ts",
+      "sha256": "9f519fa385513e573b55e3ae27483da75d8e7600c81659502300f4dfd651719c"
+    },
+    {
+      "path": "frontend/src/urban-ground-layer.ts",
+      "sha256": "8a1b2d7317c22b101989de2ac079ccf7bbf2392da804c41c7886779852efe426"
+    },
+    {
+      "path": "frontend/src/map-visual-clock.ts",
+      "sha256": "932903aa2d280a1ae3dd8d90c17c28c67f1ae49c67764d4c37cf28de21db3d56"
+    },
+    {
+      "path": "frontend/src/map-visual-clock.test.ts",
+      "sha256": "d966c1e306451f6c7243219345f579c8ff3ab2ba107e25bb65bde1518f95195d"
+    },
+    {
+      "path": "frontend/src/day-night-layer.ts",
+      "sha256": "62ec5d6f8e8c07da9d4f765671a3c748070bf0f27dced14729a71f2543dcc4e9"
+    },
+    {
+      "path": "frontend/src/day-night-layer.test.ts",
+      "sha256": "54bba607d7f8384abe7532735bc5c964c003b1c50df534f9ad571216bca70f49"
+    },
+    {
+      "path": "frontend/src/map-material-filter.ts",
+      "sha256": "cef9ffa0e4469e3f28b5688ee6498a021e6f79ca39a30173072ac20f152d9248"
+    },
+    {
+      "path": "frontend/src/map-material-filter.test.ts",
+      "sha256": "0083771f00cf8304b986d5940610372a6e984a5e935791bc34b4783db8eed057"
+    },
+    {
+      "path": "frontend/src/national-theme-filter.ts",
+      "sha256": "3964dc3d53ba3f5cd1b9de9921a4373b2e90a24609e43460b2b2941ea06ba89d"
+    },
+    {
+      "path": "frontend/src/national-theme-filter.test.ts",
+      "sha256": "c02b5ae523fae16afe0736f74573916c9b3cdcec770128daf816b4225e18387c"
+    },
+    {
+      "path": "frontend/src/city-night-layer.ts",
+      "sha256": "8d923066d94fcd77bb34b1fec76d0f5a12fa96ce70df79821a84ff58488d89bb"
+    },
+    {
+      "path": "frontend/src/city-light-geometry.ts",
+      "sha256": "809c40b17827cf6c09ef06ffb9102057fc914efe517f262aa4e8d7e3569e6018"
+    },
+    {
+      "path": "frontend/src/pixel-city-layer.ts",
+      "sha256": "e13e643a57dd6055b4a88f0b6454f66ea440f665850f448e891f3f2e1da3c98a"
+    },
+    {
+      "path": "frontend/src/coastal-sample-layer.ts",
+      "sha256": "3485d632fd7d15fb5b1552011eb92d2e42aa7cf8e837cea9c3549612bb6f3514"
+    },
+    {
+      "path": "frontend/src/map-visual-presets.ts",
+      "sha256": "25c5516a37df956356902f1dd3b4415fc79cec3d8ced4d59cbdbfddae3902829"
+    },
+    {
+      "path": "frontend/src/world-cloud-layer.ts",
+      "sha256": "8f9b45ec5ea2e64f73ace531433a7badbbb2a87d43bd7e0609fdfd155fb2bdc7"
+    },
+    {
+      "path": "frontend/src/map-visual-types.ts",
+      "sha256": "ea33ea27a01debb2cbc7dcb5dfe8cd93b8a95d66d9cc37b16950fc19b185d908"
+    },
+    {
+      "path": "frontend/src/visual-cycle.ts",
+      "sha256": "be7e1959ff8a428f0f27713accfe9ae7fcd4fad745790b9abac041516f8725bc"
+    },
+    {
+      "path": "frontend/src/national-map-colors.ts",
+      "sha256": "5e7505dbe04708a3284538041bbc6d7e0e53a10e80bffc52194c4ab64a339551"
+    },
+    {
+      "path": "frontend/src/map-balance-style.ts",
+      "sha256": "28f179d4881b9757849e0e6142e96bd9ac7019db47648177e6ffaf0ce54cce85"
+    },
+    {
+      "path": "frontend/src/audio/environment.ts",
+      "sha256": "f4726787ff524370896587130f4d8e860b0880af3b0c79aa206314beb280bc01"
+    },
+    {
+      "path": "frontend/src/audio/geography-adapter.ts",
+      "sha256": "2dac5a3ed615b1419a087f057e56887d1aaa11009f9a5e59f4c89c1d57bec12b"
+    }
+  ]
+}

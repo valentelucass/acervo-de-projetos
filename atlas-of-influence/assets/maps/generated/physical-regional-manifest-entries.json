@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "replacesIds": [
+    "openstreetmap-water-relation-124288",
+    "openstreetmap-water-relation-2888948",
+    "openstreetmap-water-relation-1398223",
+    "openstreetmap-water-relation-2565378",
+    "atlas-physical-water-regional"
+  ],
+  "assets": [
+    {
+      "id": "openstreetmap-water-relation-124288",
+      "path": "maps/source/physical/osm/relation-124288-snapshot-2026-10-21.json",
+      "source": "https://api.openstreetmap.org/api/0.6/relation/124288/full.json",
+      "version": "OpenStreetMap relation 124288 v55; full snapshot 2026-10-21",
+      "bytes": 2791429,
+      "sha256": "45dabd1744158908c319d3740d88c4a548f287c9308f8e7360fe72cba4a6287c",
+      "status": "incorporated-through-regional-physical-pipeline",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors",
+      "transform": "node tools/prepare-physical-geography-regional.mjs",
+      "limitations": [
+        "OpenStreetMap contributor geometry, fixed snapshot; not a cadastral or current water-level survey",
+        "Only four explicitly selected real water relations; regional coverage is incomplete",
+        "Source node coordinates and outer/inner topology retained; no raster-derived area or river buffer"
+      ]
+    },
+    {
+      "id": "openstreetmap-water-relation-2888948",
+      "path": "maps/source/physical/osm/relation-2888948-snapshot-2026-10-21.json",
+      "source": "https://api.openstreetmap.org/api/0.6/relation/2888948/full.json",
+      "version": "OpenStreetMap relation 2888948 v21; full snapshot 2026-10-21",
+      "bytes": 461190,
+      "sha256": "8de9ba623c9ba935f42b30077b46f8b827d9d1c8e2bee5db0f6158eeca737973",
+      "status": "incorporated-through-regional-physical-pipeline",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors",
+      "transform": "node tools/prepare-physical-geography-regional.mjs",
+      "limitations": [
+        "OpenStreetMap contributor geometry, fixed snapshot; not a cadastral or current water-level survey",
+        "Only four explicitly selected real water relations; regional coverage is incomplete",
+        "Source node coordinates and outer/inner topology retained; no raster-derived area or river buffer"
+      ]
+    },
+    {
+      "id": "openstreetmap-water-relation-1398223",
+      "path": "maps/source/physical/osm/relation-1398223-snapshot-2026-10-21.json",
+      "source": "https://api.openstreetmap.org/api/0.6/relation/1398223/full.json",
+      "version": "OpenStreetMap relation 1398223 v16; full snapshot 2026-10-21",
+      "bytes": 6972342,
+      "sha256": "14e3540d5dd302a209e87f5de19505d54de1bebeb837335ec40fd3944a8164dc",
+      "status": "incorporated-through-regional-physical-pipeline",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors",
+      "transform": "node tools/prepare-physical-geography-regional.mjs",
+      "limitations": [
+        "OpenStreetMap contributor geometry, fixed snapshot; not a cadastral or current water-level survey",
+        "Only four explicitly selected real water relations; regional coverage is incomplete",
+        "Source node coordinates and outer/inner topology retained; no raster-derived area or river buffer"
+      ]
+    },
+    {
+      "id": "openstreetmap-water-relation-2565378",
+      "path": "maps/source/physical/osm/relation-2565378-snapshot-2026-10-21.json",
+      "source": "https://api.openstreetmap.org/api/0.6/relation/2565378/full.json",
+      "version": "OpenStreetMap relation 2565378 v19; full snapshot 2026-10-21",
+      "bytes": 140800,
+      "sha256": "cecf9f6f434a71f2dbb168012daa6c4d2ee119e5926e54efe6cb017570358e9d",
+      "status": "incorporated-through-regional-physical-pipeline",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors",
+      "transform": "node tools/prepare-physical-geography-regional.mjs",
+      "limitations": [
+        "OpenStreetMap contributor geometry, fixed snapshot; not a cadastral or current water-level survey",
+        "Only four explicitly selected real water relations; regional coverage is incomplete",
+        "Source node coordinates and outer/inner topology retained; no raster-derived area or river buffer"
+      ]
+    },
+    {
+      "id": "atlas-physical-water-regional",
+      "path": "maps/generated/physical-water-regional.json",
+      "source": "https://www.openstreetmap.org/",
+      "version": "OpenStreetMap regional snapshots 2026-10-21",
+      "bytes": 1491791,
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d",
+      "status": "prepared-local-asset",
+      "deployedPath": "frontend/public/maps/physical-water-regional.json",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "credit": "© OpenStreetMap contributors",
+      "transform": "node tools/prepare-physical-geography-regional.mjs",
+      "limitations": [
+        "OpenStreetMap contributor geometry, fixed snapshot; not a cadastral or current water-level survey",
+        "Only four explicitly selected real water relations; regional coverage is incomplete",
+        "Source node coordinates and outer/inner topology retained; no raster-derived area or river buffer"
+      ]
+    }
+  ]
+}

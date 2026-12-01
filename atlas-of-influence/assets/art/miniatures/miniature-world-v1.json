@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "image": "miniature-world-v1.png",
+  "width": 1536,
+  "height": 1024,
+  "sprites": {
+    "tree": {
+      "x": 55,
+      "y": 137,
+      "width": 386,
+      "height": 329,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    "mountain": {
+      "x": 517,
+      "y": 138,
+      "width": 476,
+      "height": 358,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    "houses": {
+      "x": 1046,
+      "y": 126,
+      "width": 469,
+      "height": 376,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    "towers": {
+      "x": 53,
+      "y": 541,
+      "width": 434,
+      "height": 417,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    "industry": {
+      "x": 520,
+      "y": 589,
+      "width": 502,
+      "height": 369,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    "ship": {
+      "x": 1060,
+      "y": 641,
+      "width": 435,
+      "height": 261,
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  "sha256": "af624fc408829692c1b011ab0ceed2ffbc80611fe98db6c08b4f633bc10b5081",
+  "credit": "Original Atlas of Influence artwork, generated with image_gen",
+  "alpha": {
+    "transparentPixels": 960334,
+    "totalPixels": 1572864,
+    "opaquePixelsAtLeast240": 510192
+  },
+  "transform": "Unchanged PNG; frame coordinates inferred from alpha on a 3x2 grid"
+}

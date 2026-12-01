@@ -1,0 +1,8 @@
+#pragma once
+
+#include <string_view>
+
+namespace atlas::database::detail {
+inline constexpr std::string_view initial_schema = R"ATLAS_SCHEMA(@ATLAS_INITIAL_SCHEMA@)ATLAS_SCHEMA";
+inline constexpr std::string_view cabinet_migration = R"ATLAS_SCHEMA(@ATLAS_CABINET_MIGRATION@)ATLAS_SCHEMA";
+} // namespace atlas::database::detail

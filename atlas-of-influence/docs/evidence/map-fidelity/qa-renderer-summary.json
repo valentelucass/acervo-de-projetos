@@ -1,0 +1,228 @@
+{
+  "status": "No blocking visual regression observed in the requested final captures; four Pixi resource-lifetime warnings remain.",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "method": "Chrome headless, real WebGL2 draw calls; local assets fulfilled in memory; isolated frontend bundle in work; no server, native host, or full native build.",
+  "finalPalette": {
+    "captures": 8,
+    "errors": 0,
+    "failedRequests": 0,
+    "warnings": 4,
+    "drawCalls": 3805,
+    "revisit": [
+      {
+        "place": "taubate",
+        "zoom": "256.0000",
+        "total": 1036800,
+        "changed": 0,
+        "largeChanges": 0,
+        "blueChanged": 0,
+        "maxDelta": 0,
+        "meanMaxChannelDelta": 0,
+        "changedPercent": 0,
+        "largeChangePercent": 0,
+        "blueChangedPercent": 0,
+        "cameraSame": true,
+        "treesBefore": "951",
+        "treesAfter": "951",
+        "citiesBefore": "12",
+        "citiesAfter": "12",
+        "coastalBefore": "0",
+        "coastalAfter": "0"
+      }
+    ],
+    "report": "qa-renderer-results-palette.json",
+    "analysis": "qa-renderer-analysis-palette.json"
+  },
+  "finalDesertOnlyUpdate": {
+    "captures": 1,
+    "image": "qa-desert-sahara-192-final.png",
+    "report": "qa-renderer-results-desert.json",
+    "errors": 0,
+    "warnings": 0,
+    "failedRequests": 0,
+    "drawCalls": 1437,
+    "trees": 0,
+    "ground": "ready",
+    "pending": 0,
+    "blueOnVectorLand": 0,
+    "sampleCount": 136,
+    "controls": [
+      {
+        "label": "dry-land",
+        "point": [
+          15.6,
+          25.1
+        ],
+        "x": 720,
+        "y": 360,
+        "expectedWater": false,
+        "rgba": [
+          196,
+          171,
+          115,
+          255
+        ]
+      }
+    ],
+    "physicalAssetHashesUnchanged": true,
+    "visualResult": "Dark brown bars absent; sand relief retained. Supersedes only Sahara192 from the palette run; other captures and hashes preserved."
+  },
+  "finalSaoPauloDedicated": {
+    "captures": 1,
+    "image": "qa-palette-sao-paulo-192-final.png",
+    "report": "qa-renderer-results-sao-paulo.json",
+    "errors": 0,
+    "warnings": 0,
+    "failedRequests": 0,
+    "drawCalls": 1951,
+    "ground": "ready",
+    "coastReady": "true",
+    "coastOpacity": "1",
+    "normalAttribution": [
+      {
+        "text": "© OpenStreetMap contributors · ODbL",
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "x": 1231.84375,
+        "y": 704,
+        "width": 198.15625,
+        "height": 16
+      }
+    ],
+    "visualResult": "Normalized vegetation palette, Sao Paulo/Santo Andre/Santos and reservoir arms visible; attribution normally visible and hidden only by map-only QA style."
+  },
+  "geometryGridBeforePaletteOnlyChange": {
+    "captures": 50,
+    "errors": 0,
+    "failedRequests": 0,
+    "warnings": 4,
+    "drawCalls": 8721,
+    "identicalRevisits": [
+      "santos",
+      "sao-paulo",
+      "taubate",
+      "belem",
+      "billings",
+      "guarapiranga"
+    ],
+    "paraibuna": {
+      "changedPercent": 34.41676311728395,
+      "maximumChannelDifference": 4,
+      "meanMaximumChannelDifference": 0.4269743441358025,
+      "changedVisibleBluePercent": 0.008487654320987654,
+      "sameCameraAndCounts": true
+    },
+    "report": "qa-renderer-results-prepalette.json",
+    "analysis": "qa-renderer-analysis-prepalette.json"
+  },
+  "exactWarmRegression": {
+    "captures": 3,
+    "errors": 0,
+    "warnings": 0,
+    "drawCalls": 2106,
+    "revisit": [
+      {
+        "place": "santos",
+        "total": 1036800,
+        "changed": 0,
+        "largeChanges": 0,
+        "blueChanged": 0,
+        "changedPercent": 0,
+        "largeChangePercent": 0,
+        "blueChangedPercent": 0,
+        "cameraSame": true,
+        "treesBefore": "132",
+        "treesAfter": "132",
+        "citiesBefore": "14",
+        "citiesAfter": "14",
+        "coastalBefore": "2870",
+        "coastalAfter": "2870"
+      }
+    ],
+    "report": "qa-renderer-results-warm.json"
+  },
+  "warningEvents": [
+    {
+      "message": "PixiJS Warning:  [BindGroup] a 'textureSource' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+      "phase": "focus",
+      "focus": {
+        "countryCode": "BRA",
+        "longitude": -46,
+        "latitude": -23.3,
+        "zoom": 192
+      },
+      "timestamp": "2026-10-22T02:25:08.495Z"
+    },
+    {
+      "message": "PixiJS Warning:  [BindGroup] a 'textureSampler' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+      "phase": "focus",
+      "focus": {
+        "countryCode": "BRA",
+        "longitude": -46,
+        "latitude": -23.3,
+        "zoom": 192
+      },
+      "timestamp": "2026-10-22T02:25:08.506Z"
+    },
+    {
+      "message": "PixiJS Warning:  [BindGroup] a 'textureSource' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+      "phase": "focus",
+      "focus": {
+        "countryCode": "BRA",
+        "longitude": -48.50444,
+        "latitude": -1.45583,
+        "zoom": 192
+      },
+      "timestamp": "2026-10-22T02:25:10.375Z"
+    },
+    {
+      "message": "PixiJS Warning:  [BindGroup] a 'textureSampler' was destroyed while still bound to a shader. Remove it from the shader before destroying it.",
+      "phase": "focus",
+      "focus": {
+        "countryCode": "BRA",
+        "longitude": -48.50444,
+        "latitude": -1.45583,
+        "zoom": 192
+      },
+      "timestamp": "2026-10-22T02:25:10.375Z"
+    }
+  ],
+  "physicalAssets": {
+    "maps/physical-water-regional.json": {
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d",
+      "bytes": 1491791
+    },
+    "maps/physical-water.json": {
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3",
+      "bytes": 3983447
+    },
+    "maps/physical-rivers.json": {
+      "sha256": "fbabf348b20a127a56934d7455c113441fc031f5db8e81e25bdbdca8f55f359d",
+      "bytes": 6050875
+    }
+  },
+  "keyImages": [
+    "qa-palette-taubate-256-cold.png",
+    "qa-palette-taubate-256-return.png",
+    "qa-palette-santos-192-cold.png",
+    "qa-palette-sao-paulo-192-final.png",
+    "qa-palette-transition-mid-192-cold.png",
+    "qa-palette-belem-192-cold.png",
+    "qa-desert-sahara-192-final.png",
+    "qa-palette-greenland-192-cold.png",
+    "qa-palette-havana-192-cold.png",
+    "qa-prepalette-billings-256-cold.png",
+    "qa-prepalette-guarapiranga-256-cold.png",
+    "qa-prepalette-paraibuna-256-cold.png",
+    "qa-world-map.png"
+  ],
+  "limits": [
+    "Macro zoom32/64 retains the approved raster painting; regional water fidelity is checked at local zooms.",
+    "Visible-blue checks are diagnostic. Tree canopies, buildings, clouds, and thin river lines can cover physical water or add blue over physical land.",
+    "Coastal partial-opacity diagnostics may be stale; partial captures wait for ready/preparing state and the existing reveal loop to settle.",
+    "UrbanGround prepareMilliseconds describes the latest chunk preparation, not the total cold viewport cost.",
+    "SwiftShader results validate rendering behavior, not native-host GPU performance or FPS."
+  ],
+  "attribution": "Physical geography: Natural Earth and © OpenStreetMap contributors (regional supplement, ODbL-1.0)."
+}

@@ -1,0 +1,193 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; color: #e7e5d7; background: #112833;
+  font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #d4c395; outline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.app-shell { height: 100dvh; min-height: 420px; position: relative; overflow: hidden; background: #112833; }
+.world-map, .map-view { position: absolute; inset: 0; }
+.map-view { overflow: hidden; isolation: isolate; background: #112833; }
+.map-view > canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; touch-action: none; }
+.map-attribution { position: absolute; z-index: 2; right: 10px; bottom: 0; color: #e0e7d1; background: #152622dd; padding: 1px 5px; border-radius: 2px; font-size: 11px; line-height: 14px; }
+
+.game-toolbar { position: absolute; z-index: 12; top: 14px; left: 16px; display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 10px; background: #20251ff5; border: 1px solid #777153; border-radius: 4px; box-shadow: 0 4px 18px #0004; }
+.campaign-controls { position: absolute; top: 14px; right: 16px; z-index: 12; display: flex; align-items: center; gap: 12px; height: 46px; padding: 0 6px 0 14px; background: #20251ff5; border: 1px solid #777153; border-radius: 4px; box-shadow: 0 4px 18px #0004; }
+.brand { display: flex; align-items: center; flex-shrink: 0; min-width: 156px; position: relative; }
+.brand h1 { font-family: Georgia, serif; font-size: 16px; font-weight: 400; letter-spacing: 1px; white-space: nowrap; color: #e2d5b1; }
+.brand h1 span { font-size: 11px; color: #b6ac8e; letter-spacing: .4px; margin: 0 2px; }
+.brand-art { display: none; width: 156px; height: 36px; object-fit: contain; image-rendering: pixelated; }
+.brand-art-loaded .brand-art { display: block; }
+.toolbar-separator { width: 1px; height: 26px; background: #535743; flex-shrink: 0; }
+.toolbar-button { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px; border: 1px solid transparent; background: transparent; color: #d1d1bf; border-radius: 3px; font-size: 16px; }
+.toolbar-button:hover:enabled, .toolbar-button.active { background: #394332; border-color: #727c59; color: #f7f2df; }
+.chevron { color: #b1b49a; font-size: 16px; margin-left: 4px; }
+.synthetic-label { color: #b6b699; font-size: 12px; white-space: nowrap; }
+.synthetic-label::before { content: "◇"; margin-right: 6px; color: #d3bc82; }
+.time-control { margin-left: auto; display: flex; align-items: center; gap: 9px; color: #bec3ac; font-size: 15px; white-space: nowrap; }
+.time-control strong { color: #ece8d8; font-weight: 600; font-variant-numeric: tabular-nums; margin-left: 4px; }
+.status-light { width: 6px; height: 6px; border-radius: 50%; background: #a8c08a; flex-shrink: 0; }
+.status-light.muted { background: #c5ab76; }
+.toolbar-actions { display: flex; align-items: center; gap: 4px; }
+.icon-button { padding: 9px; }
+.advance-button { display: flex; align-items: center; gap: 13px; border: 1px solid #8d9a6d; border-radius: 3px; color: #ecedd4; background: #47583c; font-size: 15px; padding: 9px 13px; margin-left: 5px; white-space: nowrap; }
+.advance-button:hover:enabled { background: #60744e; color: #fffce8; }
+.advance-button svg { width: 17px; height: 17px; }
+
+.nations-menu { position: relative; }
+.session-menu { position: relative; }
+.session-popover { top: 47px; left: 0; width: 262px; max-width: calc(100vw - 32px); }
+.session-popover > button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 12px 10px; border: 0; background: transparent; color: #eee8d0; text-align: left; }
+.session-popover > button:hover:enabled { background: #3d4b34; }
+.session-popover p { padding: 10px; border-top: 1px solid #515941; color: #bcc3aa; font-size: 12px; line-height: 1.5; }
+.popover { position: absolute; padding: 10px; background: #252b22; border: 1px solid #8b805b; box-shadow: 0 8px 24px #0006; border-radius: 4px; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.1px; color: #c3b995; }
+.popover > .eyebrow { display: block; padding: 9px 10px 14px; }
+.nations-popover { position: fixed; top: 68px; left: 16px; width: 374px; max-width: calc(100vw - 32px); max-height: calc(100dvh - 88px); display: flex; flex-direction: column; }
+.nations-heading, .nation-search, .country-filters, .nations-catalog-status { flex-shrink: 0; }
+.nations-heading { display: flex; justify-content: space-between; align-items: center; padding: 9px 9px 14px; }
+.nations-heading > span:last-child { color: #b5b89c; font-size: 13px; }
+.nation-search { display: block; padding: 0 4px 10px; }
+.nation-search input { width: 100%; background: #1b211a; color: #ecebdc; border: 1px solid #78805d; border-radius: 3px; padding: 11px; font-size: 16px; }
+.nation-search input::placeholder { color: #a4ab91; }
+.country-filters { display: flex; gap: 5px; padding: 0 4px 10px; border-bottom: 1px solid #49513e; }
+.country-filters button { background: transparent; color: #c4c9b1; border: 1px solid transparent; border-radius: 3px; padding: 7px 10px; font-size: 13px; }
+.country-filters button[aria-pressed=true] { background: #414f37; border-color: #77835d; color: #f1ebd2; }
+.country-filters button span { display: inline-block; margin-left: 6px; color: #dec78f; }
+.nations-list { min-height: 0; flex: 1 1 auto; max-height: min(52dvh, 510px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #7f8160 #20251f; }
+.nations-list > button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 67px; padding: 11px 9px; border: 0; border-bottom: 1px solid #3b4433; border-radius: 3px; background: transparent; color: #e5e5d3; text-align: left; }
+.nations-list > button:hover, .nations-list > button.active { background: #3d4b34; }
+.nations-list .nation-flag { width: 36px; height: 25px; flex-shrink: 0; }
+.nation-text { min-width: 0; }
+.nations-list strong { font-weight: 500; font-size: 16px; display: block; overflow-wrap: anywhere; }
+.nations-list small { display: block; margin-top: 4px; font-size: 12px; color: #b3bb9e; line-height: 1.4; }
+.country-menu-code { margin-left: auto; font-size: 11px; letter-spacing: .5px; color: #b8bd9f; flex-shrink: 0; display: flex; align-items: center; gap: 6px; }
+.country-menu-code i { width: 5px; height: 5px; border-radius: 50%; background: #b8cf8d; }
+.nations-empty, .nations-catalog-status { font-size: 14px; line-height: 1.5; padding: 14px 9px; color: #c4c0a4; }
+.nations-catalog-status { font-size: 12px; border-top: 1px solid #49513e; padding: 10px 9px 2px; }
+
+.country-dock { position: absolute; z-index: 10; left: 18px; bottom: 18px; min-height: 56px; max-width: calc(100vw - 36px); display: flex; align-items: stretch; background: #232a21f5; border: 1px solid #8b805b; border-radius: 4px; box-shadow: 0 5px 24px #0006; }
+.dock-identity { display: flex; align-items: center; gap: 10px; max-width: 280px; min-width: 160px; padding: 8px 14px; color: #eee8d0; background: transparent; border: 0; border-right: 1px solid #515941; text-align: left; }
+.dock-government { display: flex; align-items: center; gap: 12px; background: transparent; color: #eee2bd; border: 0; padding: 8px 15px; }
+.dock-government:hover { background: #3b4932; }
+.dock-identity:hover { background: #35432d; }
+.dock-identity > span:last-child { min-width: 0; }
+.dock-identity strong { display: block; font-family: Georgia, serif; font-size: 20px; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dock-identity small { display: block; font-size: 12px; color: #b8c09f; margin-top: 5px; line-height: 1.4; }
+.dock-identity .dock-flag { width: 34px; height: 24px; flex-shrink: 0; }
+.country-navigation { display: flex; align-items: stretch; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #8c8d65 transparent; }
+.country-navigation > button { flex: 1 0 auto; position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; color: #c6cdb2; background: transparent; border: 0; border-bottom: 3px solid transparent; font-size: 15px; white-space: nowrap; }
+.country-navigation > button:hover { background: #36432e; color: #f3efd7; }
+.country-navigation > button.active { background: #3b4932; border-bottom-color: #d6c48b; color: #f7efd5; }
+.dock-symbol { font-family: Georgia, serif; font-size: 22px; color: #cabb8a; }
+.dock-action-dot { position: absolute; top: 14px; right: 12px; width: 4px; height: 4px; border-radius: 50%; background: #a6c77b; }
+.dock-clear { width: 42px; flex-shrink: 0; border: 0; border-left: 1px solid #515941; background: transparent; color: #b8bea0; font-size: 24px; }
+.dock-clear:hover { background: #4a4832; color: #f4e1b6; }
+
+.map-caption, .ocean-label { display: none; }
+.map-controls { position: absolute; right: 22px; bottom: 23px; z-index: 3; display: flex; gap: 1px; border: 1px solid #7e8761; border-radius: 3px; overflow: hidden; box-shadow: 0 3px 10px #0004; }
+.map-controls button { width: 40px; height: 40px; border: 0; color: #dfe2c7; background: #252e22; font-size: 23px; font-weight: 300; }
+.map-controls button:hover { background: #4e5f3d; color: #fffbe4; }
+.map-controls button:last-child { border-left: 1px solid #737e56; font-size: 24px; }
+.map-help { display: none; }
+.map-help span:last-child { display: none; }
+.has-selection .map-help { display: none; }
+.map-help.map-detail-notice { display: block; position: absolute; z-index: 8; bottom: 88px; left: 50%; transform: translateX(-50%); max-width: min(560px, calc(100vw - 28px)); padding: 10px 14px; border: 1px solid #b6a06c; border-radius: 3px; background: #2d3024; color: #eddfba; font-size: 14px; line-height: 1.5; text-align: center; }
+.has-selection .map-controls { bottom: 23px; }
+.has-dossier .map-controls { right: 446px; }
+.map-message { position: absolute; inset: 0; z-index: 5; background: #142c32; display: flex; align-items: center; justify-content: center; gap: 16px; color: #ced8c2; font-size: 16px; }
+.map-error { color: #e6b9a4; padding: 40px; text-align: center; line-height: 1.7; }
+.loading-mark { height: 16px; width: 16px; border: 1px solid #b4c29d; transform: rotate(45deg); animation: pulse 1.2s infinite; }
+.layers-control { position: absolute; left: 22px; bottom: 22px; z-index: 11; display: flex; align-items: center; gap: 12px; }
+.has-selection .layers-control { bottom: 88px; }
+.layers-button { display: flex; align-items: center; gap: 9px; padding: 11px 13px; background: #252e22; border: 1px solid #7e8761; border-radius: 3px; color: #dae0c3; font-size: 14px; box-shadow: 0 3px 10px #0003; }
+.layers-button:hover, .layers-button.active { background: #475b37; color: #f5f1d6; }
+.layers-button svg { width: 18px; height: 18px; }
+.layers-popover { bottom: 55px; left: 0; width: 322px; max-height: calc(100dvh - 240px); overflow-y: auto; }
+.layers-popover > button { display: flex; align-items: center; justify-content: space-between; gap: 15px; width: 100%; color: #d0d7b9; border: 0; border-radius: 3px; background: transparent; padding: 11px 10px; text-align: left; font-size: 15px; }
+.layers-popover > button:hover, .layers-popover > button.active { background: #3d4e31; color: #f2f0d4; }
+.layer-check { width: 16px; color: #d3dcae; }
+.layer-note { padding: 12px 10px 3px; color: #b3bd9b; font-size: 12px; line-height: 1.5; }
+.layer-legend { display: flex; align-items: center; gap: 9px; background: #252e22; padding: 8px 10px; border: 1px solid #737e56; border-radius: 3px; color: #d0d7b5; font-size: 12px; }
+.layer-legend i { display: block; width: 90px; height: 6px; background: linear-gradient(90deg,#c9746c,#4daf9e); }
+.layer-legend button { font-size: 20px; line-height: 1; border: 0; color: #d8dec0; background: transparent; }
+.preview-status { position: absolute; z-index: 7; left: 50%; bottom: 76px; transform: translateX(-50%); background: #222b24; border: 1px solid #7b7956; color: #ddcea3; padding: 7px 11px; border-radius: 3px; font-size: 12px; max-width: calc(100vw - 28px); text-align: center; pointer-events: none; }
+.has-selection .preview-status { bottom: 114px; }
+.notice { position: absolute; z-index: 20; left: 50%; bottom: 114px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; padding: 13px 17px; max-width: min(600px, calc(100vw - 36px)); border: 1px solid #a69b6e; border-radius: 3px; background: #2b3727; color: #f1ead1; box-shadow: 0 5px 20px #0005; font-size: 15px; line-height: 1.5; }
+.notice button { border: 0; background: transparent; color: #d3d6b9; font-size: 24px; }
+@keyframes pulse { 50% { opacity: .3; transform: rotate(135deg); } }
+
+@media (max-width: 1200px) {
+  .game-toolbar { gap: 10px; padding: 0 12px; }
+  .synthetic-label { display: none; }
+  .dock-identity { width: 230px; padding: 12px 15px; }
+  .country-navigation > button { padding: 10px 12px; font-size: 14px; gap: 6px; }
+  .dock-symbol { font-size: 19px; }
+}
+@media (max-width: 1000px) {
+  .dock-identity { width: 180px; padding: 10px 13px; gap: 9px; }
+  .dock-identity .dock-flag { width: 32px; height: 24px; }
+  .dock-identity strong { font-size: 20px; }
+  .dock-identity small { font-size: 11px; }
+  .country-navigation > button { min-width: 86px; flex-direction: column; gap: 4px; font-size: 13px; padding: 8px 11px; }
+}
+@media (max-width: 1100px) { .has-dossier .map-controls { right: 408px; } }
+@media (max-width: 760px) {
+  .game-toolbar { left: 10px; top: 10px; height: 44px; gap: 4px; padding: 0 7px; }
+  .campaign-controls { top: 10px; right: 10px; height: 44px; gap: 6px; padding-left: 8px; }
+  .brand { min-width: 108px; }
+  .brand-art { width: 108px; height: 34px; }
+  .brand h1 { font-size: 12px; letter-spacing: .3px; }
+  .brand h1 span { font-size: 9px; }
+  .toolbar-separator { display: none; }
+  .nations-button > span { display: none; }
+  .nations-popover { left: 10px; top: 62px; }
+  .time-control { font-size: 13px; gap: 5px; }
+  .toolbar-button { padding: 8px; }
+  .advance-button { font-size: 13px; padding: 9px; gap: 6px; }
+  .country-dock { left: 10px; bottom: 18px; min-height: 56px; }
+  .dock-identity { width: 145px; min-width: 145px; padding: 8px 10px; }
+  .dock-identity .dock-flag { display: none; }
+  .dock-clear { width: 30px; }
+  .country-navigation > button { min-width: 90px; }
+  .layers-control { left: 14px; bottom: 17px; gap: 7px; }
+  .map-controls { right: 14px; bottom: 17px; }
+  .has-selection .layers-control { bottom: 88px; }
+  .has-selection .map-controls { bottom: 17px; }
+  .has-dossier .map-controls { right: 14px; bottom: 17px; }
+  .has-selection .preview-status { bottom: 145px; }
+  .map-help { bottom: 76px; max-width: 80vw; font-size: 13px; }
+  .layer-legend { display: none; }
+  .notice { bottom: 151px; }
+  .nations-list { max-height: 45dvh; }
+}
+@media (max-width: 540px) {
+  .brand { display: none; }
+  .brand h1 { max-width: 108px; white-space: normal; line-height: 1.3; }
+  .toolbar-actions { gap: 0; }
+  .toolbar-button { padding: 8px 5px; }
+  .time-control { font-size: 12px; }
+  .advance-button { font-size: 12px; padding: 9px 7px; }
+  .advance-button svg, .status-light { display: none; }
+  .dock-identity { width: 105px; min-width: 105px; }
+  .dock-identity strong { font-size: 18px; }
+  .dock-identity small { font-size: 10px; }
+  .nations-popover { left: 10px; width: 340px; }
+  .session-popover { left: -52px; }
+  .layers-button { max-width: 225px; font-size: 12px; padding: 10px; gap: 6px; }
+  .layers-popover { max-width: calc(100vw - 28px); }
+  .map-controls button { width: 32px; height: 36px; }
+  .preview-status { font-size: 11px; width: max-content; }
+}
+@media (max-width: 600px) {
+  .has-dossier .country-dossier { bottom: 144px; }
+  .has-dossier .map-controls { right: 14px; bottom: 100px; }
+  .has-dossier .map-controls button { height: 32px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

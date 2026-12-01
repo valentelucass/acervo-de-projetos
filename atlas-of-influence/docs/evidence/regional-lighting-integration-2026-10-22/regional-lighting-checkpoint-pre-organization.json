@@ -1,0 +1,147 @@
+{
+  "capturedAtUtc": "2026-10-22T19:54:46.0341411Z",
+  "phase": "after-non-map-import-organization-before-final-map-move",
+  "physicalGate": "Chrome Canvas16/16; focal15/15; integrated GL final in progress",
+  "files": [
+    {
+      "path": "frontend/src/map-view.tsx",
+      "bytes": 57704,
+      "sha256": "3e06586be45d68c312fc8a0e935281f4d888d16cb2c8fc9facda0c039fdc99bd"
+    },
+    {
+      "path": "frontend/src/pixel-world-layer.ts",
+      "bytes": 6645,
+      "sha256": "2f6af816731216dca487291cf5f15710521c1b6196612c5a73ee4e202b838d16"
+    },
+    {
+      "path": "frontend/src/city-night-layer.ts",
+      "bytes": 8242,
+      "sha256": "a7ec79f0e01e99542cf7d6a9d03b282f0d6f26886ac18f6b51ef9f240a1d0108"
+    },
+    {
+      "path": "frontend/src/city-night-layer.test.ts",
+      "bytes": 12380,
+      "sha256": "4681605de6c214f5646cbe07557bab78da156785f5bdb1451ece41498fc36070"
+    },
+    {
+      "path": "frontend/src/map-visual-clock.ts",
+      "bytes": 1168,
+      "sha256": "932903aa2d280a1ae3dd8d90c17c28c67f1ae49c67764d4c37cf28de21db3d56"
+    },
+    {
+      "path": "frontend/src/map-visual-clock.test.ts",
+      "bytes": 1658,
+      "sha256": "d966c1e306451f6c7243219345f579c8ff3ab2ba107e25bb65bde1518f95195d"
+    },
+    {
+      "path": "frontend/src/day-night-layer.ts",
+      "bytes": 7687,
+      "sha256": "1b7d20c2a9f50ce5309e5825370c8cc9ed2f3f08ce037ce9d29c115f6716b296"
+    },
+    {
+      "path": "frontend/src/day-night-layer.test.ts",
+      "bytes": 6845,
+      "sha256": "04413ff62fad94d31c15408d0233509044b27bdd64f89123e1f7c0be1a10d6e3"
+    },
+    {
+      "path": "frontend/src/regional-light-layer.ts",
+      "bytes": 12872,
+      "sha256": "81bdc829009c3267c953919bfcf9b8d6919fc8c83f138062119be828c465bae9"
+    },
+    {
+      "path": "frontend/src/regional-light-layer.test.ts",
+      "bytes": 8596,
+      "sha256": "87a9de9b4c4c0e72df28b46c2734a4751ac93210ea5d5b57b932d327c616b618"
+    },
+    {
+      "path": "frontend/src/street-night-layer.ts",
+      "bytes": 11422,
+      "sha256": "2e6ac53831e991843392a1da2d6d522d6cd410502a25cda1f4183f6465663062"
+    },
+    {
+      "path": "frontend/src/street-night-layer.test.ts",
+      "bytes": 6382,
+      "sha256": "27d514cc44275ac3f5f9c396babac7a2f8511dec4b709f12fbba12320d48a3c5"
+    },
+    {
+      "path": "frontend/src/physical-light-mask.ts",
+      "bytes": 6684,
+      "sha256": "28f8700b9eb43bcc98a95e26aef798d13cd6848e9a50b1168aa5c91f2ce3e292"
+    },
+    {
+      "path": "frontend/src/physical-light-mask.test.ts",
+      "bytes": 9659,
+      "sha256": "4c3c4f750a08f843612fa927866feaecdb179718cca1f8e74809ddd780bb1a77"
+    },
+    {
+      "path": "frontend/src/regional-night-light-source.ts",
+      "bytes": 4115,
+      "sha256": "576e7a2f97a701a8d806fe0084c91e57697bd979660c6b7f390751a8ca814a07"
+    },
+    {
+      "path": "frontend/src/regional-night-light-source.test.ts",
+      "bytes": 8680,
+      "sha256": "740ac61feeb503380e19811534d5f7152b02822ef425e448768d2ac137088f8c"
+    },
+    {
+      "path": "frontend/src/city-street-light-geometry.ts",
+      "bytes": 4698,
+      "sha256": "ab9caa5caccbbeae3fa2b78444e5fe7fb851cba1a0c98501b1fb2adaf17c4117"
+    },
+    {
+      "path": "frontend/src/city-street-light-geometry.test.ts",
+      "bytes": 7358,
+      "sha256": "3f51edbc63d3de9f796d2dde5775e94fc5eccc1740f8cac407e4a993972fa604"
+    },
+    {
+      "path": "frontend/src/selected-country-border.ts",
+      "bytes": 3479,
+      "sha256": "91e56feb2e7b3337502ec45d85bc06e6f68aceefd1ad0a5fc45d036af2c5452d"
+    },
+    {
+      "path": "frontend/src/selected-country-border.test.ts",
+      "bytes": 5663,
+      "sha256": "114d96be4c6aa6ba443c97f638a428539fb312d98fe583b5fc9d54d33247a1cd"
+    },
+    {
+      "path": "frontend/src/selected-border-paths.ts",
+      "bytes": 4788,
+      "sha256": "ebfbbfdfa1ccbfc33f11b75e7f014dd3f87607ac21793f738d12e69bd01ad7e9"
+    },
+    {
+      "path": "frontend/src/selected-border-paths.test.ts",
+      "bytes": 2402,
+      "sha256": "e51530e6886202f3aba4e0a128d8615ca845453442b69d7f967748472276bc5a"
+    },
+    {
+      "path": "frontend/src/visual-cycle.ts",
+      "bytes": 3606,
+      "sha256": "3946f39635cba097e9634e2aa7f9be2dc3d1683f6e4d2a3a9b6ef27ef79f063b"
+    },
+    {
+      "path": "frontend/src/visual-cycle.test.ts",
+      "bytes": 13384,
+      "sha256": "ff47b0441711e8769ad75d819fcda9c8471da4ff2f00c0acfa2bc5a2f5fe25a3"
+    },
+    {
+      "path": "frontend/src/map-visual-types.ts",
+      "bytes": 971,
+      "sha256": "534aa9295450c217dbe82365495f0f5f06a10a88b7b778ee1a882931fb7b2e92"
+    },
+    {
+      "path": "frontend/src/world-cloud-layer.ts",
+      "bytes": 10008,
+      "sha256": "3e9b8a7602ce22b635a07045d7c23d55dcf0eaec5100103d90783d088489d6f8"
+    },
+    {
+      "path": "frontend/src/map-balance-style.ts",
+      "bytes": 4951,
+      "sha256": "40659c734a4a5b073ffff1df28104e7bf9da7277d974dede2f9b593d21cd4b65"
+    },
+    {
+      "path": "frontend/src/regional-indicators.ts",
+      "status": "moved-before-checkpoint"
+    }
+  ],
+  "organizationNote": "Phase1 had already rewritten imports to core/native and features/countries. Missing entries were moved by the assigned organizer. The final QA bundle records its own exact source hashes; this checkpoint does not claim byte identity after path rewrites."
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "commons-afg",
+      "flagCode": "afghanistan-emirate",
+      "file": "afghanistan-emirate.svg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_the_Taliban.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
+      "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&prop=imageinfo&titles=File%3AFlag+of+the+Taliban.svg&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata",
+      "metadataFile": "afghanistan-flags/commons-metadata.json",
+      "metadataSha256": "129986d779a66b905d044966644a92cddc9be0734fd7499244a74423a7fcd61a",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Script",
+      "artist": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF\">Original:</div> <div style=\"display:inline-block;padding:3px 0;\"><a href=\"https://en.wikipedia.org/wiki/Taliban\" class=\"extiw\" title=\"w:Taliban\">Taliban</a></div> <div style=\"display:inline-block;padding:0 3px;background-color:#CCF\">Vector: </div> <div style=\"display:inline-block;\"><a href=\"//commons.wikimedia.org/wiki/User:Lexicon\" class=\"mw-redirect\" title=\"User:Lexicon\">Lexicon</a></div>",
+      "version": "2026-03-31T17:04:45Z",
+      "sha1": "fbfe78dee5dbaefbd21b488c0ae0231f3c5e2c9e",
+      "sha256": "fc326ebb964d9a50e31984495d1cf94f810a8af2ecaac5615001358404a389be",
+      "bytes": 37065,
+      "retrievedAt": "2026-10-21",
+      "alt": "Bandeira branca das autoridades de facto do Afeganistão — versão restabelecida em 2021",
+      "note": "Bandeira do Emirado Islâmico/do Talibã, restabelecida em 2021. A tricolor da República Islâmica é versão histórica ainda usada por representações diplomáticas, com uso documentado em Canberra em 2025. Identificar a versão não estabelece reconhecimento diplomático.",
+      "contextSources": [
+        "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
+        "https://www.afghanembassy.au/events/commemoration-of-the-106th-anniversary-of-afghanistans-restoration-of-independence-in-canberra/"
+      ]
+    }
+  ]
+}

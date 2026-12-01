@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "assetId": "minister-portraits-v1",
+  "generatedAt": "2026-10-22T19:36:21.797Z",
+  "timezone": "America/Sao_Paulo",
+  "method": "OpenAI built-in image_gen tool",
+  "aiGenerated": true,
+  "fictional": true,
+  "realPersonReference": false,
+  "originalGeneratedFile": "C:/Users/lucas/.codex/generated_images/01a160da-f79b-7b33-8430-355f46f6b081/exec-50975f05-6fa4-402e-84d0-5d993c391fe8.png",
+  "finalFile": "assets/art/ministers/minister-portraits-v1.png",
+  "sha256": "a34bbb21fd5c62eb2046e71bcd174d3c9b765c753e14f39b9730b457e089cc90",
+  "bytes": 2426679,
+  "imageWidth": 1254,
+  "imageHeight": 1254,
+  "transformations": "None. Byte-for-byte copy of the generated PNG; no bitmap crop, retouch, resize or repaint.",
+  "promptFile": "minister-portraits-v1-prompt.txt",
+  "prompt": "Use case: stylized-concept.\nAsset type: production portrait sprite atlas for the offline political strategy game Atlas of Influence.\nCreate ONE SQUARE image consisting of EXACTLY SIXTEEN fictional adult cabinet-candidate portraits in an EXACT 4-column by 4-row equal-cell grid. Request 2048 by 2048 pixels if supported. All sixteen square tiles fill the entire canvas edge to edge, no outer margin, no gutters, no frames, no divider lines, no labels, no writing. Each cell is an independent centered head-and-shoulders portrait with identical head scale and matching framing: hair fully inside the top 12–70 percent of the cell, face centered, shoulders visible in the bottom area, eyes around 43 percent height. Keep every subject completely within their own cell. Uniform opaque deep desaturated teal mineral background in every cell.\nMedium: refined hand-painted pixel art portraits with deliberate crisp pixel clusters, sophisticated restrained shading, excellent facial readability at small thumbnail size, subtle mineral texture, sober contemporary formal clothing. Palette fits a dark navy/teal strategy-game interface with warm bone highlights and muted earth tones. Warm soft key light from upper left, quiet neutral dignified expressions, looking toward camera. Human proportions, not caricatures, no oversized heads, no anime, no neon, no glossy 3D.\nAll people are invented, unrelated distinct facial identities, NO recognizable real politicians or celebrities.\nRow 1 left to right: (1) middle-aged dark-skinned woman with short close natural curls, charcoal suit and cream blouse; (2) older light-skinned man with neat silver side-part hair and clean-shaven face, slate suit; (3) East Asian woman in her forties with straight black bob, dark jacket; (4) South Asian man in his fifties with a trimmed salt-and-pepper beard, navy suit.\nRow 2: (5) Latina woman in her forties with shoulder-length wavy chestnut hair, muted burgundy jacket; (6) middle-aged Black man with bald head and thin metal glasses, dark formal suit; (7) older light-skinned woman with short silver hair and navy jacket; (8) East Asian man in his thirties with neatly styled black hair and dark green jacket.\nRow 3: (9) brown-skinned man in his forties with short curly dark hair and clean-shaven face, charcoal suit; (10) Southeast Asian woman in her fifties with dark shoulder-length hair, navy blazer; (11) light-skinned man in his forties with auburn hair and short beard, gray suit; (12) Middle Eastern woman in her fifties with dark wavy hair and warm brown blazer.\nRow 4: (13) older Black woman with gray locs tied back, deep blue jacket; (14) older light-skinned man with thinning white hair and neatly trimmed mustache, navy suit; (15) brown-skinned woman in her thirties with a neat dark bun, muted olive jacket; (16) older East Asian man with salt-and-pepper hair and rectangular spectacles, charcoal suit.\nOnly these sixteen portraits. No flags, emblems, badges, symbols, jewelry slogans, names, titles, text, watermarks, scenery, duplicates or extra people. Exact straight evenly spaced four-by-four alignment is essential for software atlas slicing. Opaque background.\n",
+  "license": "Original generated project asset. A distribution license for the project has not yet been selected.",
+  "visualInspection": {
+    "portraitCount": 16,
+    "grid": "4x4",
+    "allAdult": true,
+    "noText": true,
+    "noFramesOrGutters": true,
+    "noRecognizableRealLeaderIntended": true,
+    "style": "Refined pixel painting, sober formal clothing, teal mineral background"
+  },
+  "limitations": [
+    "Fictional cast illustration, not evidence about real officials or candidates.",
+    "Names, appointment rules and consequences belong to the simulation/UI owners."
+  ]
+}

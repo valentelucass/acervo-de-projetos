@@ -1,0 +1,200 @@
+{
+  "frozenAt": "2026-10-22T02:33:51.285Z",
+  "scope": "Vector physical authority and local material; native integration reserved for Central",
+  "validation": {
+    "vitest": {
+      "files": 22,
+      "passed": 223
+    },
+    "eslintExit": 0,
+    "typescriptBuildCheckExit": 0,
+    "assets": {
+      "verifiedEntries": 312,
+      "deployedCopies": 269,
+      "verifiedFiles": 726
+    },
+    "renderer": {
+      "paletteCaptures": 8,
+      "geometryCapturesBeforePalette": 50,
+      "warmCaseCaptures": 3,
+      "errors": 0,
+      "failedRequests": 0,
+      "bindGroupWarnings": 4,
+      "desertFinalCaptures": 1,
+      "desertFinalErrors": 0,
+      "desertFinalWarnings": 0,
+      "saoPauloFinalCaptures": 1,
+      "saoPauloFinalErrors": 0,
+      "saoPauloFinalWarnings": 0
+    }
+  },
+  "sources": {
+    "frontend/src/map-view.tsx": {
+      "bytes": 42281,
+      "sha256": "897f6901d3518debaf0d42c29f9fd10c7cd4ceecb8a873f52f129508b3fae96f"
+    },
+    "frontend/src/pixel-city-layer.ts": {
+      "bytes": 13159,
+      "sha256": "11d483785405ac58d8daca870047df0204e998c2ba422a1fb1ab9ea311b336e2"
+    },
+    "frontend/src/pixel-city-layer.test.ts": {
+      "bytes": 14774,
+      "sha256": "4cd4272f20d81401704ef8fec52badaddbe519f133d94e7021b1810c5a7a500c"
+    },
+    "frontend/src/pixel-world-layer.ts": {
+      "bytes": 7196,
+      "sha256": "767b8434ebdadc899a6c72799fc4d1c594b69c4b04a7a2629808a5153413abd2"
+    },
+    "frontend/src/urban-smoke-layer.ts": {
+      "bytes": 3235,
+      "sha256": "8672fe11b11b16a5943c1b91ae85cc65cce3eb7c7bd71db7d2a0f195945d6950"
+    },
+    "frontend/src/urban-ground-layer.ts": {
+      "bytes": 31633,
+      "sha256": "8e890b666c1df4fe29435dee00d2d70ae11be6789c7647fb9871383d043c87da"
+    },
+    "frontend/src/urban-ground-layer.test.ts": {
+      "bytes": 9303,
+      "sha256": "7ef2175da41ff99e99f62ec1526f76537c0c0b9d701ce523ef1cc3bc739f9241"
+    },
+    "frontend/src/urban-ground-geometry.ts": {
+      "bytes": 9369,
+      "sha256": "320eb5f622d88dccfd0d83be484ecf88fdf5ee3229f16c154705da284c330394"
+    },
+    "frontend/src/urban-ground-geometry.test.ts": {
+      "bytes": 12137,
+      "sha256": "7fdd4a0e0eb2227c3dd6b202332b4677f2f9459f73bc28360cc96fc8d49d250b"
+    },
+    "frontend/src/terrain-land-palette.ts": {
+      "bytes": 4794,
+      "sha256": "56f322aaa07d408c5a924f0bbda27f81694f0700e453525a0323f59dc7542d7f"
+    },
+    "frontend/src/terrain-land-palette.test.ts": {
+      "bytes": 4019,
+      "sha256": "d2ab3b5291aea915f208bfedb38f0272df2fa8b9f5d0a6c8ea614f6fdd189dda"
+    },
+    "frontend/src/coastal-sample-layer.ts": {
+      "bytes": 42582,
+      "sha256": "37c7ed482d530eda3b01bb2f79707abf792b4c865dbcb4932942309fa2fa0d86"
+    },
+    "frontend/src/coastal-sample-layer.test.ts": {
+      "bytes": 33668,
+      "sha256": "3590523629025c302b681a79cd9414382aa00fe160711b20505ae01447c52dc4"
+    },
+    "frontend/src/physical-geography.ts": {
+      "bytes": 7506,
+      "sha256": "c5c959f652e11964e7a7f0514565fbba61604c9e24b802b6c55db347c8eb6fdc"
+    },
+    "frontend/src/physical-geography.test.ts": {
+      "bytes": 5432,
+      "sha256": "9168b907ad7ac6d3faf604530b68b6f1c6a9bc2e1db1f9f79785ffb60502b0a3"
+    },
+    "frontend/src/physical-geography-regional.test.ts": {
+      "bytes": 4675,
+      "sha256": "2915276125d064c906b799b6ec199b4d430b4d6ca0dd655ff8b8c38a8f34cf01"
+    },
+    "tools/prepare-physical-geography.mjs": {
+      "bytes": 5855,
+      "sha256": "3f8bb6f3d731aab202573f91b91eb0c5bedf3afde882e6d521c51602b8b55159"
+    },
+    "tools/prepare-physical-geography-regional.mjs": {
+      "bytes": 7964,
+      "sha256": "982a8702781647150b5f404633ffd880a939f546faf6fe843c13ac467dc4e8ea"
+    },
+    "assets/manifest.json": {
+      "bytes": 349116,
+      "sha256": "af843abf1bc8578df5fd01fbfb1621fdd9f7cec47b4df46c26c135348eb628fc"
+    },
+    "frontend/public/maps/physical-water.json": {
+      "bytes": 3983447,
+      "sha256": "57e64bf971e4c4b87cad743fc5796cf7c237dd5372d9f9b19799dac921b4adc3"
+    },
+    "frontend/public/maps/physical-water-regional.json": {
+      "bytes": 1491791,
+      "sha256": "0f0f29540a5d754010e0258186a6143043b4893e8698ceea0cca15b7a107b68d"
+    },
+    "frontend/public/maps/physical-rivers.json": {
+      "bytes": 6050875,
+      "sha256": "fbabf348b20a127a56934d7455c113441fc031f5db8e81e25bdbdca8f55f359d"
+    },
+    "frontend/public/maps/world-detail.json": {
+      "bytes": 12443634,
+      "sha256": "1c9887bc528d0cb4a663bfe82f0d507a1d18d737d71c73efb2fbe935fc458e98"
+    },
+    "frontend/public/art/ocean-water-v1.png": {
+      "bytes": 1802498,
+      "sha256": "24a8394cd8773854d5fe0328819f2fd98f6af5b5d39bda36495e7f36dfdad775"
+    }
+  },
+  "evidence": {
+    "qa-palette-taubate-256-cold.png": {
+      "bytes": 722466,
+      "sha256": "7df31245e9eabf19d0824c1d75250064ab4a4cb9e7db32897a52e991012413ba"
+    },
+    "qa-palette-taubate-256-return.png": {
+      "bytes": 722466,
+      "sha256": "7df31245e9eabf19d0824c1d75250064ab4a4cb9e7db32897a52e991012413ba"
+    },
+    "qa-palette-transition-mid-192-cold.png": {
+      "bytes": 1043593,
+      "sha256": "ee2794d3ba6daa8581c4f08b4c3f1f7810e588adbc013ae7ecbf9babd9794137"
+    },
+    "qa-palette-santos-192-cold.png": {
+      "bytes": 1423527,
+      "sha256": "214ca698a2696de76628c85d566064c3235580188eba78517142843e735fbe1d"
+    },
+    "qa-palette-belem-192-cold.png": {
+      "bytes": 450894,
+      "sha256": "0c47d75d50c4ef2f40d2eaf7d7ccdfa223e6010ecb236873202a82b42ebc3461"
+    },
+    "qa-palette-sahara-192-cold.png": {
+      "bytes": 185044,
+      "sha256": "9be2d1f224c1a2b60780de5d9bcc0cd9f8207bee3ceb759dd2da009c86ead2c1"
+    },
+    "qa-palette-greenland-192-cold.png": {
+      "bytes": 116891,
+      "sha256": "35d6bdafcb2a19253e8846918aff4bd4972580700a6b0b0bebcd987ba6523eb0"
+    },
+    "qa-palette-havana-192-cold.png": {
+      "bytes": 356091,
+      "sha256": "24b57a8a04ae3c69bc2731bea03549dd5a7026b5acee67699ee7ad57d96e9828"
+    },
+    "qa-renderer-summary.json": {
+      "bytes": 7391,
+      "sha256": "ee2fc99cc0437cb27766bd25230caeda6dd5aae133b039addd12e3f1249f97da"
+    },
+    "qa-renderer-results-palette.json": {
+      "bytes": 346652,
+      "sha256": "0a1e6c283c33f59466be22805952cbc50ba24a07be48a23cdef9788663633671"
+    },
+    "qa-renderer-analysis-palette.json": {
+      "bytes": 7910,
+      "sha256": "2efbc88db13227251f9f76854ccc5eb2feb3b95c701ea71b7186823abe881d5a"
+    },
+    "qa-renderer-analysis-warm.json": {
+      "bytes": 3533,
+      "sha256": "4f4d5b73a404e08d9e2129dc26d98f2484b6d4ea2c4cb6316158a42f4657ad20"
+    },
+    "qa-reference-audit.md": {
+      "bytes": 9031,
+      "sha256": "21610c0ee2d38d73f54daade2aa0037b7c6c2d278e030accbdf78757c7875a69"
+    },
+    "qa-desert-sahara-192-final.png": {
+      "bytes": 182466,
+      "sha256": "02d364a495b0b5eaea207ad50e7ec8b8215b069f036cb2c0d62d1a30396c15df"
+    },
+    "qa-renderer-results-desert.json": {
+      "bytes": 52611,
+      "sha256": "227165698057ff8229c8020f33cbcde840ee1aed4c9bb895b279139bb53768ac"
+    },
+    "qa-palette-sao-paulo-192-final.png": {
+      "bytes": 1424121,
+      "sha256": "be1827e52bfcbe716ea5821d54aebfa4debf685dea5d1040ecc77b59567ffbc0"
+    },
+    "qa-renderer-results-sao-paulo.json": {
+      "bytes": 53637,
+      "sha256": "00234256d3eb0e4267b244952a00935914eb1210611cf35f273f93f68dca7869"
+    }
+  },
+  "evidenceUpdatedAt": "2026-10-22T02:37:15.541Z"
+}

@@ -1,0 +1,15 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {"major": 3, "minor": 25, "patch": 0},
+  "configurePresets": [
+    {"name": "headless-debug", "generator": "Ninja", "binaryDir": "${sourceDir}/build/headless-debug", "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "ATLAS_BUILD_DESKTOP": "OFF", "BUILD_TESTING": "ON"}},
+    {"name": "desktop-debug", "inherits": "headless-debug", "binaryDir": "${sourceDir}/build/desktop-debug", "cacheVariables": {"ATLAS_BUILD_DESKTOP": "ON"}},
+    {"name": "desktop-release", "inherits": "desktop-debug", "binaryDir": "${sourceDir}/build/desktop-release", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}}
+  ],
+  "buildPresets": [
+    {"name": "headless-debug", "configurePreset": "headless-debug"},
+    {"name": "desktop-debug", "configurePreset": "desktop-debug"},
+    {"name": "desktop-release", "configurePreset": "desktop-release"}
+  ],
+  "testPresets": [{"name": "headless-debug", "configurePreset": "headless-debug", "output": {"outputOnFailure": true}}]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "atlas-music-elementary-scott-buckley",
+      "title": "Elementary",
+      "artist": "Scott Buckley",
+      "year": 2017,
+      "published": "2017-07-24",
+      "file": "elementary-scott-buckley.mp3",
+      "bytes": 5472312,
+      "sha256": "4fbdcb27a1412782f6422d1bf6f3544cf88d751c35387daf4b44dff50856cae4",
+      "sourcePage": "https://www.scottbuckley.com.au/library/elementary/",
+      "sourceFile": "https://www.scottbuckley.com.au/library/wp-content/uploads/2017/07/sb_elementary.mp3",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licensingSource": "https://www.scottbuckley.com.au/library/using-this-music/",
+      "retrieved": "2026-10-22",
+      "format": "MPEG-1 Layer III",
+      "sampleRates": [
+        44100
+      ],
+      "channels": [
+        2
+      ],
+      "bitratesKbps": [
+        320
+      ],
+      "mpegFrames": 5236,
+      "audioOffsetBytes": 1228,
+      "encodedDurationSeconds": 136.777143,
+      "credit": "'Elementary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "transform": "None. Byte-identical official MP3; runtime only applies gain and endpoint fades.",
+      "limitations": [
+        "Duration measured from MPEG frame headers, includes codec padding.",
+        "Native WebView2 decoder, listening balance and artistic fit require human audition."
+      ]
+    }
+  ]
+}

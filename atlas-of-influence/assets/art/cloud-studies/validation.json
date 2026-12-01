@@ -1,0 +1,74 @@
+{
+  "current_integration": {
+    "date": "2026-10-21",
+    "authorization": "Lucas pediu aplicar os quatro estilos e mesmo sentido de vento para todos.",
+    "implemented": true,
+    "visual_runtime_qa": false,
+    "runtime_index": "assets/art/cloud-studies/cloud-styles-v1.json",
+    "runtime_index_sha256": "5f5bee1bb2b56d828632ca825c7fa078ebe17dff4ca68ea4cf0cd0b72c7f9078",
+    "published_directory": "frontend/public/art/clouds",
+    "variants": 4,
+    "shared_textures": 4,
+    "total_sprite_limit_including_seam_copies": 24,
+    "wind_direction": "leste (+x), latitude fixa",
+    "degrees_per_visual_second": {
+      "macro": 0.15,
+      "regional": 0.03,
+      "local": 0.006
+    },
+    "cloud_v1_preserved": true,
+    "global_manifest_changed": false,
+    "new_art_generated": false,
+    "tests": {
+      "targeted": 15,
+      "files": 2,
+      "lint": "passed",
+      "strict_target_typecheck": "passed"
+    },
+    "assets": {
+      "verified_files": 714,
+      "verified_entries": 303,
+      "deployed_copies": 266,
+      "provenance_only": 2
+    },
+    "evidence": "docs/evidence/cloud-motion-revision.md",
+    "limits": [
+      "QA visual/host/build integral não executados nesta revisão",
+      "segundos visuais podem avançar abaixo do relógio real sob baixa cadência",
+      "quatro estilos no campo não garantem todos em cada viewport"
+    ]
+  },
+  "original_study_validation": {
+    "date": "2026-10-21",
+    "timezone": "America/Sao_Paulo",
+    "local_study": {
+      "original_png_count": 6,
+      "selected_png_count": 4,
+      "byte_identical_to_generator": true,
+      "decoded_RGBA_and_true_alpha": true,
+      "visual_static_review": "painel inspecionado pelo autor e por uma revisão independente somente leitura; quatro opções distinguíveis a 140 px; sem retângulo/quadriculado/halo amplo perceptível no fundo usado"
+    },
+    "project_asset_verifier": {
+      "command": "node tools/verify-assets.mjs",
+      "exit_code": 0,
+      "verifiedFiles": 704,
+      "verifiedAssets": 298,
+      "deployedCopies": 261,
+      "provenanceOnlyEntries": 2,
+      "scope": "confere assets já registrados no manifesto; os novos estudos não foram registrados nem publicados, e tiveram verificação local separada"
+    },
+    "protected_references": {
+      "concept_sha256": "524b0939770a56086976b805959abe80947e4c86d835a87cc7d01b720d1c120b",
+      "active_cloud_sha256": "f09e9e49f35e7e4b87aa6a1c44094ef8bfadfba250d8a2d4d80973db8109e6bb",
+      "match_preexisting_documented_hashes": true
+    },
+    "not_performed": [
+      "integração/runtime",
+      "abertura da janela nativa",
+      "smoke desktop",
+      "zoom, vento, LOD ou antimeridiano com as alternativas",
+      "benchmark de tempo de quadro, FPS, RAM ou VRAM",
+      "build/CTest/Vitest/lint: sem mudança em código/interface nesta entrega"
+    ]
+  }
+}

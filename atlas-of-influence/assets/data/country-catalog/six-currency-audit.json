@@ -1,0 +1,3196 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "six-currencies",
+  "ibgeSourceId": "ibge-countries",
+  "generatedAt": "2026-10-22T01:52:30.850Z",
+  "sixPublicationDate": "2026-09-17",
+  "sixSnapshotSha256": "33139b438657d1cee116ba737807ea71d19d6de4b90f799a09c56f0cc6a1b0ff",
+  "ibgeSnapshotSha256": "8c77fb7e3c005f3afee1486fd7b02ca7ac990c54add14ed3526cc96d0e96b220",
+  "method": [
+    "Interpretar CcyNtry da List One; extrair CtryNm, Ccy e IsFund; não inferir uso por país só pela existência global de um código.",
+    "Correspondência por nome inglês IBGE após NFD/remoção de diacríticos/caixa/espaços; 26 aliases ISO alpha-3→nome SIX são explícitos e exigem igualdade exata ao XML.",
+    "Comparar conjuntos de códigos ordenados, excluindo IsFund=true. Unidades de fundos não são moedas comuns do perfil.",
+    "Guardar somente divergências em currency-overrides.json, indexadas pelo código ADM0 do mapa; raw IBGE e XML não são alterados."
+  ],
+  "countryAliases": {
+    "ARE": "UNITED ARAB EMIRATES (THE)",
+    "BOL": "BOLIVIA (PLURINATIONAL STATE OF)",
+    "BHS": "BAHAMAS (THE)",
+    "COD": "CONGO (THE DEMOCRATIC REPUBLIC OF THE)",
+    "CAF": "CENTRAL AFRICAN REPUBLIC (THE)",
+    "COG": "CONGO (THE)",
+    "DOM": "DOMINICAN REPUBLIC (THE)",
+    "FSM": "MICRONESIA (FEDERATED STATES OF)",
+    "GBR": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)",
+    "GMB": "GAMBIA (THE)",
+    "IRN": "IRAN (ISLAMIC REPUBLIC OF)",
+    "COM": "COMOROS (THE)",
+    "PRK": "KOREA (THE DEMOCRATIC PEOPLE’S REPUBLIC OF)",
+    "KOR": "KOREA (THE REPUBLIC OF)",
+    "LAO": "LAO PEOPLE’S DEMOCRATIC REPUBLIC (THE)",
+    "MDA": "MOLDOVA (THE REPUBLIC OF)",
+    "MHL": "MARSHALL ISLANDS (THE)",
+    "NER": "NIGER (THE)",
+    "NLD": "NETHERLANDS (THE)",
+    "PHL": "PHILIPPINES (THE)",
+    "RUS": "RUSSIAN FEDERATION (THE)",
+    "SDN": "SUDAN (THE)",
+    "TUR": "TÜRKİYE",
+    "TZA": "TANZANIA, UNITED REPUBLIC OF",
+    "USA": "UNITED STATES OF AMERICA (THE)",
+    "VEN": "VENEZUELA (BOLIVARIAN REPUBLIC OF)"
+  },
+  "counts": {
+    "sixEntries": 280,
+    "uniqueActiveCodes": 178,
+    "ibgeCountries": 193,
+    "matchedCountries": 193,
+    "explicitAliases": 26,
+    "differentCountryAssociations": 12,
+    "inactiveIbgeCodes": 5
+  },
+  "inactiveInListOne": [
+    {
+      "iso3": "BGR",
+      "mapCode": "BGR",
+      "code": "BGN"
+    },
+    {
+      "iso3": "CUB",
+      "mapCode": "CUB",
+      "code": "CUC"
+    },
+    {
+      "iso3": "HRV",
+      "mapCode": "HRV",
+      "code": "HRK"
+    },
+    {
+      "iso3": "SLE",
+      "mapCode": "SLE",
+      "code": "SLL"
+    },
+    {
+      "iso3": "ZWE",
+      "mapCode": "ZWE",
+      "code": "ZWL"
+    }
+  ],
+  "differences": [
+    {
+      "iso3": "BGR",
+      "mapCode": "BGR",
+      "ibgeNameEnglish": "Bulgaria",
+      "sixEntity": "BULGARIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BGN"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CAF",
+      "mapCode": "CAF",
+      "ibgeNameEnglish": "Central African Republic",
+      "sixEntity": "CENTRAL AFRICAN REPUBLIC (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "COG",
+      "mapCode": "COG",
+      "ibgeNameEnglish": "Congo",
+      "sixEntity": "CONGO (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CMR",
+      "mapCode": "CMR",
+      "ibgeNameEnglish": "Cameroon",
+      "sixEntity": "CAMEROON",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CUB",
+      "mapCode": "CUB",
+      "ibgeNameEnglish": "Cuba",
+      "sixEntity": "CUBA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CUC",
+        "CUP"
+      ],
+      "sixCurrencyCodes": [
+        "CUP"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "GAB",
+      "mapCode": "GAB",
+      "ibgeNameEnglish": "Gabon",
+      "sixEntity": "GABON",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "GNQ",
+      "mapCode": "GNQ",
+      "ibgeNameEnglish": "Equatorial Guinea",
+      "sixEntity": "EQUATORIAL GUINEA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "HRV",
+      "mapCode": "HRV",
+      "ibgeNameEnglish": "Croatia",
+      "sixEntity": "CROATIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "HRK"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "SLE",
+      "mapCode": "SLE",
+      "ibgeNameEnglish": "Sierra Leone",
+      "sixEntity": "SIERRA LEONE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SLL"
+      ],
+      "sixCurrencyCodes": [
+        "SLE"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "TCD",
+      "mapCode": "TCD",
+      "ibgeNameEnglish": "Chad",
+      "sixEntity": "CHAD",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "VEN",
+      "mapCode": "VEN",
+      "ibgeNameEnglish": "Venezuela",
+      "sixEntity": "VENEZUELA (BOLIVARIAN REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "VES"
+      ],
+      "sixCurrencyCodes": [
+        "VED",
+        "VES"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "ZWE",
+      "mapCode": "ZWE",
+      "ibgeNameEnglish": "Zimbabwe",
+      "sixEntity": "ZIMBABWE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ZWL"
+      ],
+      "sixCurrencyCodes": [
+        "ZWG"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    }
+  ],
+  "countryMappings": [
+    {
+      "iso3": "AND",
+      "mapCode": "AND",
+      "ibgeNameEnglish": "Andorra",
+      "sixEntity": "ANDORRA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ARE",
+      "mapCode": "ARE",
+      "ibgeNameEnglish": "United Arab Emirates",
+      "sixEntity": "UNITED ARAB EMIRATES (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "AED"
+      ],
+      "sixCurrencyCodes": [
+        "AED"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "AFG",
+      "mapCode": "AFG",
+      "ibgeNameEnglish": "Afghanistan",
+      "sixEntity": "AFGHANISTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AFN"
+      ],
+      "sixCurrencyCodes": [
+        "AFN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ATG",
+      "mapCode": "ATG",
+      "ibgeNameEnglish": "Antigua and Barbuda",
+      "sixEntity": "ANTIGUA AND BARBUDA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ALB",
+      "mapCode": "ALB",
+      "ibgeNameEnglish": "Albania",
+      "sixEntity": "ALBANIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ALL"
+      ],
+      "sixCurrencyCodes": [
+        "ALL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ARM",
+      "mapCode": "ARM",
+      "ibgeNameEnglish": "Armenia",
+      "sixEntity": "ARMENIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AMD"
+      ],
+      "sixCurrencyCodes": [
+        "AMD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "AGO",
+      "mapCode": "AGO",
+      "ibgeNameEnglish": "Angola",
+      "sixEntity": "ANGOLA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AOA"
+      ],
+      "sixCurrencyCodes": [
+        "AOA"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ARG",
+      "mapCode": "ARG",
+      "ibgeNameEnglish": "Argentina",
+      "sixEntity": "ARGENTINA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ARS"
+      ],
+      "sixCurrencyCodes": [
+        "ARS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "AUT",
+      "mapCode": "AUT",
+      "ibgeNameEnglish": "Austria",
+      "sixEntity": "AUSTRIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "AUS",
+      "mapCode": "AUS",
+      "ibgeNameEnglish": "Australia",
+      "sixEntity": "AUSTRALIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AUD"
+      ],
+      "sixCurrencyCodes": [
+        "AUD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "AZE",
+      "mapCode": "AZE",
+      "ibgeNameEnglish": "Azerbaijan",
+      "sixEntity": "AZERBAIJAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AZN"
+      ],
+      "sixCurrencyCodes": [
+        "AZN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BIH",
+      "mapCode": "BIH",
+      "ibgeNameEnglish": "Bosnia and Herzegovina",
+      "sixEntity": "BOSNIA AND HERZEGOVINA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BAM"
+      ],
+      "sixCurrencyCodes": [
+        "BAM"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BRB",
+      "mapCode": "BRB",
+      "ibgeNameEnglish": "Barbados",
+      "sixEntity": "BARBADOS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BBD"
+      ],
+      "sixCurrencyCodes": [
+        "BBD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BGD",
+      "mapCode": "BGD",
+      "ibgeNameEnglish": "Bangladesh",
+      "sixEntity": "BANGLADESH",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BDT"
+      ],
+      "sixCurrencyCodes": [
+        "BDT"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BEL",
+      "mapCode": "BEL",
+      "ibgeNameEnglish": "Belgium",
+      "sixEntity": "BELGIUM",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BFA",
+      "mapCode": "BFA",
+      "ibgeNameEnglish": "Burkina Faso",
+      "sixEntity": "BURKINA FASO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BGR",
+      "mapCode": "BGR",
+      "ibgeNameEnglish": "Bulgaria",
+      "sixEntity": "BULGARIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BGN"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "BHR",
+      "mapCode": "BHR",
+      "ibgeNameEnglish": "Bahrain",
+      "sixEntity": "BAHRAIN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BHD"
+      ],
+      "sixCurrencyCodes": [
+        "BHD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BDI",
+      "mapCode": "BDI",
+      "ibgeNameEnglish": "Burundi",
+      "sixEntity": "BURUNDI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BIF"
+      ],
+      "sixCurrencyCodes": [
+        "BIF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BEN",
+      "mapCode": "BEN",
+      "ibgeNameEnglish": "Benin",
+      "sixEntity": "BENIN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BRN",
+      "mapCode": "BRN",
+      "ibgeNameEnglish": "Brunei Darussalam",
+      "sixEntity": "BRUNEI DARUSSALAM",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BND"
+      ],
+      "sixCurrencyCodes": [
+        "BND"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BOL",
+      "mapCode": "BOL",
+      "ibgeNameEnglish": "Bolivia",
+      "sixEntity": "BOLIVIA (PLURINATIONAL STATE OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "BOB"
+      ],
+      "sixCurrencyCodes": [
+        "BOB"
+      ],
+      "excludedFundCodes": [
+        "BOV"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "BRA",
+      "mapCode": "BRA",
+      "ibgeNameEnglish": "Brazil",
+      "sixEntity": "BRAZIL",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BRL"
+      ],
+      "sixCurrencyCodes": [
+        "BRL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BHS",
+      "mapCode": "BHS",
+      "ibgeNameEnglish": "Bahamas",
+      "sixEntity": "BAHAMAS (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "BSD"
+      ],
+      "sixCurrencyCodes": [
+        "BSD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BTN",
+      "mapCode": "BTN",
+      "ibgeNameEnglish": "Bhutan",
+      "sixEntity": "BHUTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BTN",
+        "INR"
+      ],
+      "sixCurrencyCodes": [
+        "BTN",
+        "INR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BWA",
+      "mapCode": "BWA",
+      "ibgeNameEnglish": "Botswana",
+      "sixEntity": "BOTSWANA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BWP"
+      ],
+      "sixCurrencyCodes": [
+        "BWP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BLR",
+      "mapCode": "BLR",
+      "ibgeNameEnglish": "Belarus",
+      "sixEntity": "BELARUS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BYN"
+      ],
+      "sixCurrencyCodes": [
+        "BYN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "BLZ",
+      "mapCode": "BLZ",
+      "ibgeNameEnglish": "Belize",
+      "sixEntity": "BELIZE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "BZD"
+      ],
+      "sixCurrencyCodes": [
+        "BZD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CAN",
+      "mapCode": "CAN",
+      "ibgeNameEnglish": "Canada",
+      "sixEntity": "CANADA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CAD"
+      ],
+      "sixCurrencyCodes": [
+        "CAD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "COD",
+      "mapCode": "COD",
+      "ibgeNameEnglish": "Democratic Republic of the Congo",
+      "sixEntity": "CONGO (THE DEMOCRATIC REPUBLIC OF THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "CDF"
+      ],
+      "sixCurrencyCodes": [
+        "CDF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CAF",
+      "mapCode": "CAF",
+      "ibgeNameEnglish": "Central African Republic",
+      "sixEntity": "CENTRAL AFRICAN REPUBLIC (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "COG",
+      "mapCode": "COG",
+      "ibgeNameEnglish": "Congo",
+      "sixEntity": "CONGO (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CHE",
+      "mapCode": "CHE",
+      "ibgeNameEnglish": "Switzerland",
+      "sixEntity": "SWITZERLAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CHF"
+      ],
+      "sixCurrencyCodes": [
+        "CHF"
+      ],
+      "excludedFundCodes": [
+        "CHE",
+        "CHW"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "CIV",
+      "mapCode": "CIV",
+      "ibgeNameEnglish": "Côte d'Ivoire",
+      "sixEntity": "CÔTE D'IVOIRE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CHL",
+      "mapCode": "CHL",
+      "ibgeNameEnglish": "Chile",
+      "sixEntity": "CHILE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CLP"
+      ],
+      "sixCurrencyCodes": [
+        "CLP"
+      ],
+      "excludedFundCodes": [
+        "CLF"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "CMR",
+      "mapCode": "CMR",
+      "ibgeNameEnglish": "Cameroon",
+      "sixEntity": "CAMEROON",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CHN",
+      "mapCode": "CHN",
+      "ibgeNameEnglish": "China",
+      "sixEntity": "CHINA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CNY"
+      ],
+      "sixCurrencyCodes": [
+        "CNY"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "COL",
+      "mapCode": "COL",
+      "ibgeNameEnglish": "Colombia",
+      "sixEntity": "COLOMBIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "COP"
+      ],
+      "sixCurrencyCodes": [
+        "COP"
+      ],
+      "excludedFundCodes": [
+        "COU"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "CRI",
+      "mapCode": "CRI",
+      "ibgeNameEnglish": "Costa Rica",
+      "sixEntity": "COSTA RICA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CRC"
+      ],
+      "sixCurrencyCodes": [
+        "CRC"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CUB",
+      "mapCode": "CUB",
+      "ibgeNameEnglish": "Cuba",
+      "sixEntity": "CUBA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CUC",
+        "CUP"
+      ],
+      "sixCurrencyCodes": [
+        "CUP"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "CPV",
+      "mapCode": "CPV",
+      "ibgeNameEnglish": "Cabo Verde",
+      "sixEntity": "CABO VERDE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CVE"
+      ],
+      "sixCurrencyCodes": [
+        "CVE"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CYP",
+      "mapCode": "CYP",
+      "ibgeNameEnglish": "Cyprus",
+      "sixEntity": "CYPRUS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "CZE",
+      "mapCode": "CZE",
+      "ibgeNameEnglish": "Czechia",
+      "sixEntity": "CZECHIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CZK"
+      ],
+      "sixCurrencyCodes": [
+        "CZK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DEU",
+      "mapCode": "DEU",
+      "ibgeNameEnglish": "Germany",
+      "sixEntity": "GERMANY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DJI",
+      "mapCode": "DJI",
+      "ibgeNameEnglish": "Djibouti",
+      "sixEntity": "DJIBOUTI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "DJF"
+      ],
+      "sixCurrencyCodes": [
+        "DJF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DNK",
+      "mapCode": "DNK",
+      "ibgeNameEnglish": "Denmark",
+      "sixEntity": "DENMARK",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "DKK"
+      ],
+      "sixCurrencyCodes": [
+        "DKK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DMA",
+      "mapCode": "DMA",
+      "ibgeNameEnglish": "Dominica",
+      "sixEntity": "DOMINICA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DOM",
+      "mapCode": "DOM",
+      "ibgeNameEnglish": "Dominican Republic",
+      "sixEntity": "DOMINICAN REPUBLIC (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "DOP"
+      ],
+      "sixCurrencyCodes": [
+        "DOP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "DZA",
+      "mapCode": "DZA",
+      "ibgeNameEnglish": "Algeria",
+      "sixEntity": "ALGERIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "DZD"
+      ],
+      "sixCurrencyCodes": [
+        "DZD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ECU",
+      "mapCode": "ECU",
+      "ibgeNameEnglish": "Ecuador",
+      "sixEntity": "ECUADOR",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "EST",
+      "mapCode": "EST",
+      "ibgeNameEnglish": "Estonia",
+      "sixEntity": "ESTONIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "EGY",
+      "mapCode": "EGY",
+      "ibgeNameEnglish": "Egypt",
+      "sixEntity": "EGYPT",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EGP"
+      ],
+      "sixCurrencyCodes": [
+        "EGP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ERI",
+      "mapCode": "ERI",
+      "ibgeNameEnglish": "Eritrea",
+      "sixEntity": "ERITREA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ERN"
+      ],
+      "sixCurrencyCodes": [
+        "ERN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ESP",
+      "mapCode": "ESP",
+      "ibgeNameEnglish": "Spain",
+      "sixEntity": "SPAIN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ETH",
+      "mapCode": "ETH",
+      "ibgeNameEnglish": "Ethiopia",
+      "sixEntity": "ETHIOPIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ETB"
+      ],
+      "sixCurrencyCodes": [
+        "ETB"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "FIN",
+      "mapCode": "FIN",
+      "ibgeNameEnglish": "Finland",
+      "sixEntity": "FINLAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "FJI",
+      "mapCode": "FJI",
+      "ibgeNameEnglish": "Fiji",
+      "sixEntity": "FIJI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "FJD"
+      ],
+      "sixCurrencyCodes": [
+        "FJD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "FSM",
+      "mapCode": "FSM",
+      "ibgeNameEnglish": "Micronesia",
+      "sixEntity": "MICRONESIA (FEDERATED STATES OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "FRA",
+      "mapCode": "FRA",
+      "ibgeNameEnglish": "France",
+      "sixEntity": "FRANCE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GAB",
+      "mapCode": "GAB",
+      "ibgeNameEnglish": "Gabon",
+      "sixEntity": "GABON",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "GBR",
+      "mapCode": "GBR",
+      "ibgeNameEnglish": "United Kingdom of Great Britain and Northern Ireland",
+      "sixEntity": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "GBP"
+      ],
+      "sixCurrencyCodes": [
+        "GBP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GRD",
+      "mapCode": "GRD",
+      "ibgeNameEnglish": "Grenada",
+      "sixEntity": "GRENADA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GEO",
+      "mapCode": "GEO",
+      "ibgeNameEnglish": "Georgia",
+      "sixEntity": "GEORGIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "GEL"
+      ],
+      "sixCurrencyCodes": [
+        "GEL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GHA",
+      "mapCode": "GHA",
+      "ibgeNameEnglish": "Ghana",
+      "sixEntity": "GHANA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "GHS"
+      ],
+      "sixCurrencyCodes": [
+        "GHS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GMB",
+      "mapCode": "GMB",
+      "ibgeNameEnglish": "Gambia",
+      "sixEntity": "GAMBIA (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "GMD"
+      ],
+      "sixCurrencyCodes": [
+        "GMD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GIN",
+      "mapCode": "GIN",
+      "ibgeNameEnglish": "Guinea",
+      "sixEntity": "GUINEA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "GNF"
+      ],
+      "sixCurrencyCodes": [
+        "GNF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GNQ",
+      "mapCode": "GNQ",
+      "ibgeNameEnglish": "Equatorial Guinea",
+      "sixEntity": "EQUATORIAL GUINEA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "GRC",
+      "mapCode": "GRC",
+      "ibgeNameEnglish": "Greece",
+      "sixEntity": "GREECE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GTM",
+      "mapCode": "GTM",
+      "ibgeNameEnglish": "Guatemala",
+      "sixEntity": "GUATEMALA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "GTQ"
+      ],
+      "sixCurrencyCodes": [
+        "GTQ"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GNB",
+      "mapCode": "GNB",
+      "ibgeNameEnglish": "Guinea-Bissau",
+      "sixEntity": "GUINEA-BISSAU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "GUY",
+      "mapCode": "GUY",
+      "ibgeNameEnglish": "Guyana",
+      "sixEntity": "GUYANA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "GYD"
+      ],
+      "sixCurrencyCodes": [
+        "GYD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "HND",
+      "mapCode": "HND",
+      "ibgeNameEnglish": "Honduras",
+      "sixEntity": "HONDURAS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "HNL"
+      ],
+      "sixCurrencyCodes": [
+        "HNL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "HRV",
+      "mapCode": "HRV",
+      "ibgeNameEnglish": "Croatia",
+      "sixEntity": "CROATIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "HRK"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "HTI",
+      "mapCode": "HTI",
+      "ibgeNameEnglish": "Haiti",
+      "sixEntity": "HAITI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "HTG",
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "HTG",
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "HUN",
+      "mapCode": "HUN",
+      "ibgeNameEnglish": "Hungary",
+      "sixEntity": "HUNGARY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "HUF"
+      ],
+      "sixCurrencyCodes": [
+        "HUF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "IDN",
+      "mapCode": "IDN",
+      "ibgeNameEnglish": "Indonesia",
+      "sixEntity": "INDONESIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "IDR"
+      ],
+      "sixCurrencyCodes": [
+        "IDR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "IRL",
+      "mapCode": "IRL",
+      "ibgeNameEnglish": "Ireland",
+      "sixEntity": "IRELAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ISR",
+      "mapCode": "ISR",
+      "ibgeNameEnglish": "Israel",
+      "sixEntity": "ISRAEL",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ILS"
+      ],
+      "sixCurrencyCodes": [
+        "ILS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "IND",
+      "mapCode": "IND",
+      "ibgeNameEnglish": "India",
+      "sixEntity": "INDIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "INR"
+      ],
+      "sixCurrencyCodes": [
+        "INR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "IRQ",
+      "mapCode": "IRQ",
+      "ibgeNameEnglish": "Iraq",
+      "sixEntity": "IRAQ",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "IQD"
+      ],
+      "sixCurrencyCodes": [
+        "IQD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "IRN",
+      "mapCode": "IRN",
+      "ibgeNameEnglish": "Iran",
+      "sixEntity": "IRAN (ISLAMIC REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "IRR"
+      ],
+      "sixCurrencyCodes": [
+        "IRR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ISL",
+      "mapCode": "ISL",
+      "ibgeNameEnglish": "Iceland",
+      "sixEntity": "ICELAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ISK"
+      ],
+      "sixCurrencyCodes": [
+        "ISK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ITA",
+      "mapCode": "ITA",
+      "ibgeNameEnglish": "Italy",
+      "sixEntity": "ITALY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "JAM",
+      "mapCode": "JAM",
+      "ibgeNameEnglish": "Jamaica",
+      "sixEntity": "JAMAICA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "JMD"
+      ],
+      "sixCurrencyCodes": [
+        "JMD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "JOR",
+      "mapCode": "JOR",
+      "ibgeNameEnglish": "Jordan",
+      "sixEntity": "JORDAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "JOD"
+      ],
+      "sixCurrencyCodes": [
+        "JOD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "JPN",
+      "mapCode": "JPN",
+      "ibgeNameEnglish": "Japan",
+      "sixEntity": "JAPAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "JPY"
+      ],
+      "sixCurrencyCodes": [
+        "JPY"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KEN",
+      "mapCode": "KEN",
+      "ibgeNameEnglish": "Kenya",
+      "sixEntity": "KENYA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "KES"
+      ],
+      "sixCurrencyCodes": [
+        "KES"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KGZ",
+      "mapCode": "KGZ",
+      "ibgeNameEnglish": "Kyrgyzstan",
+      "sixEntity": "KYRGYZSTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "KGS"
+      ],
+      "sixCurrencyCodes": [
+        "KGS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KHM",
+      "mapCode": "KHM",
+      "ibgeNameEnglish": "Cambodia",
+      "sixEntity": "CAMBODIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "KHR"
+      ],
+      "sixCurrencyCodes": [
+        "KHR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KIR",
+      "mapCode": "KIR",
+      "ibgeNameEnglish": "Kiribati",
+      "sixEntity": "KIRIBATI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AUD"
+      ],
+      "sixCurrencyCodes": [
+        "AUD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "COM",
+      "mapCode": "COM",
+      "ibgeNameEnglish": "Comoros",
+      "sixEntity": "COMOROS (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "KMF"
+      ],
+      "sixCurrencyCodes": [
+        "KMF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KNA",
+      "mapCode": "KNA",
+      "ibgeNameEnglish": "Saint Kitts and Nevis",
+      "sixEntity": "SAINT KITTS AND NEVIS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PRK",
+      "mapCode": "PRK",
+      "ibgeNameEnglish": "Democratic People's Republic of Korea",
+      "sixEntity": "KOREA (THE DEMOCRATIC PEOPLE’S REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "KPW"
+      ],
+      "sixCurrencyCodes": [
+        "KPW"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KOR",
+      "mapCode": "KOR",
+      "ibgeNameEnglish": "Republic of Korea",
+      "sixEntity": "KOREA (THE REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "KRW"
+      ],
+      "sixCurrencyCodes": [
+        "KRW"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KWT",
+      "mapCode": "KWT",
+      "ibgeNameEnglish": "Kuwait",
+      "sixEntity": "KUWAIT",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "KWD"
+      ],
+      "sixCurrencyCodes": [
+        "KWD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "KAZ",
+      "mapCode": "KAZ",
+      "ibgeNameEnglish": "Kazakhstan",
+      "sixEntity": "KAZAKHSTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "KZT"
+      ],
+      "sixCurrencyCodes": [
+        "KZT"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LAO",
+      "mapCode": "LAO",
+      "ibgeNameEnglish": "Lao People's Democratic Republic",
+      "sixEntity": "LAO PEOPLE’S DEMOCRATIC REPUBLIC (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "LAK"
+      ],
+      "sixCurrencyCodes": [
+        "LAK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LBN",
+      "mapCode": "LBN",
+      "ibgeNameEnglish": "Lebanon",
+      "sixEntity": "LEBANON",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "LBP"
+      ],
+      "sixCurrencyCodes": [
+        "LBP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LCA",
+      "mapCode": "LCA",
+      "ibgeNameEnglish": "Saint Lucia",
+      "sixEntity": "SAINT LUCIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LIE",
+      "mapCode": "LIE",
+      "ibgeNameEnglish": "Liechtenstein",
+      "sixEntity": "LIECHTENSTEIN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "CHF"
+      ],
+      "sixCurrencyCodes": [
+        "CHF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LKA",
+      "mapCode": "LKA",
+      "ibgeNameEnglish": "Sri Lanka",
+      "sixEntity": "SRI LANKA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "LKR"
+      ],
+      "sixCurrencyCodes": [
+        "LKR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LBR",
+      "mapCode": "LBR",
+      "ibgeNameEnglish": "Liberia",
+      "sixEntity": "LIBERIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "LRD"
+      ],
+      "sixCurrencyCodes": [
+        "LRD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LSO",
+      "mapCode": "LSO",
+      "ibgeNameEnglish": "Lesotho",
+      "sixEntity": "LESOTHO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "LSL",
+        "ZAR"
+      ],
+      "sixCurrencyCodes": [
+        "LSL",
+        "ZAR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LTU",
+      "mapCode": "LTU",
+      "ibgeNameEnglish": "Lithuania",
+      "sixEntity": "LITHUANIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LUX",
+      "mapCode": "LUX",
+      "ibgeNameEnglish": "Luxembourg",
+      "sixEntity": "LUXEMBOURG",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LVA",
+      "mapCode": "LVA",
+      "ibgeNameEnglish": "Latvia",
+      "sixEntity": "LATVIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "LBY",
+      "mapCode": "LBY",
+      "ibgeNameEnglish": "Libya",
+      "sixEntity": "LIBYA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "LYD"
+      ],
+      "sixCurrencyCodes": [
+        "LYD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MAR",
+      "mapCode": "MAR",
+      "ibgeNameEnglish": "Morocco",
+      "sixEntity": "MOROCCO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MAD"
+      ],
+      "sixCurrencyCodes": [
+        "MAD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MCO",
+      "mapCode": "MCO",
+      "ibgeNameEnglish": "Monaco",
+      "sixEntity": "MONACO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MDA",
+      "mapCode": "MDA",
+      "ibgeNameEnglish": "Republic of Moldova",
+      "sixEntity": "MOLDOVA (THE REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "MDL"
+      ],
+      "sixCurrencyCodes": [
+        "MDL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MNE",
+      "mapCode": "MNE",
+      "ibgeNameEnglish": "Montenegro",
+      "sixEntity": "MONTENEGRO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MDG",
+      "mapCode": "MDG",
+      "ibgeNameEnglish": "Madagascar",
+      "sixEntity": "MADAGASCAR",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MGA"
+      ],
+      "sixCurrencyCodes": [
+        "MGA"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MHL",
+      "mapCode": "MHL",
+      "ibgeNameEnglish": "Marshall Islands",
+      "sixEntity": "MARSHALL ISLANDS (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MKD",
+      "mapCode": "MKD",
+      "ibgeNameEnglish": "North Macedonia",
+      "sixEntity": "NORTH MACEDONIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MKD"
+      ],
+      "sixCurrencyCodes": [
+        "MKD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MLI",
+      "mapCode": "MLI",
+      "ibgeNameEnglish": "Mali",
+      "sixEntity": "MALI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MMR",
+      "mapCode": "MMR",
+      "ibgeNameEnglish": "Myanmar",
+      "sixEntity": "MYANMAR",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MMK"
+      ],
+      "sixCurrencyCodes": [
+        "MMK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MNG",
+      "mapCode": "MNG",
+      "ibgeNameEnglish": "Mongolia",
+      "sixEntity": "MONGOLIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MNT"
+      ],
+      "sixCurrencyCodes": [
+        "MNT"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MRT",
+      "mapCode": "MRT",
+      "ibgeNameEnglish": "Mauritania",
+      "sixEntity": "MAURITANIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MRU"
+      ],
+      "sixCurrencyCodes": [
+        "MRU"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MLT",
+      "mapCode": "MLT",
+      "ibgeNameEnglish": "Malta",
+      "sixEntity": "MALTA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MUS",
+      "mapCode": "MUS",
+      "ibgeNameEnglish": "Mauritius",
+      "sixEntity": "MAURITIUS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MUR"
+      ],
+      "sixCurrencyCodes": [
+        "MUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MDV",
+      "mapCode": "MDV",
+      "ibgeNameEnglish": "Maldives",
+      "sixEntity": "MALDIVES",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MVR"
+      ],
+      "sixCurrencyCodes": [
+        "MVR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MWI",
+      "mapCode": "MWI",
+      "ibgeNameEnglish": "Malawi",
+      "sixEntity": "MALAWI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MWK"
+      ],
+      "sixCurrencyCodes": [
+        "MWK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MEX",
+      "mapCode": "MEX",
+      "ibgeNameEnglish": "Mexico",
+      "sixEntity": "MEXICO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MXN"
+      ],
+      "sixCurrencyCodes": [
+        "MXN"
+      ],
+      "excludedFundCodes": [
+        "MXV"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "MYS",
+      "mapCode": "MYS",
+      "ibgeNameEnglish": "Malaysia",
+      "sixEntity": "MALAYSIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MYR"
+      ],
+      "sixCurrencyCodes": [
+        "MYR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "MOZ",
+      "mapCode": "MOZ",
+      "ibgeNameEnglish": "Mozambique",
+      "sixEntity": "MOZAMBIQUE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "MZN"
+      ],
+      "sixCurrencyCodes": [
+        "MZN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NAM",
+      "mapCode": "NAM",
+      "ibgeNameEnglish": "Namibia",
+      "sixEntity": "NAMIBIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NAD",
+        "ZAR"
+      ],
+      "sixCurrencyCodes": [
+        "NAD",
+        "ZAR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NER",
+      "mapCode": "NER",
+      "ibgeNameEnglish": "Niger",
+      "sixEntity": "NIGER (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NGA",
+      "mapCode": "NGA",
+      "ibgeNameEnglish": "Nigeria",
+      "sixEntity": "NIGERIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NGN"
+      ],
+      "sixCurrencyCodes": [
+        "NGN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NIC",
+      "mapCode": "NIC",
+      "ibgeNameEnglish": "Nicaragua",
+      "sixEntity": "NICARAGUA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NIO"
+      ],
+      "sixCurrencyCodes": [
+        "NIO"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NLD",
+      "mapCode": "NLD",
+      "ibgeNameEnglish": "Netherlands",
+      "sixEntity": "NETHERLANDS (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NOR",
+      "mapCode": "NOR",
+      "ibgeNameEnglish": "Norway",
+      "sixEntity": "NORWAY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NOK"
+      ],
+      "sixCurrencyCodes": [
+        "NOK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NPL",
+      "mapCode": "NPL",
+      "ibgeNameEnglish": "Nepal",
+      "sixEntity": "NEPAL",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NPR"
+      ],
+      "sixCurrencyCodes": [
+        "NPR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NRU",
+      "mapCode": "NRU",
+      "ibgeNameEnglish": "Nauru",
+      "sixEntity": "NAURU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AUD"
+      ],
+      "sixCurrencyCodes": [
+        "AUD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "NZL",
+      "mapCode": "NZL",
+      "ibgeNameEnglish": "New Zealand",
+      "sixEntity": "NEW ZEALAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "NZD"
+      ],
+      "sixCurrencyCodes": [
+        "NZD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "OMN",
+      "mapCode": "OMN",
+      "ibgeNameEnglish": "Oman",
+      "sixEntity": "OMAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "OMR"
+      ],
+      "sixCurrencyCodes": [
+        "OMR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PAN",
+      "mapCode": "PAN",
+      "ibgeNameEnglish": "Panama",
+      "sixEntity": "PANAMA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PAB",
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "PAB",
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PER",
+      "mapCode": "PER",
+      "ibgeNameEnglish": "Peru",
+      "sixEntity": "PERU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PEN"
+      ],
+      "sixCurrencyCodes": [
+        "PEN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PNG",
+      "mapCode": "PNG",
+      "ibgeNameEnglish": "Papua New Guinea",
+      "sixEntity": "PAPUA NEW GUINEA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PGK"
+      ],
+      "sixCurrencyCodes": [
+        "PGK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PHL",
+      "mapCode": "PHL",
+      "ibgeNameEnglish": "Philippines",
+      "sixEntity": "PHILIPPINES (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "PHP"
+      ],
+      "sixCurrencyCodes": [
+        "PHP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PAK",
+      "mapCode": "PAK",
+      "ibgeNameEnglish": "Pakistan",
+      "sixEntity": "PAKISTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PKR"
+      ],
+      "sixCurrencyCodes": [
+        "PKR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "POL",
+      "mapCode": "POL",
+      "ibgeNameEnglish": "Poland",
+      "sixEntity": "POLAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PLN"
+      ],
+      "sixCurrencyCodes": [
+        "PLN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PRT",
+      "mapCode": "PRT",
+      "ibgeNameEnglish": "Portugal",
+      "sixEntity": "PORTUGAL",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PLW",
+      "mapCode": "PLW",
+      "ibgeNameEnglish": "Palau",
+      "sixEntity": "PALAU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "PRY",
+      "mapCode": "PRY",
+      "ibgeNameEnglish": "Paraguay",
+      "sixEntity": "PARAGUAY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "PYG"
+      ],
+      "sixCurrencyCodes": [
+        "PYG"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "QAT",
+      "mapCode": "QAT",
+      "ibgeNameEnglish": "Qatar",
+      "sixEntity": "QATAR",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "QAR"
+      ],
+      "sixCurrencyCodes": [
+        "QAR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ROU",
+      "mapCode": "ROU",
+      "ibgeNameEnglish": "Romania",
+      "sixEntity": "ROMANIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "RON"
+      ],
+      "sixCurrencyCodes": [
+        "RON"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SRB",
+      "mapCode": "SRB",
+      "ibgeNameEnglish": "Serbia",
+      "sixEntity": "SERBIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "RSD"
+      ],
+      "sixCurrencyCodes": [
+        "RSD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "RUS",
+      "mapCode": "RUS",
+      "ibgeNameEnglish": "Russian Federation",
+      "sixEntity": "RUSSIAN FEDERATION (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "RUB"
+      ],
+      "sixCurrencyCodes": [
+        "RUB"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "RWA",
+      "mapCode": "RWA",
+      "ibgeNameEnglish": "Rwanda",
+      "sixEntity": "RWANDA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "RWF"
+      ],
+      "sixCurrencyCodes": [
+        "RWF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SAU",
+      "mapCode": "SAU",
+      "ibgeNameEnglish": "Saudi Arabia",
+      "sixEntity": "SAUDI ARABIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SAR"
+      ],
+      "sixCurrencyCodes": [
+        "SAR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SLB",
+      "mapCode": "SLB",
+      "ibgeNameEnglish": "Solomon Islands",
+      "sixEntity": "SOLOMON ISLANDS",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SBD"
+      ],
+      "sixCurrencyCodes": [
+        "SBD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SYC",
+      "mapCode": "SYC",
+      "ibgeNameEnglish": "Seychelles",
+      "sixEntity": "SEYCHELLES",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SCR"
+      ],
+      "sixCurrencyCodes": [
+        "SCR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SDN",
+      "mapCode": "SDN",
+      "ibgeNameEnglish": "Sudan",
+      "sixEntity": "SUDAN (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "SDG"
+      ],
+      "sixCurrencyCodes": [
+        "SDG"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SWE",
+      "mapCode": "SWE",
+      "ibgeNameEnglish": "Sweden",
+      "sixEntity": "SWEDEN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SEK"
+      ],
+      "sixCurrencyCodes": [
+        "SEK"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SGP",
+      "mapCode": "SGP",
+      "ibgeNameEnglish": "Singapore",
+      "sixEntity": "SINGAPORE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SGD"
+      ],
+      "sixCurrencyCodes": [
+        "SGD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SVN",
+      "mapCode": "SVN",
+      "ibgeNameEnglish": "Slovenia",
+      "sixEntity": "SLOVENIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SVK",
+      "mapCode": "SVK",
+      "ibgeNameEnglish": "Slovakia",
+      "sixEntity": "SLOVAKIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SLE",
+      "mapCode": "SLE",
+      "ibgeNameEnglish": "Sierra Leone",
+      "sixEntity": "SIERRA LEONE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SLL"
+      ],
+      "sixCurrencyCodes": [
+        "SLE"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "SMR",
+      "mapCode": "SMR",
+      "ibgeNameEnglish": "San Marino",
+      "sixEntity": "SAN MARINO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "EUR"
+      ],
+      "sixCurrencyCodes": [
+        "EUR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SEN",
+      "mapCode": "SEN",
+      "ibgeNameEnglish": "Senegal",
+      "sixEntity": "SENEGAL",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SOM",
+      "mapCode": "SOM",
+      "ibgeNameEnglish": "Somalia",
+      "sixEntity": "SOMALIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SOS"
+      ],
+      "sixCurrencyCodes": [
+        "SOS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SUR",
+      "mapCode": "SUR",
+      "ibgeNameEnglish": "Suriname",
+      "sixEntity": "SURINAME",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SRD"
+      ],
+      "sixCurrencyCodes": [
+        "SRD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SSD",
+      "mapCode": "SDS",
+      "ibgeNameEnglish": "South Sudan",
+      "sixEntity": "SOUTH SUDAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SSP"
+      ],
+      "sixCurrencyCodes": [
+        "SSP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "STP",
+      "mapCode": "STP",
+      "ibgeNameEnglish": "Sao Tome and Principe",
+      "sixEntity": "SAO TOME AND PRINCIPE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "STN"
+      ],
+      "sixCurrencyCodes": [
+        "STN"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SLV",
+      "mapCode": "SLV",
+      "ibgeNameEnglish": "El Salvador",
+      "sixEntity": "EL SALVADOR",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SVC",
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "SVC",
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SYR",
+      "mapCode": "SYR",
+      "ibgeNameEnglish": "Syrian Arab Republic",
+      "sixEntity": "SYRIAN ARAB REPUBLIC",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SYP"
+      ],
+      "sixCurrencyCodes": [
+        "SYP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "SWZ",
+      "mapCode": "SWZ",
+      "ibgeNameEnglish": "Eswatini",
+      "sixEntity": "ESWATINI",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "SZL"
+      ],
+      "sixCurrencyCodes": [
+        "SZL"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TCD",
+      "mapCode": "TCD",
+      "ibgeNameEnglish": "Chad",
+      "sixEntity": "CHAD",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XAF"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "TGO",
+      "mapCode": "TGO",
+      "ibgeNameEnglish": "Togo",
+      "sixEntity": "TOGO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XOF"
+      ],
+      "sixCurrencyCodes": [
+        "XOF"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "THA",
+      "mapCode": "THA",
+      "ibgeNameEnglish": "Thailand",
+      "sixEntity": "THAILAND",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "THB"
+      ],
+      "sixCurrencyCodes": [
+        "THB"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TJK",
+      "mapCode": "TJK",
+      "ibgeNameEnglish": "Tajikistan",
+      "sixEntity": "TAJIKISTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "TJS"
+      ],
+      "sixCurrencyCodes": [
+        "TJS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TLS",
+      "mapCode": "TLS",
+      "ibgeNameEnglish": "Timor-Leste",
+      "sixEntity": "TIMOR-LESTE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TKM",
+      "mapCode": "TKM",
+      "ibgeNameEnglish": "Turkmenistan",
+      "sixEntity": "TURKMENISTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "TMT"
+      ],
+      "sixCurrencyCodes": [
+        "TMT"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TUN",
+      "mapCode": "TUN",
+      "ibgeNameEnglish": "Tunisia",
+      "sixEntity": "TUNISIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "TND"
+      ],
+      "sixCurrencyCodes": [
+        "TND"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TON",
+      "mapCode": "TON",
+      "ibgeNameEnglish": "Tonga",
+      "sixEntity": "TONGA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "TOP"
+      ],
+      "sixCurrencyCodes": [
+        "TOP"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TUR",
+      "mapCode": "TUR",
+      "ibgeNameEnglish": "Turkey",
+      "sixEntity": "TÜRKİYE",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "TRY"
+      ],
+      "sixCurrencyCodes": [
+        "TRY"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TTO",
+      "mapCode": "TTO",
+      "ibgeNameEnglish": "Trinidad and Tobago",
+      "sixEntity": "TRINIDAD AND TOBAGO",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "TTD"
+      ],
+      "sixCurrencyCodes": [
+        "TTD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TUV",
+      "mapCode": "TUV",
+      "ibgeNameEnglish": "Tuvalu",
+      "sixEntity": "TUVALU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "AUD"
+      ],
+      "sixCurrencyCodes": [
+        "AUD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "TZA",
+      "mapCode": "TZA",
+      "ibgeNameEnglish": "United Republic of Tanzania",
+      "sixEntity": "TANZANIA, UNITED REPUBLIC OF",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "TZS"
+      ],
+      "sixCurrencyCodes": [
+        "TZS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "UKR",
+      "mapCode": "UKR",
+      "ibgeNameEnglish": "Ukraine",
+      "sixEntity": "UKRAINE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "UAH"
+      ],
+      "sixCurrencyCodes": [
+        "UAH"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "UGA",
+      "mapCode": "UGA",
+      "ibgeNameEnglish": "Uganda",
+      "sixEntity": "UGANDA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "UGX"
+      ],
+      "sixCurrencyCodes": [
+        "UGX"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "USA",
+      "mapCode": "USA",
+      "ibgeNameEnglish": "United States of America",
+      "sixEntity": "UNITED STATES OF AMERICA (THE)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "USD"
+      ],
+      "sixCurrencyCodes": [
+        "USD"
+      ],
+      "excludedFundCodes": [
+        "USN"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "URY",
+      "mapCode": "URY",
+      "ibgeNameEnglish": "Uruguay",
+      "sixEntity": "URUGUAY",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "UYU"
+      ],
+      "sixCurrencyCodes": [
+        "UYU"
+      ],
+      "excludedFundCodes": [
+        "UYI",
+        "UYW"
+      ],
+      "different": false
+    },
+    {
+      "iso3": "UZB",
+      "mapCode": "UZB",
+      "ibgeNameEnglish": "Uzbekistan",
+      "sixEntity": "UZBEKISTAN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "UZS"
+      ],
+      "sixCurrencyCodes": [
+        "UZS"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "VCT",
+      "mapCode": "VCT",
+      "ibgeNameEnglish": "Saint Vincent and the Grenadines",
+      "sixEntity": "SAINT VINCENT AND THE GRENADINES",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "XCD"
+      ],
+      "sixCurrencyCodes": [
+        "XCD"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "VEN",
+      "mapCode": "VEN",
+      "ibgeNameEnglish": "Venezuela",
+      "sixEntity": "VENEZUELA (BOLIVARIAN REPUBLIC OF)",
+      "matching": "explicit-ISO3-to-SIX-entity-alias",
+      "ibgeCodes": [
+        "VES"
+      ],
+      "sixCurrencyCodes": [
+        "VED",
+        "VES"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    },
+    {
+      "iso3": "VNM",
+      "mapCode": "VNM",
+      "ibgeNameEnglish": "Viet Nam",
+      "sixEntity": "VIET NAM",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "VND"
+      ],
+      "sixCurrencyCodes": [
+        "VND"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "VUT",
+      "mapCode": "VUT",
+      "ibgeNameEnglish": "Vanuatu",
+      "sixEntity": "VANUATU",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "VUV"
+      ],
+      "sixCurrencyCodes": [
+        "VUV"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "WSM",
+      "mapCode": "WSM",
+      "ibgeNameEnglish": "Samoa",
+      "sixEntity": "SAMOA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "WST"
+      ],
+      "sixCurrencyCodes": [
+        "WST"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "YEM",
+      "mapCode": "YEM",
+      "ibgeNameEnglish": "Yemen",
+      "sixEntity": "YEMEN",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "YER"
+      ],
+      "sixCurrencyCodes": [
+        "YER"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ZAF",
+      "mapCode": "ZAF",
+      "ibgeNameEnglish": "South Africa",
+      "sixEntity": "SOUTH AFRICA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ZAR"
+      ],
+      "sixCurrencyCodes": [
+        "ZAR"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ZMB",
+      "mapCode": "ZMB",
+      "ibgeNameEnglish": "Zambia",
+      "sixEntity": "ZAMBIA",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ZMW"
+      ],
+      "sixCurrencyCodes": [
+        "ZMW"
+      ],
+      "excludedFundCodes": [],
+      "different": false
+    },
+    {
+      "iso3": "ZWE",
+      "mapCode": "ZWE",
+      "ibgeNameEnglish": "Zimbabwe",
+      "sixEntity": "ZIMBABWE",
+      "matching": "English-name exact after NFD/case/whitespace normalization",
+      "ibgeCodes": [
+        "ZWL"
+      ],
+      "sixCurrencyCodes": [
+        "ZWG"
+      ],
+      "excludedFundCodes": [],
+      "different": true
+    }
+  ],
+  "limits": [
+    "List One é uma classificação de códigos correntes, não prova de curso legal ou de todo uso de fato de cada moeda no país.",
+    "IsFund=true é excluído desta seleção; a auditoria não inclui séries históricas ou datas de retirada.",
+    "Data de publicação do XML identifica a tabela; recuperação HTTP e Last-Modified não a substituem.",
+    "Licença de redistribuição comercial do XML não confirmada: ver license-six.md."
+  ]
+}

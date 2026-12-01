@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "CAN",
+  "consultedOn": "2026-10-22",
+  "apiUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&titles=File%3AMark+Carney+portrait+May+2025.jpg%7CFile%3AMiguel+D%C3%ADaz-Canel+2025.jpg%7CFile%3AXi+Jinping+-+2026+%2855063342986%29+%28cropped%29.jpg&iiprop=url%7Csize%7Cmime%7Csha1%7Cextmetadata",
+  "title": "File:Mark Carney portrait May 2025.jpg",
+  "pageId": 164864138,
+  "file": "assets/art/leaders/can-mark-carney.jpg",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mark_Carney_portrait_May_2025.jpg",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_May_2025.jpg",
+  "width": 688,
+  "height": 1077,
+  "mimeType": "image/jpeg",
+  "commonsImageInfo": {
+    "size": 170994,
+    "width": 688,
+    "height": 1077,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mark_Carney_portrait_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_May_2025.jpg",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=164864138",
+    "sha1": "d78f5fbc0da2adc122f1a9f8f9a39726061c06bd",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2025-05-07 08:20:04",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Mark Carney portrait May 2025",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Executive Office of the President files|Images with extracted images|Photographs from the White House during the second Trump administration|Photographs by Daniel Torok|Washington, D.C. photographs taken on 2025-05-06|Mark Carney visit to the White House (May 6, 2025)",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Photo taken of Mark Carney in the <a href=\"//commons.wikimedia.org/wiki/White_House\" title=\"White House\">White House</a> during his visit to the <a href=\"//commons.wikimedia.org/wiki/United_States\" title=\"United States\">United States</a>",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2025-05-06",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/whitehouse/54502028696/sizes/\">White House</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Daniel_Torok\" class=\"extiw\" title=\"w:en:Daniel Torok\"><span title=\"American photographer\">Daniel Torok</span></a></bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "mime": "image/jpeg"
+  },
+  "transformation": "Arquivo original do Wikimedia Commons; recortes preexistentes da fonte documentados no título e metadados. Nenhuma edição local.",
+  "sha256": "9c3b77198512e17ab33d4c93182334a247e71e899400dba17242f21027c13c92",
+  "sha1": "d78f5fbc0da2adc122f1a9f8f9a39726061c06bd",
+  "byteLength": 170994
+}
