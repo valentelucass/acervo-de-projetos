@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Smartwatches</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <div class="luz-ambiente luz-1"></div>
+    <div class="luz-ambiente luz-2"></div>
+
+    <button id="fullscreen-btn" onclick="toggleFullscreen()" style="position: fixed; top: 20px; right: 20px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 10px; border-radius: 8px; cursor: pointer; z-index: 1000;"><i class="fas fa-expand"></i></button>
+
+    <div class="container-slides">
+        <div class="trilha-slides">
+
+            <!-- Slide 1: Capa -->
+            <div class="slide ativo">
+                <div class="cartao-vidro layout-duplo">
+                    <div>
+                        <h3>Projeto Final</h3>
+                        <h1>Smartwatches<br>E-Commerce</h1>
+                        <p>Uma análise comparativa entre <strong>Angular</strong> e <strong>React</strong>.</p>
+                        <br>
+                        <p><i class="fas fa-user-graduate"></i> Apresentação Acadêmica</p>
+                        <p><i class="fas fa-code"></i> Full Stack Simulation</p>
+
+                        <div
+                            style="margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem;">
+                            <p
+                                style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--azul-neon); margin-bottom: 0.8rem;">
+                                Equipe de Desenvolvimento</p>
+                            <ul style="list-style: none; padding: 0;">
+                                <li style="font-size: 0.95rem; margin-bottom: 0.3rem; color: rgba(255,255,255,0.9);"><i
+                                        class="fas fa-user-circle" style="margin-right: 8px; opacity: 0.5;"></i> Lucas
+                                    Mateus Andrade da Costa</li>
+                                <li style="font-size: 0.95rem; margin-bottom: 0.3rem; color: rgba(255,255,255,0.9);"><i
+                                        class="fas fa-user-circle" style="margin-right: 8px; opacity: 0.5;"></i> Matheus
+                                    Lima Viana</li>
+                                <li style="font-size: 0.95rem; margin-bottom: 0.3rem; color: rgba(255,255,255,0.9);"><i
+                                        class="fas fa-user-circle" style="margin-right: 8px; opacity: 0.5;"></i> Ramone
+                                    Oliveira Campos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="img-container" style="background: transparent; overflow: visible;">
+                        <!-- Arte CSS: Smartwatch 3D -->
+                        <div class="css-smartwatch">
+                            <div class="watch-strap strap-top"></div>
+                            <div class="watch-case">
+                                <div class="watch-screen">
+                                    <div class="pulse-ring"></div>
+                                    <div class="screen-content">
+                                        <i class="fas fa-stopwatch"
+                                            style="font-size: 2rem; color: var(--azul-neon); margin-bottom: 10px;"></i>
+                                        <div class="watch-time">10:09</div>
+                                        <div class="watch-date">DOM 23</div>
+                                    </div>
+                                </div>
+                                <div class="watch-crown"></div>
+                                <div class="watch-btn"></div>
+                            </div>
+                            <div class="watch-strap strap-bottom"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: O Conceito -->
+            <div class="slide">
+                <div class="cartao-vidro layout-duplo">
+                    <div class="content-spaced">
+                        <h2>O Mesmo Destino,<br>Dois Caminhos</h2>
+                        <p>O objetivo foi criar duas aplicações visualmente idênticas, mas estruturalmente únicas.</p>
+                        <br>
+                        <ul>
+                            <li style="color: #ff7b9c;"><i class="fab fa-angular"></i> <strong>Angular:</strong>
+                                Organizado, padronizado, modular.</li>
+                            <li style="color: #7be0ff;"><i class="fab fa-react"></i> <strong>React:</strong> Flexível,
+                                funcional, reativo.</li>
+                        </ul>
+                    </div>
+                    <div class="img-container" style="background: transparent;">
+                        <!-- Arte CSS: Bolas fundindo -->
+                        <div class="arte-comparativo">
+                            <div class="circulo-art circ-ang"><i class="fab fa-angular"></i></div>
+                            <div class="circulo-art circ-rea"><i class="fab fa-react"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Mapa do Projeto -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fas fa-folder-tree"></i> Mapa do Projeto</h2>
+                    <div class="layout-duplo">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <span class="code-line" style="color: #dd0031;">ANGULAR/src/app/</span>
+                            <span class="code-line">├── <span class="str">pages/</span> (Lógica + HTML + CSS)</span>
+                            <span class="code-line">├── <span class="str">components/</span> (Header, Footer)</span>
+                            <span class="code-line">├── <span class="str">services/</span> (Auth, Cart)</span>
+                            <span class="code-line">└── <span class="str">db.json</span> (API)</span>
+                        </div>
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <span class="code-line" style="color: #61dafb;">REACT/src/</span>
+                            <span class="code-line">├── <span class="str">pages/</span> (JSX + CSS)</span>
+                            <span class="code-line">├── <span class="str">components/</span> (Header, Footer)</span>
+                            <span class="code-line">├── <span class="str">utils/</span> (cart.js, config.js)</span>
+                            <span class="code-line">└── <span class="str">db.json</span> (API)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Funcionalidades -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2>Funcionalidades Principais</h2>
+                    <div class="layout-triplo">
+                        <div class="card-compact">
+                            <i class="fas fa-shopping-cart" style="color: var(--azul-neon);"></i>
+                            <h3>Carrinho</h3>
+                            <p>Persistência local (LocalStorage) e cálculo automático de totais.</p>
+                        </div>
+                        <div class="card-compact">
+                            <i class="fas fa-shield-alt" style="color: var(--roxo-neon);"></i>
+                            <h3>Admin</h3>
+                            <p>Área protegida por login. CRUD completo de produtos e usuários.</p>
+                        </div>
+                        <div class="card-compact">
+                            <i class="fas fa-images" style="color: #30d158;"></i>
+                            <h3>Imagens</h3>
+                            <p>Sistema de fallback: se a foto falhar, uma imagem padrão é exibida.</p>
+                        </div>
+
+                        <!-- Segunda Linha -->
+                        <div class="card-compact">
+                            <i class="fas fa-credit-card" style="color: #ffbd2e;"></i>
+                            <h3>Checkout</h3>
+                            <p>Validação de formulários e resumo detalhado do pedido.</p>
+                        </div>
+                        <div class="card-compact">
+                            <i class="fas fa-user-lock" style="color: #ff5f56;"></i>
+                            <h3>Autenticação</h3>
+                            <p>Login e Cadastro funcionais com proteção de rotas.</p>
+                        </div>
+                        <div class="card-compact">
+                            <i class="fas fa-database" style="color: #61dafb;"></i>
+                            <h3>API JSON</h3>
+                            <p>Backend simulado (REST) para dados de produtos e usuários.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Arquitetura Técnica -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2>Arquitetura: O Motor</h2>
+                    <div class="layout-duplo">
+                        <div>
+                            <h3>Estado Global</h3>
+                            <p><strong>Angular:</strong> Usa <code>BehaviorSubject</code> nos Services para criar um
+                                estado reativo que "avisa" os componentes.</p>
+                            <br>
+                            <h3>Rotas & Segurança</h3>
+                            <p><strong>Angular:</strong> Guards (<code>CanActivate</code>) bloqueiam rotas no arquivo de
+                                rotas.</p>
+                        </div>
+                        <div>
+                            <h3>Estado Global</h3>
+                            <p><strong>React:</strong> Usa funções utilitárias (<code>cart.js</code>) e estado local ou
+                                Context API simplificado.</p>
+                            <br>
+                            <h3>Rotas & Segurança</h3>
+                            <p><strong>React:</strong> Wrappers de Layout verificam a autenticação antes de renderizar a
+                                página.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Como Rodar -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fas fa-terminal"></i> Como Rodar</h2>
+                    <div class="layout-duplo">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <span class="code-line" style="opacity: 0.5;"># Angular</span>
+                            <span class="code-line"><span class="cmd">npm</span> install</span>
+                            <span class="code-line"><span class="cmd">npm</span> run api <span
+                                    style="color: gray;">(Porta 3001)</span></span>
+                            <span class="code-line"><span class="cmd">npm</span> start <span style="color: gray;">(Porta
+                                    4200)</span></span>
+                        </div>
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <span class="code-line" style="opacity: 0.5;"># React</span>
+                            <span class="code-line"><span class="cmd">npm</span> install</span>
+                            <span class="code-line"><span class="cmd">npx</span> json-server ...</span>
+                            <span class="code-line"><span class="cmd">npm</span> run dev <span
+                                    style="color: gray;">(Porta 5173)</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Conclusão -->
+            <div class="slide">
+                <div class="cartao-vidro" style="text-align: center; justify-content: center;">
+                    <i class="fas fa-trophy"
+                        style="font-size: 5rem; color: #ffd700; margin-bottom: 2rem; filter: drop-shadow(0 0 20px rgba(255,215,0,0.5));"></i>
+                    <h1>Conclusão</h1>
+                    <p style="max-width: 600px; margin: 0 auto;">
+                        Este projeto demonstra que, independente da ferramenta (Angular ou React), os fundamentos de
+                        arquitetura, organização e UX são o que definem um software de qualidade.
+                    </p>
+                    <br><br>
+                    <button class="btn-restart" onclick="location.reload()">
+                        <i class="fas fa-redo"></i> Reiniciar Apresentação
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="btn-nav prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="btn-nav next"><i class="fas fa-chevron-right"></i></button>
+        <div class="barra-progresso"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

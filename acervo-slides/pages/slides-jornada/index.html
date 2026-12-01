@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Jornada</title>
+    <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/slides/capa.css">
+    <link rel="stylesheet" href="css/slides/sobre.css">
+    <link rel="stylesheet" href="css/slides/formacao.css">
+    <link rel="stylesheet" href="css/slides/ecommerce.css">
+    <link rel="stylesheet" href="css/slides/rpa.css">
+    <link rel="stylesheet" href="css/slides/etl.css">
+    <link rel="stylesheet" href="css/slides/powerbi.css">
+    <link rel="stylesheet" href="css/slides/projetos.css">
+    <link rel="stylesheet" href="css/slides/conclusao.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&family=Fira+Code&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Orbs de Fundo -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <button id="fullscreen-btn" onclick="toggleFullscreen()" style="position: fixed; top: 20px; right: 20px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 10px; border-radius: 8px; cursor: pointer; z-index: 1000;"><i class="fas fa-expand"></i></button>
+
+    <div class="container-slides">
+        <div class="trilha-slides">
+
+            <!-- Slide 1: Capa (Refatorada) -->
+            <div class="slide ativo">
+                <div class="cartao-vidro">
+                    <div class="capa-container">
+                        <!-- Hero Section -->
+                        <div class="capa-hero">
+                            <div class="capa-text-content">
+                                <div class="badge-container">
+                                    <span class="capa-badge">
+                                        <i class="fas fa-terminal"></i> Portfolio Profissional
+                                    </span>
+                                </div>
+                                <h1 class="capa-title-main">
+                                    Transformando <br>
+                                    <span class="text-gradient-royal">Linhas de Código</span> <br>
+                                    em <span class="text-gradient-gold">Resultados Reais</span>
+                                </h1>
+                                <p class="capa-subtitle">
+                                    De empreendedor solo a <strong>Desenvolvedor Fullstack</strong>.
+                                    Uma jornada focada em autonomia, resolução de problemas complexos e
+                                    entrega de valor mensurável.
+                                </p>
+
+                                <div class="capa-actions">
+                                    <div class="author-pill">
+                                        <i class="fas fa-user-circle"></i>
+                                        <div>
+                                            <span class="author-name">Lucas Mateus</span>
+                                            <span class="author-role">Estudante ADS | Senac</span>
+                                        </div>
+                                    </div>
+                                    <div class="location-pill">
+                                        <i class="fas fa-map-marker-alt"></i> São Paulo, SP
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="capa-visual-content">
+                                <div class="hero-image-wrapper">
+                                    <img src="images/digital-journey.png" alt="Digital Journey" class="hero-img">
+                                    <div class="glass-overlay"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Footer / Tech Stack Strip -->
+                        <div class="capa-footer">
+                            <div class="tech-strip-container">
+                                <div class="tech-item">
+                                    <i class="fab fa-java"></i> <span>Java</span>
+                                </div>
+                                <div class="separator"></div>
+                                <div class="tech-item">
+                                    <i class="fab fa-python"></i> <span>Python</span>
+                                </div>
+                                <div class="separator"></div>
+                                <div class="tech-item">
+                                    <i class="fas fa-database"></i> <span>ETL & SQL</span>
+                                </div>
+                                <div class="separator"></div>
+                                <div class="tech-item">
+                                    <i class="fas fa-chart-pie"></i> <span>Power BI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Sobre Mim -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2 class="sobre-mim-title"><i class="fas fa-user icon-gold-inline"></i> Sobre Mim</h2>
+                    <div class="layout-duplo sobre-mim-layout">
+                        <div class="sobre-mim-left">
+                            <div class="card-compact card-about-main">
+                                <div class="about-header">
+                                    <div class="about-icon-wrapper">
+                                        <i class="fas fa-code about-main-icon"></i>
+                                    </div>
+                                    <div class="about-intro">
+                                        <h3 class="h3-gold">Lucas Mateus Andrade da Costa</h3>
+                                        <p class="about-subtitle">Desenvolvedor Fullstack | Estudante ADS</p>
+                                    </div>
+                                </div>
+                                <div class="about-content">
+                                    <p class="about-text">
+                                        Brasileiro, 25 anos, estudante de <strong>Análise e Desenvolvimento de
+                                            Sistemas</strong> no
+                                        Centro Universitário Senac Santo Amaro, com conclusão prevista para 2027.
+                                    </p>
+                                    <p class="about-text">
+                                        Desenvolvedor em formação com foco em <strong>back-end</strong>,
+                                        <strong>integração de dados</strong>
+                                        e <strong>automação de processos</strong>. Experiência no desenvolvimento de
+                                        plataformas web
+                                        utilizando <strong>Java</strong>, <strong>Python</strong> e
+                                        <strong>SQL</strong>.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="card-compact card-emerald card-approach">
+                                <div class="approach-header">
+                                    <i class="fas fa-lightbulb icon-emerald-inline approach-icon"></i>
+                                    <h3 class="h3-emerald-inline">Minha Abordagem</h3>
+                                </div>
+                                <p class="card-text-emerald">
+                                    Equilibro <strong>qualidade técnica</strong> com <strong>clareza de
+                                        documentação</strong> e
+                                    <strong>impacto mensurável</strong> nos resultados da empresa.
+                                </p>
+                                <div class="approach-features">
+                                    <div class="approach-feature">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Código limpo e bem documentado</span>
+                                    </div>
+                                    <div class="approach-feature">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Foco em resultados mensuráveis</span>
+                                    </div>
+                                    <div class="approach-feature">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Comunicação técnica clara</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sobre-mim-right">
+                            <div class="info-cards">
+                                <div class="card-compact card-info">
+                                    <div class="info-card-header">
+                                        <div class="info-icon-wrapper">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </div>
+                                        <h3 class="h3-gold">Localização</h3>
+                                    </div>
+                                    <div class="info-card-content">
+                                        <p class="info-text-main">São Paulo, SP</p>
+                                        <p class="info-text-secondary">Brasil</p>
+                                    </div>
+                                </div>
+                                <div class="card-compact card-info">
+                                    <div class="info-card-header">
+                                        <div class="info-icon-wrapper">
+                                            <i class="fas fa-briefcase"></i>
+                                        </div>
+                                        <h3 class="h3-gold">Status Profissional</h3>
+                                    </div>
+                                    <div class="info-card-content">
+                                        <p class="info-text-main">Estagiário em Desenvolvimento</p>
+                                        <p class="info-text-secondary">Rodogarcia Transportes</p>
+                                    </div>
+                                </div>
+                                <div class="card-compact card-info card-contact">
+                                    <div class="info-card-header">
+                                        <div class="info-icon-wrapper">
+                                            <i class="fas fa-address-card"></i>
+                                        </div>
+                                        <h3 class="h3-gold">Contato</h3>
+                                    </div>
+                                    <div class="info-card-content">
+                                        <div class="contact-item">
+                                            <i class="fas fa-envelope contact-icon"></i>
+                                            <span class="info-text-main">lucasmac.dev@gmail.com</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fas fa-phone contact-icon"></i>
+                                            <span class="info-text-main">(84) 99418-7843</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fab fa-linkedin contact-icon"></i>
+                                            <span class="info-text-secondary">linkedin.com/in/dev-lucasandrade</span>
+                                        </div>
+                                        <div class="contact-item">
+                                            <i class="fab fa-github contact-icon"></i>
+                                            <span class="info-text-secondary">github.com/valentelucass</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Formação e Organização de Estudos -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fas fa-book icon-royal-inline"></i> Formação & Organização de Estudos</h2>
+                    <div class="layout-duplo">
+                        <div class="formacao-content">
+                            <h3>Graduação</h3>
+                            <div class="card-compact card-mb">
+                                <h3 class="h3-emerald">
+                                    <i class="fas fa-university"></i> Análise e Desenvolvimento de Sistemas
+                                </h3>
+                                <p class="text-margin-0"><strong>Centro Universitário Senac Santo Amaro</strong></p>
+                                <p class="text-margin-top">Cursando • Conclusão prevista: 2027</p>
+                            </div>
+
+                            <h3 class="h3-mt">Organização de Estudos</h3>
+                            <div class="card-compact card-emerald card-notion">
+                                <h3 class="h3-emerald">
+                                    <i class="fab fa-notion"></i> Template Notion - Organização de Estudos
+                                </h3>
+                                <p class="card-text-emerald">
+                                    Desenvolvi um <strong>template completo de organização de estudos</strong> no Notion
+                                    que se tornou
+                                    <strong>amplamente popular na comunidade</strong>, alcançando <strong>centenas de
+                                        downloads</strong> e
+                                    feedbacks positivos de estudantes e profissionais.
+                                </p>
+                                <p class="card-text-emerald">
+                                    O template oferece uma estrutura profissional para <strong>planejamento de
+                                        matérias</strong>,
+                                    <strong>acompanhamento de progresso acadêmico</strong>, <strong>gestão de tarefas
+                                        por semestre</strong> e
+                                    <strong>organização eficiente de rotinas de aprendizado</strong>.
+                                </p>
+                                <p class="card-text-small text-margin-top">
+                                    <strong>Impacto:</strong> Demonstração prática de habilidades em <strong>design de
+                                        sistemas</strong>,
+                                    <strong>documentação técnica</strong>, <strong>UX/UI</strong> e criação de
+                                    <strong>soluções escaláveis e reutilizáveis</strong>
+                                    que geram valor real para a comunidade.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="formacao-content">
+                            <h3>Conhecimentos Técnicos</h3>
+                            <div class="tech-grid">
+                                <div class="card-compact">
+                                    <h4 class="h4-gold">Front-end</h4>
+                                    <p class="tech-text">HTML5, CSS3, SCSS, JavaScript, TypeScript, React, Angular</p>
+                                </div>
+                                <div class="card-compact">
+                                    <h4 class="h4-royal">Back-end</h4>
+                                    <p class="tech-text">Java, Spring Boot, Python, Node.js, PHP, APIs REST/GraphQL</p>
+                                </div>
+                                <div class="card-compact">
+                                    <h4 class="h4-emerald">Dados & DevOps</h4>
+                                    <p class="tech-text">SQL (MySQL, SQL Server, Oracle), MongoDB, Git, Power BI, ETL
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="notion-visual-wrapper">
+                                <img src="images/notion-template.png" alt="Template Notion Visual" class="notion-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Experiência Anterior - E-commerce -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <div class="ecommerce-content">
+                        <h2><i class="fas fa-shopping-cart icon-gold-inline"></i> E-commerce (2019-2024)</h2>
+
+                        <div class="ecommerce-grid-top">
+                            <!-- Coluna Esquerda: Destaque -->
+                            <div class="card-compact card-emerald solo-card">
+                                <h3 class="h3-emerald-inline">
+                                    <i class="fas fa-headset"></i> Operação Solo
+                                </h3>
+                                <p class="card-text-emerald" style="margin-top: 1rem;">
+                                    Gerenciei <strong>integralmente</strong> um e-commerce por 5 anos.
+                                    Sem equipe de apoio, desenvolvi resiliência e visão de negócios 360º.
+                                </p>
+                                <ul class="ss-list" style="margin-top: 1rem;">
+                                    <li class="ss-item"><i class="fas fa-check"></i> Marketing & Vendas</li>
+                                    <li class="ss-item"><i class="fas fa-check"></i> Logística & Estoque</li>
+                                    <li class="ss-item"><i class="fas fa-check"></i> Financeiro & Projeções</li>
+                                </ul>
+                            </div>
+
+                            <!-- Coluna Direita: Detalhes -->
+                            <div class="cards-triplo-column">
+                                <div class="card-compact card-gold">
+                                    <div style="display: flex; align-items: center; justify-content: space-between;">
+                                        <h3 class="h3-gold"><i class="fas fa-users icon-gold-inline"></i> Liderança</h3>
+                                    </div>
+                                    <p class="tech-text">
+                                        Gestão direta de equipe de entregadores. Resolução de conflitos em tempo real,
+                                        definição de metas diárias e garantia de SLA de entrega.
+                                    </p>
+                                </div>
+                                <div class="card-compact card-royal">
+                                    <h3 class="h3-royal"><i class="fas fa-chart-line icon-royal-inline"></i> Análise de
+                                        Dados</h3>
+                                    <p class="tech-text">
+                                        Criação de planilhas complexas para projeção de vendas (forecast),
+                                        cálculo de ponto de equilíbrio e análise de ROI de campanhas.
+                                    </p>
+                                </div>
+                                <div class="card-compact card-emerald">
+                                    <h3 class="h3-emerald-inline"><i class="fas fa-cogs icon-emerald-inline"></i>
+                                        Processos</h3>
+                                    <p class="tech-text">
+                                        Mapeamento e otimização de fluxos de trabalho para garantir que uma
+                                        operação de uma pessoa só funcionasse como uma empresa estruturada.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seção Inferior: Soft Skills -->
+                        <div class="soft-skills-container">
+                            <h3 class="title-gold" style="font-size: 1.3rem; margin-bottom: 0;">
+                                <i class="fas fa-brain"></i> Competências Transferíveis
+                            </h3>
+                            <div class="soft-skills-grid">
+                                <div class="soft-skill-card">
+                                    <h4 class="h4-royal">Soft Skills Desenvolvidas</h4>
+                                    <ul class="ss-list">
+                                        <li class="ss-item">
+                                            <i class="fas fa-star"></i>
+                                            <span><strong>Autonomia Extrema:</strong> Capacidade de tomar decisões
+                                                difíceis sozinho.</span>
+                                        </li>
+                                        <li class="ss-item">
+                                            <i class="fas fa-star"></i>
+                                            <span><strong>Resiliência:</strong> Manter o foco e a produtividade mesmo
+                                                sob pressão.</span>
+                                        </li>
+                                        <li class="ss-item">
+                                            <i class="fas fa-star"></i>
+                                            <span><strong>Visão Sistêmica:</strong> Entender como cada parte afeta o
+                                                todo.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="soft-skill-card">
+                                    <h4 class="h4-emerald">Aplicação na Tecnologia</h4>
+                                    <ul class="ss-list">
+                                        <li class="ss-item">
+                                            <i class="fas fa-code-branch"></i>
+                                            <span><strong>Documentação:</strong> Habilidade natural para criar manuais
+                                                claros.</span>
+                                        </li>
+                                        <li class="ss-item">
+                                            <i class="fas fa-code-branch"></i>
+                                            <span><strong>Problem Solving:</strong> Foco na raiz do problema, não no
+                                                sintoma.</span>
+                                        </li>
+                                        <li class="ss-item">
+                                            <i class="fas fa-code-branch"></i>
+                                            <span><strong>Business Partner:</strong> Dev que entende a dor do
+                                                negócio.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Rodogarcia - Automação RPA-TMS -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fab fa-python icon-gold-inline"></i> Rodogarcia: Automação RPA-TMS</h2>
+                    <div class="layout-duplo">
+                        <div class="rpa-left-content">
+                            <!-- Problema com Imagem -->
+                            <div class="card-compact card-problem card-mb">
+                                <h3 class="h3-problem"><i class="fas fa-exclamation-triangle"></i> O Desafio Operacional
+                                </h3>
+                                <p class="problem-text">
+                                    <strong>Revezamento Manual Constante</strong>
+                                </p>
+                                <p class="problem-desc">
+                                    5 colaboradores precisavam parar suas atividades a cada <strong>20 minutos</strong>
+                                    para realizar tarefas repetitivas no sistema TMS.
+                                </p>
+                                <div class="rpa-visual-container">
+                                    <img src="images/rpa-automation.png" alt="Automação Visual" class="rpa-img">
+                                </div>
+                                <p class="problem-desc-Highlight">
+                                    Isso gerava interrupções constantes, perda de foco e alto risco de erros manuais.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="rpa-right-content">
+                            <!-- Solução e Impacto -->
+                            <div class="card-compact card-royal card-mb">
+                                <h3 class="h3-royal">
+                                    <i class="fas fa-robot"></i> Python em Ação
+                                </h3>
+                                <p class="tech-text">
+                                    Script de automação desenvolvido para assumir 100% da tarefa repetitiva,
+                                    liberando a equipe para atividades analíticas.
+                                </p>
+                            </div>
+
+                            <div class="impact-box">
+                                <h1 class="impact-number">30+ horas</h1>
+                                <p class="impact-label">Economizadas por Semana</p>
+                            </div>
+
+                            <div class="benefits-grid">
+                                <div class="benefit-item">
+                                    <i class="fas fa-check-circle check-icon-inline"></i>
+                                    <span>Fim do revezamento manual</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-arrow-up check-icon-inline"></i>
+                                    <span>Produtividade da equipe maximizada</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-shield-alt check-icon-inline"></i>
+                                    <span>Zero erros operacionais</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Rodogarcia - Projeto ETL -->
+            <div class="slide">
+                <div class="cartao-vidro etl-container">
+                    <h2 class="etl-title"><i class="fab fa-java icon-royal-inline"></i> Rodogarcia: Projeto ETL - O Mais
+                        Desafiador</h2>
+
+                    <!-- Topo: Antes x Depois -->
+                    <div class="layout-duplo etl-duplo-container">
+                        <div class="card-compact card-problem">
+                            <h3 class="h3-problem">
+                                <i class="fas fa-user-clock"></i> Cenário Anterior
+                            </h3>
+                            <p class="tech-text">
+                                Processo <strong>100% manual</strong>.
+                                <strong>3-4 horas diárias</strong> perdidas extraindo dados de
+                                <strong>3 sistemas desconexos</strong>.
+                            </p>
+                        </div>
+                        <div class="card-compact card-emerald">
+                            <h3 class="h3-emerald-inline">
+                                <i class="fas fa-bolt"></i> Cenário Atual
+                            </h3>
+                            <p class="tech-text">
+                                Sistema <strong>Automatizado em Java</strong>.
+                                Dados integrados de <strong>8 entidades</strong> disponíveis em
+                                <strong>Tempo Real</strong> no Power BI.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Meio: Arquitetura Técnica (Horizontal) -->
+                    <div class="technical-strip card-compact">
+                        <h3 class="h3-gold stripe-title"><i class="fas fa-network-wired"></i> Arquitetura da Solução
+                        </h3>
+                        <div class="architecture-flow">
+                            <div class="arch-step">
+                                <span class="arch-icon"><i class="fas fa-cloud"></i></span>
+                                <span class="arch-label">3 Fontes (REST/GraphQL)</span>
+                            </div>
+                            <div class="arch-arrow"><i class="fas fa-angle-right"></i></div>
+                            <div class="arch-step middle-step">
+                                <span class="arch-icon"><i class="fab fa-java"></i></span>
+                                <span class="arch-label">ETL Engine (Java)</span>
+                            </div>
+                            <div class="arch-arrow"><i class="fas fa-angle-right"></i></div>
+                            <div class="arch-step">
+                                <span class="arch-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="arch-label">Power BI (Analytics)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Baixo: Impactos -->
+                    <div class="layout-triplo etl-triplo-container">
+                        <div class="card-compact card-gold etl-metric-card">
+                            <i class="fas fa-hourglass-half icon-gold-inline etl-icon-large"></i>
+                            <div>
+                                <h3 class="h3-gold">60-80h/mês</h3>
+                                <p class="metric-desc">Recuperadas para análise estratégica ao invés de coleta manual.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card-compact card-emerald etl-metric-card">
+                            <i class="fas fa-money-bill-wave icon-emerald-inline etl-icon-large"></i>
+                            <div>
+                                <h3 class="h3-emerald-inline">Decisões Rápidas</h3>
+                                <p class="metric-desc">Otimização de rotas e contratos baseada em dados ao vivo.</p>
+                            </div>
+                        </div>
+                        <div class="card-compact card-royal etl-metric-card">
+                            <i class="fas fa-database icon-royal-inline etl-icon-large"></i>
+                            <div>
+                                <h3 class="h3-royal">Confiabilidade</h3>
+                                <p class="metric-desc">Eliminação total de erros de "copia e cola" e inconsistências.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Power BI & Site -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fas fa-layer-group icon-gold-inline"></i> Ecossistema: Dados & Web</h2>
+                    <div class="layout-duplo">
+                        <!-- Coluna Power BI -->
+                        <div class="ecosystem-col">
+                            <h3 class="col-title"><i class="fas fa-chart-pie icon-royal-inline"></i> O Analista de Dados
+                            </h3>
+
+                            <div class="card-compact card-emerald card-mb">
+                                <h4 class="h4-emerald"><i class="fas fa-lightbulb"></i> Iniciativa & Autodidatismo</h4>
+                                <p class="tech-text">
+                                    Para viabilizar o ETL, <strong>aprendi Power BI do zero</strong>.
+                                    Desenvolvi todo o design, modelagem e cálculos DAX autonomamente.
+                                </p>
+                            </div>
+
+                            <div class="card-compact">
+                                <h4>Resultados de BI</h4>
+                                <ul class="simple-list">
+                                    <li><i class="fas fa-check icon-royal-inline"></i> Dashboards interativos</li>
+                                    <li><i class="fas fa-check icon-royal-inline"></i> Recência de dados em tempo real
+                                    </li>
+                                    <li><i class="fas fa-check icon-royal-inline"></i> Elogiado pela especialista de BI
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Coluna Site Institucional -->
+                        <div class="ecosystem-col">
+                            <h3 class="col-title"><i class="fas fa-laptop-code icon-gold-inline"></i> O Desenvolvedor
+                                Web</h3>
+
+                            <div class="card-compact card-gold card-mb">
+                                <h4 class="h4-gold"><i class="fas fa-tachometer-alt"></i> Performance & SEO</h4>
+                                <p class="tech-text">
+                                    Site institucional otimizado. Carregamento <strong>&lt; 2s</strong> e
+                                    SEO configurado para máxima visibilidade.
+                                </p>
+                            </div>
+
+                            <div class="card-compact">
+                                <h4>Resultados Web</h4>
+                                <ul class="simple-list">
+                                    <li><i class="fas fa-users icon-gold-inline"></i> 10-20 leads qualificados/mês</li>
+                                    <li><i class="fas fa-handshake icon-gold-inline"></i> Conversão real de negócios
+                                    </li>
+                                    <li><i class="fas fa-mobile-alt icon-gold-inline"></i> 100% Responsivo</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer: Próximos Passos -->
+                    <div class="next-steps-container card-compact card-royal card-mt">
+                        <div class="steps-content">
+                            <div class="steps-icon">
+                                <i class="fab fa-python icon-large"></i>
+                            </div>
+                            <div class="steps-text">
+                                <h3 class="h3-royal">Próximo Nível: Dashboards Internos</h3>
+                                <p class="tech-text">
+                                    Projeto em andamento para substituir o Power BI por dashboards customizados em
+                                    <strong>Python</strong>.
+                                    Objetivo: Redução de custos de licenciamento e maior autonomia na visualização de
+                                    dados.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Projetos Paralelos -->
+            <div class="slide">
+                <div class="cartao-vidro">
+                    <h2><i class="fas fa-project-diagram icon-emerald-inline"></i> Projetos Paralelos</h2>
+                    <div class="layout-duplo">
+                        <div class="card-compact card-emerald">
+                            <i class="fas fa-home icon-emerald-inline"></i>
+                            <h3 class="h3-emerald-inline">Home Service Platform</h3>
+                            <p class="tech-text">
+                                <strong>Plataforma completa</strong> desenvolvida e entregue em apenas <strong>5
+                                    dias</strong>.
+                            </p>
+                            <div class="project-details">
+                                <p class="project-detail-text"><strong>Stack:</strong> Node.js, Express, Sequelize,
+                                    MySQL</p>
+                                <p class="project-detail-text"><strong>Front-end:</strong> HTML, CSS, JavaScript</p>
+                                <p class="project-detail-text-italic"><em>Projeto contratado - Entrega completa</em></p>
+                            </div>
+                        </div>
+                        <div class="card-compact">
+                            <i class="fab fa-notion icon-royal-inline"></i>
+                            <h3>Template Notion</h3>
+                            <p class="tech-text">
+                                Template de organização de estudos criado e compartilhado na comunidade.
+                            </p>
+                            <div class="project-details">
+                                <p class="project-detail-text"><strong>Impacto:</strong> Bastante downloads na
+                                    comunidade</p>
+                                <p class="project-detail-text"><strong>Valor:</strong> Demonstra habilidades em
+                                    organização e criação de soluções reutilizáveis</p>
+                                <p class="project-detail-text-italic"><em>Projeto pessoal com impacto na comunidade</em>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-steps-box">
+                        <div class="card-compact card-royal">
+                            <h3 class="h3-royal">
+                                <i class="fas fa-rocket"></i> Próximos Passos
+                            </h3>
+                            <p class="next-steps-text">
+                                Desenvolvimento de <strong>dashboards internos</strong> para substituir o Power BI,
+                                focando em economia e autonomia na análise de dados. Projeto em planejamento com Python.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Conclusão -->
+            <div class="slide">
+                <div class="cartao-vidro slide-center">
+                    <i class="fas fa-hand-holding-heart thanks-icon"></i>
+                    <h1>Obrigado!</h1>
+                    <p class="thanks-text">
+                        Busco oportunidades de estágio na área de desenvolvimento de software, dados ou segurança,
+                        para aplicar e aprimorar meus conhecimentos, contribuindo com soluções inovadoras.
+                    </p>
+                    <div class="contacts-grid">
+                        <div class="contact-card">
+                            <i class="fas fa-envelope icon-gold-inline contact-icon"></i>
+                            <span class="contact-text">lucasmac.dev@gmail.com</span>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-linkedin icon-royal-inline contact-icon"></i>
+                            <span class="contact-text">linkedin.com/in/dev-lucasandrade</span>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-github icon-emerald-inline contact-icon"></i>
+                            <span class="contact-text">github.com/valentelucass</span>
+                        </div>
+                    </div>
+                    <br>
+                    <button class="btn-restart" onclick="location.reload()">
+                        <i class="fas fa-redo"></i> Reiniciar Apresentação
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <button class="btn-nav prev" aria-label="Anterior">&#10094;</button>
+        <button class="btn-nav next" aria-label="Próximo">&#10095;</button>
+        <div class="barra-progresso"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
