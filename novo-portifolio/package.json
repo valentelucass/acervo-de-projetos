@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-2",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "build": "node scripts/build-vercel.cjs",
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
